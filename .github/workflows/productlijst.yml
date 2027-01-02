@@ -1,0 +1,39 @@
+# Maakt elke maand een nieuwe productlijst uit Open Food Facts. Bron van dit bestand: map site/ in de repo van de app.
+name: Productlijst vernieuwen
+on:
+  schedule:
+    - cron: '17 3 2 * *'
+  workflow_dispatch:
+    inputs:
+      proef:
+        description: Alleen maken en controleren, niet online zetten
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pages: write
+concurrency: productlijst
+jobs:
+  vernieuw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Downloaden
+        run: |
+          for i in 1 2 3; do python3 maak-producten.py off "$RUNNER_TEMP/ruw.tsv" && exit 0; sleep 120; done
+          exit 1
+      - name: Lijst maken en controleren
+        run: python3 maak-producten.py vernieuw "$RUNNER_TEMP/ruw.tsv" .
+      - name: Online zetten
+        if: ${{ !inputs.proef }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- 'producten*'
+          if git diff --cached --quiet; then echo "Niets veranderd"; exit 0; fi
+          git commit -qm "productlijst vernieuwd"
+          git pull -q --rebase && git push -q
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
