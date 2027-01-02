@@ -1,0 +1,2275 @@
+n1	Aardappelen rauw	Aardappelen rauw	88	2	19	0
+n2	Aardappelen nieuwe rauw	Aardappelen nieuwe rauw	88	2	19	0
+n3	Aardappelen oude rauw	Aardappelen oude rauw	88	2	19	0
+n4	Pasta witte rauw	Pasta witte rauw Macaroni/spaghetti/tagliatelle/noedels/mie/vermicelli witte onbereid	356	12.3	72	1.5
+n5	Rijst witte rauw	Rijst witte rauw Witte rijst onbereid	352	7	78	1
+n7	Andijvie rauw	Andijvie rauw	16	1.5	1	0.3
+n8	Andijvie gekookt	Andijvie gekookt	22	1.4	2.3	0.5
+n9	Asperge witte rauw	Asperge witte rauw	22	1	3	0.3
+n10	Aubergine rauw	Aubergine rauw	20	1	3	0
+n11	Aubergine gekookt	Aubergine gekookt	21	1	3	0
+n12	Biet rode rauw	Biet rode rauw Rode bieten rauw/Kroten rauw	38	1.7	6	0.1
+n13	Bleekselderij gekookt	Selderij bleek- gekookt Bleekselderij gekookt	14	1	2	0
+n14	Bloemkool rauw	Kool bloem- rauw Bloemkool rauw	25	1.9	3	0.2
+n15	Bloemkool gekookt	Kool bloem- gekookt Bloemkool gekookt	22	1.8	1.8	0.4
+n16	Boerenkool gekookt	Kool boeren- gekookt Boerenkool gekookt	33	2.7	1	1.3
+n17	Cantharel rauw	Cantharel rauw	16	1.8	1	0
+n18	Cantharel gekookt	Cantharel gekookt	20	1.8	2	0
+n19	Champignon rauw	Champignon rauw	18	2.3	0.4	0.5
+n20	Champignon gekookt	Champignon gekookt	21	3.8	0.4	0.3
+n21	Kool Chinese rauw	Kool Chinese rauw	17	1	2	0
+n22	Kool Chinese gekookt	Kool Chinese gekookt	17	1	2	0
+n23	Doperwten rauw	Doperwten rauw	65	4	10	0
+n24	Kool groene rauw	Kool groene rauw Kool savooie rauw	36	2.4	4.1	0.2
+n25	Kool groene gekookt	Kool groene gekookt Kool savooie gekookt	21	1.5	2.3	0.2
+n26	Knolselderij gekookt	Selderij knol- gekookt Knolselderij gekookt	38	2	5	0
+n27	Komkommer zonder schil rauw	Komkommer z schil rauw	15	0.6	2.5	0.2
+n28	Komkommer gekookt	Komkommer gekookt	17	1	3	0
+n29	Koolraap gekookt	Koolraap gekookt	33	0.7	5.8	0.1
+n30	Koolrabi gekookt	Koolrabi gekookt	31	2	4	0.3
+n31	Paprika groene rauw	Paprika groene rauw Paprika groen rauw	19	0.8	2.5	0.1
+n32	Paprika groene gekookt	Paprika groene gekookt Paprika groen gekookt	17	0.6	2.3	0.2
+n33	Rozijnen gedroogd	Rozijnen gedroogd	325	3.1	71.7	0.5
+n35	Peultjes rauw	Peultjes rauw	33	2	5	0
+n36	Postelein gekookt	Postelein gekookt	13	1	1	0
+n37	Prei gekookt	Prei gekookt	22	1.1	2.1	0.5
+n38	Raapstelen rauw	Raapstelen rauw	17	2	1	0
+n39	Raapstelen gekookt	Raapstelen gekookt	17	2	1	0
+n40	Rabarber rauw	Rabarber rauw	23	1	2	0
+n41	Kool rode rauw	Kool rode rauw	27	2	3	0
+n42	Kool rode gekookt	Kool rode gekookt	23	1.3	3	0
+n45	Schorseneren rauw	Schorseneren rauw	76	1	15	1
+n46	Kropsla rauw	Sla krop- rauw Kropsla/botersla rauw	13	1.4	0.3	0.4
+n47	Kropsla gekookt	Sla krop- gekookt Kropsla/botersla gekookt	22	2	2	0.4
+n48	Snijbiet gekookt	Snijbiet gekookt	29	3	3	0
+n49	Snijbonen rauw	Bonen snij- rauw Snijbonen rauw	22	1.9	2	0.1
+n50	Sperziebonen rauw	Bonen sperzie- rauw Sperziebonen/haricots verts rauw	25	2.3	1.8	0.2
+n51	Spinazie rauw	Spinazie rauw	26	3.2	0.9	0.6
+n52	Spinazie gekookt	Spinazie gekookt	25	2.9	0.7	0.9
+n53	Spitskool rauw	Kool spits- rauw Spitskool rauw	42	3	4	1
+n54	Spitskool gekookt	Kool spits- gekookt Spitskool gekookt	21	1.1	1.6	0.6
+n55	Spruitjes gekookt	Spruitjes gekookt	47	2.3	5.6	0.7
+n57	Suikermais gekookt	Mais suiker- gekookt Suikermais gekookt	74	2.5	11.6	1.4
+n58	Tauge rauw	Tauge rauw	25	2.2	3.2	0.1
+n59	Tauge gekookt	Tauge gekookt	17	1.8	1.7	0.1
+n60	Tomaat gewoon rauw	Tomaat gewoon rauw Tomaten gewoon rauw	20	0.7	2.9	0.4
+n61	Tomaat gewoon gekookt	Tomaat gewoon gekookt Tomaten gewoon gekookt	23	0.7	2.9	0.7
+n62	Tuinbonen rauw	Bonen tuin- rauw Tuinbonen rauw	51	5	4	0
+n63	Ui rauw	Ui rauw Uien rauw	37	1.3	6.3	0.2
+n64	Ui gekookt	Ui gekookt Uien gekookt	35	1	6.3	0.2
+n65	Veldsla rauw	Sla veld- rauw Veldsla rauw	18	2.6	0.5	0.2
+n67	Witlof rauw	Witlof rauw Brussels lof rauw	19	1.3	2.4	0.2
+n68	Witlof gekookt	Witlof gekookt Brussels lof gekookt	16	1.2	2	0.2
+n69	Kool witte rauw	Kool witte rauw	30	2	4	0
+n70	Kool witte gekookt	Kool witte gekookt	16	0.9	1.8	0
+n71	Wortel rauw gemiddeld	Wortel rauw gem	32	0.8	5.3	0.3
+n72	Wortel gekookt gemiddeld	Wortel gekookt gem	32	0.7	5.2	0.3
+n73	Zuurkool rauw	Kool zuur- rauw Zuurkool rauw	13	1.1	0.6	0
+n74	Zuurkool gekookt	Kool zuur- gekookt Zuurkool gekookt	14	0.9	1	0
+n75	Soepgroente rauw	Groente soep- rauw Soepgroente rauw	32	1.5	4.6	0.2
+n80	Rijstebloem	Bloem rijste- Rijstebloem	369	6.2	83.9	0.5
+n83	Kippenei rauw gemiddeld	Ei kippen- rauw gem Kippeneieren rauw	132	12.3	0.2	9.1
+n84	Kippenei gekookt gemiddeld	Ei kippen- gekookt gem Kippeneieren gekookt	128	12.3	0	8.8
+n85	Kippeneidooier rauw	Eidooier kippen- rauw Kippeneidooier rauw	361	16.7	0.2	32.6
+n86	Kippeneidooier gekookt	Eidooier kippen- gekookt Kippeneidooier gekookt	361	16	0	33
+n87	Kippeneipoeder	Eipoeder kippen- Kippeneipoeder	574	46	3	42
+n95	Paardenvlees rauw	Paardenvlees rauw	99	22.4	0	1
+n99	Schapenvlees >10 g vet rauw gemiddeld	Schapenvlees >10 g vet rauw gem	293	17	0	25
+n105	Kalfshersenen rauw	Kalfshersenen rauw	108	9	0	8
+n106	Eend met vel rauw	Eend m vel rauw	388	13.1	0	37.3
+n107	Haas rauw	Haas rauw	115	22	0	3
+n108	Kip met vel rauw	Kip m vel rauw	218	18.3	0	16
+n109	Konijn tam rauw	Konijn tam rauw	174	21	0	10
+n110	Konijn wild rauw	Konijn wild rauw	125	20	0	5
+n111	Mosselen gekookt	Mosselen gekookt	125	17.2	7.2	3.1
+n112	Paling rauw	Paling rauw	372	14	0	35.1
+n113	Panharing rauw	Haring pan- rauw Panharing rauw	199	16	0	15
+n114	Vis mager 0-5 g vet gemiddeld rauw	Vis mager 0-5 g vet gem rauw	92	19.7	0	1.5
+n116	Vis vet >5 g vet gemiddeld rauw	Vis vet >5 g vet gem rauw	242	17.2	0.3	19.1
+n117	Bonen witte/bruine gedroogd	Bonen witte/bruine gedroogd Bruine bonen/ witte bonen gedroogd	314	20.1	44.2	2.4
+n118	Erwten groene gedroogd	Erwten groene gedroogd	315	21	43	2
+n119	Kapucijners gedroogd	Kapucijners gedroogd	305	20	43	1.5
+n120	Linzen groene en bruine gedroogd	Linzen groene en bruine gedroogd	306	21	43	1.5
+n121	Aardappelpuree vers bereid met halfvolle melk en margarine	Aardappelpuree vers bereid m halfvolle melk en margarine	83	2.2	13.9	1.8
+n122	Chips gemiddeld	Chips gem	538	6.3	52.3	32.8
+n124	Radijs rauw	Radijs rauw	22	1	4	0
+n125	Rammenas rauw	Rammenas rauw	30	2	5	0
+n126	Sterkers rauw	Sterkers rauw Tuinkers rauw	15	2	0	0
+n127	Rauwkost gemiddeld	Rauwkost gem	20	0.9	2.5	0.4
+n128	Peterselie vers	Peterselie vers	37	4	1	0.8
+n130	Asperge witte blik/glas	Asperge witte blik/glas	17	1.4	1.9	0.3
+n131	Augurk zuur	Augurk zuur Zure bom	10	1	1	0
+n132	Augurk zoetzuur	Augurk zoetzuur	27	0.8	5.3	0
+n133	Champignon blik/glas	Champignon blik/glas	19	2.2	0.5	0.4
+n134	Doperwten middelfijn blik/glas	Doperwten middelfijn blik/glas	94	5	14	1
+n135	Doperwten zeer fijn/extra fijn blik/glas	Doperwten zeer fijn/extra fijn blik/glas	78	5.6	9.9	0.8
+n136	Doperwten met wortelen blik/glas	Doperwten m wortelen blik/glas	56	3.4	7	0.5
+n137	Olijven groen in water blik/glas	Olijven groen in water blik/glas Groene olijven	113	0.9	0.5	11
+n138	Snijbonen blik/glas	Bonen snij- blik/glas Snijbonen blik/glas	20	1.1	2.3	0.3
+n139	Sperziebonen blik/glas	Bonen sperzie- blik/glas Sperziebonen/haricots verts blik/glas	26	1.6	2.9	0.3
+n140	Spinazie blik/glas	Spinazie blik/glas	31	3.2	1.3	0.9
+n141	Tomatenpuree geconcentreerd blik	Puree tomaten- geconcentreerd blik Tomatenpuree geconcentreerd	87	4.5	15.5	0
+n142	Tuinbonen blik/glas	Bonen tuin- blik/glas Tuinbonen blik/glas	73	5.8	8.5	0.6
+n143	Wortel blik/glas	Wortel blik/glas	29	0.7	5.3	0.2
+n144	Zilverui zoetzuur glas	Ui zilver- zoetzuur glas Zilveruitjes zoetzuur glas	34	0.6	6.9	0.1
+n145	Kool rode blik/glas	Kool rode blik/glas	40	0.8	7.9	0.2
+n146	Spinazie diepvries gekookt	Spinazie diepvries gekookt	24	2.3	1.7	0.4
+n147	Appel zonder schil gemiddeld	Appel z schil gem	55	0.2	12	0.1
+n148	Aardbeien	Aardbeien	29	0.7	5.1	0
+n149	Abrikozen met schil	Abrikozen m schil	44	0.9	8	0.1
+n150	Ananas	Ananas	54	0.5	12	0.1
+n151	Banaan	Banaan Bananen	92	1.1	20	0.3
+n152	Bessen blauwe	Bessen blauwe Blauwe bessen	52	0.7	11	0
+n153	Bessen rode	Bessen rode Aalbessen	36	1.1	4.4	0
+n154	Bessen zwarte	Bessen zwarte Zwarte bessen	53	0.9	8	0
+n155	Bosbessen	Bessen bos- Bosbessen	30	0.6	6	0
+n156	Vossenbessen	Bessen vossen- Vossenbessen/rode bosbessen	57	0.8	8.8	1.2
+n157	Bramen	Bramen Braam	37	0.9	5.1	0.2
+n158	Citroen	Citroen	36	0.8	3	0.3
+n159	Cranberry vers	Cranberry vers Veenbessen vers/cranberries vers	24	0.4	3.4	0.1
+n160	Druiven met schil gemiddeld	Druiven m schil gem Druif m schil gem	78	0.6	16.8	0.2
+n161	Frambozen	Frambozen Framboos	37	1.4	4.5	0.3
+n162	Grapefruit	Grapefruit	37	0.9	6.6	0
+n163	Kersen zoete	Kersen zoete	57	0.9	11.5	0.4
+n164	Kruisbessen	Bessen kruis- Kruisbessen	49	0.9	9	0
+n165	Mandarijn	Mandarijn	46	0.7	9.9	0.1
+n166	Netmeloen	Meloen net- Galiameloen/netmeloen	27	0.5	6	0
+n167	Kersen zure	Kersen zure Morellen/krieken	52	1	11	0
+n168	Peer zonder schil	Peer z schil Peren z schil	53	0.3	11.7	0.2
+n169	Perzik zonder schil	Perzik z schil	41	1	7.9	0
+n170	Pruimen met schil	Pruimen m schil Pruim m schil	40	0.8	7.3	0
+n171	Sinaasappel	Sinaasappel	48	0.8	7.9	1
+n172	Fruit vers citrus- gemiddeld	Fruit vers citrus- gem Citrusfruit gemiddeld	48	0.8	8.9	0.5
+n173	Fruit vers excl citrus- gemiddeld	Fruit vers excl citrus- gem	63	0.7	13.5	0.2
+n174	Aardbeien op siroop blik/glas	Aardbeien op siroop blik/glas	71	0.5	16.9	0
+n175	Abrikozen gedroogd	Abrikozen gedroogd	285	5	59	0
+n176	Abrikozen op siroop blik/glas	Abrikozen op siroop blik/glas	69	0.4	16.1	0.1
+n177	Ananas op siroop blik/glas	Ananas op siroop blik/glas	69	0.3	16.1	0.1
+n178	Appeltjes gedroogd	Appeltjes gedroogd	292	2	65	0.5
+n179	Appelmoes blik/glas	Appelmoes blik/glas Appelcompote blik/glas	76	0.2	17.6	0.1
+n180	Bosbessen op siroop blik/glas	Bessen bos- op siroop blik/glas Bosbessen op siroop	66	0.3	15.1	0.3
+n181	Dadels gedroogd	Dadels gedroogd Gedroogde dadels	305	2	70.5	0
+n182	Frambozen op siroop blik/glas	Frambozen op siroop blik/glas Framboos op siroop blik/glas	71	0.5	15.7	0.3
+n183	Fruitcocktail op siroop blik/glas	Fruitcocktail op siroop blik/glas	75	0.4	17.3	0
+n184	Kersen op siroop blik/glas	Kersen op siroop blik/glas	63	0.6	14.2	0.3
+n185	Krenten gedroogd	Krenten gedroogd	326	2	75	0
+n186	Mandarijnen op siroop blik/glas	Mandarijnen op siroop blik/glas	59	0.5	14	0
+n187	Peren gedroogd	Peren gedroogd Peer gedroogd	287	2	65	0
+n188	Peren op siroop blik/glas	Peren op siroop blik/glas Peer op siroop blik/glas	64	0.3	14.7	0
+n189	Perziken op siroop blik/glas	Perziken op siroop blik/glas	62	0.4	14.6	0
+n190	Pruimen gedroogd	Pruimen gedroogd Pruim gedroogd	199	1.6	47.9	0.4
+n191	Pruimen op siroop blik/glas	Pruimen op siroop blik/glas Pruim op siroop blik/glas	65	0.3	15.5	0
+n192	Tuttifrutti gedroogd	Tuttifrutti gedroogd	256	2.7	56.1	0.3
+n193	Vijgen gedroogd	Vijgen gedroogd	259	3.3	54.1	0.9
+n194	Vruchten op siroop gemiddeld blik/glas	Vruchten op siroop gem blik/glas	65	0.3	15	0.1
+n195	Babyvoeding fruit 8 mnd	Babyvoeding fruit 8 mnd Olvarit e.d. fruithapje/moes/puree 8 mnd	74	0.6	17.1	0.1
+n196	Kapucijners blik/glas	Kapucijners blik/glas	108	7.1	14.8	0.8
+n197	Bonen witte in tomatensaus blik/glas	Bonen witte in tomatensaus blik/glas Witte bonen in tomatensaus	101	5.7	15.2	0.6
+n198	Noten amandelen zonder vliesje ongezouten	Noten amandelen z vliesje ongezouten Amandelschaafsel	631	21.7	7.1	55.8
+n199	Cashewnoten ongezouten	Noten cashew- ongezouten Cashewnoten ongezouten	615	21.2	20.8	48.9
+n200	Hazelnoten ongezouten	Noten hazel- ongezouten Hazelnoten ongezouten	670	16.4	4.8	63
+n201	Kastanje rauw	Kastanje rauw	189	4	35	2.7
+n202	Kokosnootvlees	Kokosnootvlees Cocosnoot/Klapper	406	4	3	40
+n203	Paranoten ongezouten	Noten para- ongezouten Paranoten ongezouten	687	14.3	2.6	67.1
+n204	Pinda's ongezouten	Pinda's ongezouten Aardnoten ongezouten	627	25.2	11.8	51.7
+n205	Studentenhaver	Studentenhaver Gemengde noten met rozijnen	496	11	38	32.1
+n206	Walnoten ongezouten	Noten wal- ongezouten Walnoten ongezouten	706	15.9	5.1	68.1
+n207	Noten gemengd ongezouten	Noten gemengd ongezouten	658	18.1	8.9	59.6
+n208	Boekweitmeel	Meel boekweit- Boekweitmeel	344	12.8	64.5	2.8
+n209	Ontbijtproduct Cornflakes Kellogg's	Ontbijtproduct Cornflakes Kellogg's Ontbijtgranen cornflakes Kellogg's	378	7	84	0.9
+n210	Custardpoeder	Custardpoeder	352	0.4	86	0.7
+n212	Parelgort rauw	Gort parel- rauw Parelgort/parelgerst onbereid	335	9.1	63.5	2
+n213	Havervlokken	Vlokken haver- Havermout/Mout haver-/Havervlokken	366	12.8	59.2	6.2
+n215	Maizena	Maizena Maiszetmeel	354	0.3	86.9	0.4
+n216	Puddingpoeder voor kookpudding	Puddingpoeder voor kookpudding	374	0.2	93	0.1
+n217	Roggebloem	Bloem rogge- Roggebloem	332	5.8	69	1.2
+n218	Roggemeel	Meel rogge- Roggemeel	314	9.1	56.6	1.5
+n219	Tapioca parels droog	Tapioca parels droog	354	0.2	87.8	0
+n220	Tarwebloem	Bloem tarwe- Tarwebloem/patentbloem	345	10.2	71.3	1.2
+n222	Tarwemeel volkoren	Meel tarwe- volkoren Volkorenmeel tarwe-/Volkoren tarwemeel	344	11.6	65.3	1.7
+n223	Bindmiddel gemiddeld	Bindmiddel gem	344	9.8	71.7	1.1
+n224	Ontbijtproduct Olvarit pap fijne granen 6+ mnd	Ontbijtproduct Olvarit pap fijne granen 6+ mnd Ontbijtgranen Olvarit pap fijne granen 6+ mnd	367	12.4	69.6	2.1
+n225	Volkoren graanontbijt	Volkoren graanontbijt Ontbijtgranen Brinta/Ontbijtproduct Brinta	349	14	64	1.9
+n226	Aardappelzetmeel	Aardappelzetmeel Zetmeel aardappel-	327	0.3	81.1	0.2
+n227	Beschuit naturel	Beschuit naturel	408	14.1	76.1	4.7
+n228	Creamcracker	Cracker cream- Creamcracker	448	9.1	68.8	14.5
+n229	Knackebrod gemiddeld	Knackebrod gem Cracker knackebrod gem	376	11.6	63.6	5.6
+n230	Tarwebroodje wit zacht	Tarwebroodje wit zacht Puntje/kadetje/bolletje/zacht broodje wit	262	9.7	46.1	3.5
+n231	Tarwekiemen	Kiemen tarwe- Tarwekiemen	346	29.2	27.8	9.5
+n232	Koffiebroodje	Broodje koffie- Koffiebroodje	349	5.8	48.4	14.1
+n233	Tarwekrentenbrood wit	Tarwekrentenbrood wit Krentenbrood wit	273	7.8	53.3	2.4
+n234	Babybiscuit Liga Baby 6-12 mnd	Biscuit baby- Liga Baby 6-12 mnd	394	6.5	73.5	7.6
+n235	Dreumesbiscuit Liga Kind 12-36 mnd	Biscuit dreumes- Liga Kind 12-36 mnd	411	8.5	71	9.4
+n236	Tarwebrood bruin	Tarwebrood bruin Bruinbrood	239	9.9	43.3	1.8
+n238	Cracker Matzes	Cracker Matzes Teacracker matzes	376	11	78.8	1
+n240	Ontbijtkoek	Koek ontbijt- Ontbijtkoek/Peperkoek/Snijkoek	308	3	69.5	1.2
+n241	Tarwebrood wit melk	Tarwebrood wit melk Witbrood melk/Melkbrood wit	257	9.6	47.9	2.4
+n242	Roggebrood volkoren	Roggebrood volkoren Donker/fries roggebrood	193	5.6	35.6	1.3
+n243	Roggetarwebrood bruin	Roggetarwebrood bruin Licht/brabants/limburgs roggebrood	233	8.2	42.8	1.5
+n244	Tarwerozijnenbrood wit	Tarwerozijnenbrood wit Rozijnenbrood wit	272	7.7	52.2	2.7
+n246	Tarwebrood volkoren gemiddeld van fijn en grof	Tarwebrood volkoren gem v fijn en grof Volkorenbrood gem v fijn en grof	235	11.1	39	2.3
+n248	Tarwebrood wit water	Tarwebrood wit water Witbrood water	248	9	48.1	1.6
+n249	Tarwemoutbrood bruin	Tarwemoutbrood bruin Moutbrood bruin Tarvo	249	9.4	46.6	1.9
+n250	Amandelbroodje (v bladerdeeg)	Broodje amandel- (v bladerdeeg) Amandelbroodje	393	6.9	38.6	23
+n251	Appeltaart van zandtaartdeeg zonder roomboter	Taart appel- v zandtaartdeeg z roomboter Appeltaart z roomboter/Appelgebak z roomboter	226	3.4	31.9	9
+n252	Biscuit	Biscuit Mariakoekje/kaakje	437	7.6	75.5	11
+n253	Cake zonder roomboter	Cake z roomboter	397	5.6	42.8	22.3
+n254	Eierkoek	Koek eier- Eierkoek	307	5.9	66.8	1.4
+n255	Slagroomtaart	Taart slagroom- Slagroomtaart/slagroomgebak	316	4.6	31.4	18.9
+n256	Taart creme au beurre-	Taart creme au beurre- Mokkataart/Mokkagebak	431	3.6	44	26.6
+n257	Koek gevulde gemiddeld	Koek gevulde gem Pencee/kano/rondo/gevuld heertje	411	6.4	59.9	15.8
+n258	Koekje gemiddeld	Koekje gem	475	5.7	65.2	20.7
+n259	Kokosmakronen	Kokosmakronen	455	4	59	21.2
+n260	Lange vingers	Lange vingers	402	7.2	84.8	3.5
+n261	Speculaas gemiddeld	Speculaas gem	469	5	65.1	20.3
+n262	Sprits met roomboter	Sprits m roomboter	493	4.8	50.5	29.8
+n263	Biscuit tarwe-/volkoren-	Biscuit tarwe-/volkoren- Volkorenbiscuit/tarwebiscuit	459	7.8	70.7	14.9
+n264	Biscuit zoute	Biscuit zoute Tuc e.d. zout koekje	472	8.1	56.7	23
+n265	Bladerdeeg zonder roomboter, bereid	Bladerdeeg z roomboter, bereid	499	7.9	46.3	31
+n266	Saucijzenbroodje	Broodje saucijzen- Saucijzenbroodje bladerdeegbasis	356	7.2	28.5	23.4
+n267	Pepsels	Pepsels Zoute sticks/stokjes	382	11.9	69.5	5.3
+n269	Kroepoek naturel	Kroepoek naturel	516	3.5	62	28
+n270	Melk rauwe	Melk rauwe	71	3.4	4.4	4.4
+n271	Koffiemelk Becel	Melk koffie- Becel Koffiemelk Becel	112	7.1	11	4.4
+n272	Chocolademelk volle	Melk chocolade- volle Chocolademelk volle	82	3.3	10.7	2.8
+n273	Chocolademelk magere	Melk chocolade- magere Chocolademelk magere	62	3.3	11.4	0.3
+n274	Koffiecreamer	Creamer koffie- Koffiecreamer/koffiemelkpoeder Completa e.d.	560	2.1	58.4	35.3
+n276	Chocoladevla volle	Vla chocolade- volle Chocoladevla volle	88	2.4	13.4	2.6
+n278	Yoghurt volle	Yoghurt volle	56	3.8	3.4	2.7
+n279	Melk volle	Melk volle	61	3.3	4.5	3.4
+n280	Koffiemelk volle	Melk koffie- volle Koffiemelk volle	145	7.5	11.4	7.7
+n281	Melk gecondenseerde met suiker	Melk gecondenseerde m suiker Gecondenseerde melk met suiker	330	8.1	54.7	8.8
+n282	Vanillevla volle	Vla vanille- volle Vanillevla volle	86	2.3	12.8	2.8
+n284	Vruchtenyoghurt magere	Yoghurt vruchten- magere Vruchtenyoghurt mager	67	3	12.4	0.2
+n285	Koffiemelk halfvolle	Melk koffie- halfvolle Koffiemelk halfvolle Halvamel e.d.	110	7	11.2	4.1
+n286	Melk halfvolle	Melk halfvolle	45	3.4	4.7	1.4
+n288	Havermoutpap bereid met volle melk ongezoet	Pap havermout- bereid m volle melk ongezoet Havermoutpap bereid m volle melk ongezoet	94	4.3	10.3	3.7
+n289	Karnemelk	Melk karne- Karnemelk	30	3	3.6	0.2
+n290	Pap karnemelkse bloem-	Pap karnemelkse bloem- Karnemelkse bloempap	52	3.7	7.8	0.5
+n291	Topping met suiker poeder Klop-Klop	Topping m suiker poeder Klop-Klop	535	4.4	63.4	29.3
+n292	Koffiemelk magere	Melk koffie- magere Koffiemelk magere	57	9.9	4.3	0
+n293	Koffieroom	Room koffie- Koffieroom	210	3.3	3.8	20.2
+n294	Melk magere	Melk magere	35	3.7	4.9	0.1
+n295	Melkpoeder magere	Melkpoeder magere	349	35.4	50.5	0.6
+n296	Melkpoeder volle	Melkpoeder volle	478	23.9	37	26
+n297	Moedermelk	Melk moeder- Moedermelk/borstvoeding	66	1.1	7.4	3.5
+n298	Rijstepap	Pap rijste- Rijstepap	86	3.1	12	2.9
+n299	Slagroom onbereid	Room slag- onbereid Slagroom onbereid	339	2.3	3.1	35.3
+n300	Yoghurt Bulgaarse volle	Yoghurt Bulgaarse volle	77	4.5	4.5	4.3
+n301	Yoghurt magere	Yoghurt magere	37	4.1	4	0.2
+n303	IJs room/vanille- gemiddeld	IJs room/vanille- gem Roomijs/vanilleijs	216	2.9	25.3	11.3
+n304	Strooikaas Zwitserse	Kaas strooi- Zwitserse Zwitserse strooikaas	228	55	0	0.7
+n305	Kwark magere	Kwark magere	51	8.4	3.8	0
+n306	Kwark halfvolle	Kwark halfvolle	77	7.5	4	3.2
+n307	Kwark volle	Kwark volle	118	7.5	3.6	8
+n308	Arachideolie	Olie arachide- Arachideolie	900	0	0	100
+n310	Boter ongezouten	Boter ongezouten Roomboter ongezouten	737	0.7	1.1	81.2
+n313	Sojaolie	Olie soja- Sojaolie	894	0.3	0	99.2
+n314	Varkensvet uitgesmolten	Vet varkens- uitgesmolten Reuzel uitgesmolten/Varkensvet uitgesmolten	900	0	0	100
+n315	Rundvet uitgesmolten	Vet rund- uitgesmolten Rundvet uitgesmolten/Rundervet uitgesmolten	891	0	0	99
+n317	Zonnebloemolie	Olie zonnebloem- Zonnebloemolie	897	0.3	0	99.5
+n319	Cornedbeef	Cornedbeef	208	24.3	0.9	11.9
+n320	Fazant rauw	Fazant rauw	223	31	0	11
+n322	Frikandel bereid met vloeibaar frituurvet	Frikandel bereid m vloeibaar frituurvet Frikandel snackbar/Frikandel gefrituurd	251	13.8	6.7	18.4
+n324	Rookworst gekookt gemiddeld	Worst rook- gekookt gem Rookworst gekookt gem	304	14.1	2.6	26.3
+n326	Vleeskroket bereid met vloeibaar frituurvet	Kroket vlees- bereid m vloeibaar frituurvet Kroket snackbar/Kroket gefrituurd	272	8.9	20.9	16.6
+n328	Ham rauwe	Ham rauwe	188	24.6	1.2	9.5
+n330	Kalkoen rauw	Kalkoen rauw	141	21.8	0	6
+n333	Runderlever gekookt (vleeswaar)	Lever runder- gekookt (vleeswaar) Runderlever gekookt (vleeswaar)	133	20	2	5
+n334	Varkenslever gekookt (vleeswaar)	Lever varkens- gekookt (vleeswaar) Varkenslever gekookt (vleeswaar)	132	19.8	3.9	4.1
+n335	Leverpastei	Pastei lever- Leverpastei	318	14.2	1.7	28.3
+n336	Luncheon meat blik	Luncheon meat blik Smac e.d. worst blik	279	12.9	3.3	23.8
+n337	Patrijs rauw	Patrijs rauw	248	35	0	12
+n338	Pekelvlees	Pekelvlees	184	17.3	0.1	12.7
+n339	Ree wild rauw	Ree wild rauw	122	22.4	0	3.6
+n340	Runderrookvlees	Runderrookvlees	108	22	0.5	2
+n343	Rookspek vet rauw	Spek rook- vet rauw Spekblokjes vet rauw	678	5	0	73.2
+n344	Vleeswaren gemiddeld	Vleeswaren gem	239	16.6	2.7	17.9
+n347	Bokking gerookt	Bokking gerookt Koud gerookte haring	242	20.8	0.3	17.5
+n348	Garnalen Hollandse gekookt	Garnalen Hollandse gekookt	94	19.8	0.1	1.6
+n349	Haringfilet in tomatensaus blik	Haringfilet in tomatensaus blik	201	12	5.4	14.6
+n350	Haring gezouten	Haring gezouten Hollandse nieuwe/maatjesharing	172	17.6	2.8	10.1
+n351	Krab in water blik	Krab in water blik	85	18.1	0	1.4
+n352	Kreeft gekookt	Kreeft gekookt	86	19.7	0	0.8
+n353	Makreel rauw	Makreel rauw	233	18	0	17.9
+n354	Oesters	Oesters	57	6	4	1.9
+n355	Sardines in olie blik	Sardines in olie blik	231	21.7	0	16
+n356	Schelvislever blik	Lever schelvis- blik Schelvislever	409	7	0	42.3
+n357	Stokvis geweekt	Stokvis geweekt	138	32.5	0	0.9
+n358	Eiwit kippenei rauw	Eiwit kippenei rauw Kippenei eiwit rauw	44	10.5	0.4	0
+n369	Loempia gefrituurd in plantaardige olie	Loempia gefrituurd in plantaardige olie Maaltijdloempia bereid	181	7.1	18.6	8.2
+n372	Babyvoeding maaltijd 8 mnd	Babyvoeding maaltijd 8 mnd Olvarit e.d. maaltijd 8 mnd	74	3.4	9.7	2.1
+n374	Basterdsuiker bruine	Suiker basterd- bruine Basterdsuiker bruine	396	0	99	0
+n375	Basterdsuiker witte	Suiker basterd- witte Basterdsuiker witte	396	0	99	0
+n377	Kristalsuiker	Suiker kristal- Tafelsuiker/kristalsuiker	400	0	100	0
+n378	Keukenstroop	Stroop keuken- Keukenstroop	328	0	82	0
+n381	Suikerstroop	Stroop suiker- Suikerstroop	300	0	75	0
+n382	Advocaat	Advocaat	236	4.3	23.6	3.2
+n383	Appelsap	Sap appel- Appelsap	46	0.1	11.2	0
+n385	Vruchtendrank rode bessen	Vruchtendrank rode bessen Rode bessendrank	57	0	14	0
+n386	Bessenjenever	Jenever bessen- Bessenjenever	184	0	18	0
+n387	Vruchtendrank zwarte bessen	Vruchtendrank zwarte bessen Zwarte bessendrank	61	0	15	0
+n388	Sap rode bessen-	Sap rode bessen- Rode bessensap	42	0.2	10	0
+n389	Bier oud bruin	Bier oud bruin	38	0.5	5.5	0
+n390	Bier pils	Bier pils	44	0.4	3	0
+n391	Brandewijn	Brandewijn	231	0	0	0
+n392	Campari	Campari	180	0	10	0
+n393	Citroenjenever	Jenever citroen- Citroenjenever	180	0	3	0
+n394	Cognac	Cognac	224	0	0	0
+n395	Frisdrank met suiker met cafeine	Frisdrank m suiker m cafeine Cola m suiker m cafeine	41	0	10.4	0
+n396	Druivensap	Sap druiven- Druivensap	65	0.2	15.9	0
+n399	Vruchtendrank frambozen	Vruchtendrank frambozen Frambozendrank	57	0	14	0
+n400	Frisdrank met suiker zonder cafeine	Frisdrank m suiker z cafeine Ginger ale/tonic	37	0	9.2	0
+n401	Jenever jonge	Jenever jonge	196	0	0	0
+n402	Jenever oude	Jenever oude	200	0	1	0
+n403	Likeur 15-25 vol% alc	Likeur 15-25 vol% alc Tia maria e.d.	242	0	29	0
+n405	Muskaatwijn	Muskaatwijn	162	0	13.7	0
+n407	Port	Port	156	0	13	0
+n408	Rum	Rum	234	0	0	0
+n409	Sherry	Sherry	111	0	3.2	0
+n410	Sinaasappelsap gepasteuriseerd	Sap sinaasappel- gepasteuriseerd Jus d'orange/Sinaasappelsap Appelsientje e.d.	45	0.6	9.5	0.1
+n413	Tomatensap	Sap tomaten- Tomatensap	16	0.7	3.2	0
+n415	Vermouth zoete	Vermouth zoete Zoete Martini e.d.	150	0	16.5	0
+n416	Vieux	Vieux	200	0	1	0
+n417	Vruchtenlimonade met suiker	Limonade vruchten- m suiker Frisdrank sinas, cassis, bitter lemon, e.d.	41	0	10.3	0
+n421	Whisky	Whisky	245	0	0	0
+n422	Wijn rode	Wijn rode	76	0.1	0.2	0
+n423	Wijn witte droge	Wijn witte droge	67	0.1	0.6	0
+n425	Frisdrank Rivella	Frisdrank Rivella Frisdrank Rivella	4	0	1	0
+n427	Appelstroop rinse	Stroop appel- rinse Appelstroop	280	1.8	65.9	0
+n428	Barbecuesaus	Saus barbecue- Barbecuesaus/barbequesaus	95	0.9	22.2	0.1
+n429	Bouillonblokje	Bouillonblokje	273	8.1	21.2	17.2
+n430	Cacaopoeder	Cacaopoeder	379	18.5	10.5	21.7
+n431	Melkchocolade	Chocolade melk- Melkchocolade	548	7	52	34.1
+n432	Chocolade puur	Chocolade puur Bittere chocolade/Pure chocolade	531	6.5	46.7	33.7
+n433	Chocoladevlokken melk	Vlokken chocolade- melk Chocoladevlokken melk	454	5.8	72	15
+n434	Chocoladeboter	Boter chocolade- Chocoladeboter	515	1.6	53.6	32.2
+n435	Chocoladevlokken puur	Vlokken chocolade- puur Chocoladevlokken puur	444	5.2	67	15.5
+n436	Chocoladepasta hazelnoot	Pasta chocolade- hazelnoot Hazelnootpasta	562	5.7	53.9	35.3
+n437	Saus cocktail/party/tafel- 25% olie	Saus cocktail/party/tafel- 25% olie Cocktailsaus 25% olie	293	0.7	13.7	26.1
+n439	Gelatine	Gelatine	352	88	0	0
+n440	Gember op siroop blik/glas	Gember op siroop blik/glas Stemgember	288	1.8	69	0
+n441	Gistextract Marmite	Gistextract Marmite	238	38.4	19.2	0.1
+n442	Vruchtenhagelslag	Hagelslag vruchten- Gekleurde muisjes/Vruchtenhagelslag	393	0.1	98.2	0
+n443	Honing	Honing	321	0.3	80	0
+n444	Chocoladepasta puur	Pasta chocolade- puur Chocoladepasta puur	575	3	51.4	38.6
+n445	Jam	Jam Huishoudjam	248	0.3	60.8	0.1
+n446	Kauwgom	Kauwgom Kauwgum	280	0	70	0
+n447	Kauwgom zonder suiker	Kauwgom z suiker Suikervrije kauwgum	171	0.1	66.4	0.6
+n449	Kokosbrood	Kokosbrood	426	3.2	58.7	18.6
+n450	Zuurtjes	Zuurtjes Hoestbonbon/rang e.d. snoepjes	380	0	95	0
+n451	Mayonaise	Mayonaise	664	1.1	3.6	71.6
+n453	Pepermunt	Pepermunt Tic-tac mint, after dinner mints	395	0.6	98.2	0
+n454	Piccalilly	Piccalilly	53	1.3	8.2	1.3
+n455	Pindakaas	Pindakaas	654	22.5	10	56.4
+n457	Rozenbotteljam met vitamine C	Jam rozenbottel- m vit C Rozenbotteljam	260	1.8	62	0.3
+n458	Slasaus 25% olie	Saus sla- 25% olie Dressing slasaus 25% olie	278	0.4	8.9	26.7
+n461	Toffee	Toffee Fruittoffee	401	0.6	85.6	6.2
+n462	Tomatenketchup	Ketchup tomaten- Tomatenketchup	77	1	17.7	0
+n463	Vruchtenlimonadesiroop	Siroop vruchtenlimonade- Limonadesiroop/ranja	233	0	58.2	0
+n464	Broodbeleg zoet gemiddeld	Broodbeleg zoet gem	422	3	64.2	16.5
+n465	Fritessaus 25% olie	Saus frites- 25% olie Fritessaus 25% olie	296	0.5	12	27.3
+n466	Fritessaus 35% olie	Saus frites- 35% olie Fritessaus 35% olie	375	0.7	12	36
+n467	Pannenkoek huishoudelijk bereid met margarine	Pannenkoek huishoudelijk bereid m margarine	206	8.3	29.2	5.8
+n468	Tompouce	Tompouce	315	3.8	36.5	16.9
+n469	Babi pangang zonder rijst	Babi pangang z rijst	131	10.2	6.7	7
+n470	Bami goreng zonder ei	Bami goreng z ei	168	6.6	26.3	3.8
+n471	Nasi goreng met ei	Nasi goreng m ei	144	4.4	22.4	3.9
+n472	Tjap tjoi zonder rijst	Tjap tjoi z rijst	61	3.9	3.2	3.4
+n473	Foe yong hai zonder rijst	Foe yong hai z rijst	96	4.8	4.6	6.2
+n474	Oliebol gevuld met krenten en rozijnen	Oliebol gevuld m krenten en rozijnen	259	5.9	37.9	8.7
+n475	Kippenlever rauw	Lever kippen- rauw Kippenlever rauw	128	19.1	1	5.4
+n479	Karnemelk met vruchten	Melk karne- m vruchten Karnemelk m vruchten	51	3.3	8.2	0.5
+n480	Biscuit fourre omhuld met chocolade	Biscuit fourre omhuld m chocolade Sandwichbiscuit omhuld m chocola/chocoprince e.d.	500	5.4	67.7	22.6
+n481	Koek Bastogne	Koek Bastogne Kandijkoek	493	4.9	72.2	20.1
+n482	Spekkie	Spekkie	334	4.1	78.3	0.4
+n484	Fruitspread minder suiker	Spread fruit- minder suiker Jam 50% minder suiker/halviture/halvajam/fruitspread	118	0.5	27.7	0.2
+n485	IJs room/vanille- cornet met chocola en nootjes	IJs room/vanille- cornet m chocola en nootjes Ijs Cornetto e.d.	302	3.9	38.9	14.3
+n486	Vruchtenvlaai	Vlaai vruchten- Vruchtenvlaai	228	2.9	41.6	5.1
+n487	Candybar Mars	Candybar Mars	449	4.1	70.2	16.6
+n488	Puddingpoeder instant chocolade	Puddingpoeder instant chocolade Kloppudding e.d. poeder chocolade-	363	3.4	80	2.2
+n489	Rijstevlaai	Vlaai rijste- Rijstevlaai	211	4.5	34.5	6
+n497	Vruchtenlimonadesiroop vruchtenmix met rozenbottel	Siroop vruchtenlimonade- vruchtenmix m rozenbottel Limonadesiroop vruchtenmix/Roosvicee Original	185	0.3	45.6	0
+n498	Vruchtenlimonadesiroop Roosvicee Fruitkracht Ferro	Siroop vruchtenlimonade- Roosvicee Fruitkracht Ferro Limonadesiroop Roosvicee Fruitkracht Ferro	222	0.2	55.2	0
+n500	Vruchtenlimonadesiroop Roosvicee Fruitkracht Pruimen	Siroop vruchtenlimonade- Roosvicee Fruitkracht Pruimen Limonadesiroop Roosvicee Fruitkracht Pruimen	225	0.2	56	0
+n511	Kaas Edammer 40+	Kaas Edammer 40+	324	25.5	0	24.3
+n513	Kaas Goudse 48+ gemiddeld	Kaas Goudse 48+ gem Kaas 48+ Beemster e.d.	370	22.9	0	30.6
+n514	Kaas 20+ Leidse/Friese nagel-	Kaas 20+ Leidse/Friese nagel- Nagelkaas friese/leidse 20+	240	33.1	0	11.9
+n515	Smeerkaas volvet 48+	Kaas smeer- volvet 48+ Smeerkaas volvet 48+	260	13.4	2.1	21.7
+n516	Smeerkaas 40+	Kaas smeer- 40+ Smeerkaas 40+	227	16	2	17
+n517	Smeerkaas 20+	Kaas smeer- 20+ Slankie e.d. 20+ smeerkaas	137	17.2	1.7	6.8
+n520	Drop zoute	Drop zoute	330	12.2	68.1	0.2
+n521	Drop dubbelzoute	Drop dubbelzoute	330	12.2	68.1	0.2
+n522	Drop zoete	Drop zoete	333	7.3	74.6	0.4
+n523	Stophoest	Stophoest	396	0.6	98.4	0
+n524	Chocolade in krokant suikerlaagje M&M's	Chocolade in krokant suikerlaagje M&M's M&m's zonder pinda's/smarties e.d.	487	4.6	68.6	20.7
+n525	Candybar Milky Way	Candybar Milky Way	448	4	71.9	15.9
+n526	Candybar Bounty	Candybar Bounty	486	3.7	58.3	26.1
+n528	Candybar Snickers	Candybar Snickers	484	8.7	60.2	22.9
+n530	Bakmix voor pannenkoeken	Bakmix voor pannenkoeken Pannenkoekenmix	332	9.5	68.1	1.3
+n531	Bakmix voor poffertjes	Bakmix voor poffertjes Poffertjesmix	329	9.3	68	1.1
+n532	Chocoladepudding	Pudding chocolade- Chocoladepudding	112	3.4	19.3	2
+n535	Cacaopoeder gezoet	Cacaopoeder gezoet	376	4.5	80.6	2.6
+n538	Rabarbermoes met suiker	Rabarbermoes m suiker Rabarbercompote met suiker	82	0.5	19	0
+n539	Vruchtendessertsaus	Dessertsaus vruchten- Aardbeiensaus	189	0.3	46.3	0.1
+n540	Chocoladedessertsaus	Dessertsaus chocolade- Chocoladesaus	269	2.1	60.8	1.9
+n541	Pindakaas met stukjes pinda	Pindakaas m stukjes pinda	651	20	15	55
+n546	Borrelnoten	Noten borrel- Borrelnoten/tijgernoten/knabbelnoten	532	13.2	43.7	32.7
+n548	Schaschliksaus	Saus schaschlik- Schaschliksaus/Shaslicksaus/Sjasliksaus	109	0.8	25.9	0
+n555	Topping met suiker opgeklopt Klop-Klop	Topping m suiker opgeklopt Klop-Klop	111	3.5	12.5	5.2
+n556	Kaas Camembert 45+	Kaas Camembert 45+	306	25	0	22.8
+n557	Bleekselderij rauw	Selderij bleek- rauw Bleekselderij rauw	14	1	2	0
+n558	Knolselderij rauw	Selderij knol- rauw Knolselderij rauw	38	2	5	0
+n559	Koolraap rauw	Koolraap rauw	30	0.7	5	0.1
+n560	Koolrabi rauw	Koolrabi rauw	31	0.9	4.7	0.3
+n561	Postelein rauw	Postelein rauw	13	1	1	0
+n562	Prei rauw	Prei rauw	28	1.5	3.5	0.2
+n563	Snijbiet rauw	Snijbiet rauw	29	3	3	0
+n564	Spruitjes rauw	Spruitjes rauw	46	2.3	5.6	0.7
+n566	Knakworst blik/glas	Worst knak- blik/glas Knakworst/Frankfurter/Cocktailworstje	201	12	3.8	15.4
+n567	Boterhamworst	Worst boterham- Boterhamworst	306	11.6	3.5	26.9
+n568	Bloedworst	Worst bloed- Bloedworst	386	12.4	9.5	32.6
+n570	Candybar Nuts	Candybar Nuts	497	4.6	62.3	24.8
+n575	Sandwichspread naturel	Spread sandwich- naturel Sandwichspread naturel	235	1.6	14	19
+n577	Huzarensalade	Salade huzaren- Huzarensalade	149	2.1	13.7	9.1
+n583	Ketchup hot chilli	Ketchup hot chilli	101	1.2	23.3	0.1
+n584	Curryketchup	Ketchup curry- Curryketchup	129	0.8	29.9	0.3
+n590	Tarwezemelen	Zemelen tarwe- Tarwezemelen	274	15.4	20.5	4.4
+n591	Ontbijtproduct All-Bran Plus Kellogg's	Ontbijtproduct All-Bran Plus Kellogg's Ontbijtgranen All-bran plus Kellogg's	334	14	48	3.5
+n593	Kaas Brie 50+	Kaas Brie 50+	318	23	0	25.1
+n595	Cacaoproduct poeder Ovomaltine	Cacaoproduct poeder Ovomaltine	370	11.2	75	1.7
+n596	Knackebrod goudbruin	Knackebrod goudbruin Cracker knackebrod goudbruin	410	12.3	72.3	6.6
+n598	Water 0-50 mg calcium p liter	Water 0-50 mg calcium p liter Kraanwater zacht	0	0	0	0
+n599	Water 50-100 mg calcium p liter	Water 50-100 mg calcium p liter Kraanwater 50-100 mg calcium p liter	0	0	0	0
+n600	Water >100 mg calcium p liter	Water >100 mg calcium p liter Kraanwater hard	0	0	0	0
+n601	Olijfolie	Olie olijf- Olijfolie	900	0	0	100
+n602	Zalm blik	Zalm blik	146	20.4	0	7.2
+n603	Paling gerookt	Paling gerookt	351	19.1	0	30.5
+n604	Makreel gestoomd	Makreel gestoomd	315	19.5	0.5	26.1
+n605	Krentjebrij Bessola	Krentjebrij Bessola Watergruwel Bessola	75	0.6	17	0.3
+n606	Olie Becel Blend Classic	Olie Becel Blend Classic Becel olie	900	0	0	100
+n607	Saffloerolie	Olie saffloer- Saffloerolie	900	0	0	100
+n608	Olie mais/maiskiem-	Olie mais/maiskiem- Maiskiemolie/maisolie	900	0	0	100
+n609	Nasischijf diepvries gefrituurd in plantaardige olie	Nasischijf diepvries gefrituurd in plantaardige olie Nasibal bereid	298	5.8	30.7	16.7
+n610	Bamibal gefrituurd in plantaardige olie	Bamibal gefrituurd in plantaardige olie Bamischijf bereid	275	7	30	14
+n616	Satesaus kant-en-klaar bereid	Saus sate- kant-en-klaar bereid Satesaus bereid/Pindasaus bereid	247	7.5	23.5	13.2
+n618	Zoutje luchtig aardappelbasis Nibb-it	Zoutje luchtig aardappelbasis Nibb-it Cheetos Nibb-it sticks	482	3.3	65	22.5
+n619	Aardappelzoutje Wokkels	Zoutje aardappel- Wokkels	493	3.4	69	22
+n620	Fritessticks gemiddeld	Fritessticks gem	522	6.5	60.5	27.5
+n621	Pinda's omhuld met chocolade in krokant suikerlaagje M&M's	Pinda's omhuld m chocolade in krokant suikerlaagje M&M's M&m's met pinda's	511	9.8	59.1	25.3
+n622	Puddingpoeder instant overige smaken	Puddingpoeder instant overige smaken Kloppudding e.d. poeder overige smaken	387	0.2	94	1.1
+n630	Popcorn naturel gepoft zonder olie	Popcorn naturel gepoft z olie	386	13	72	4
+n633	Bokkenpootje	Bokkenpootje	454	5.5	61.6	20.3
+n634	Kokoskoek	Koek kokos- Kokoskoek/Klapperkoek	517	6	53	30.8
+n635	Koekje krakeling	Koekje krakeling	497	6.7	61.1	24.8
+n636	Mueslikoek	Koek muesli- Mueslikoek	394	6.5	54.1	16.1
+n638	Cervelaatworst	Worst cervelaat- Plockworst/snijworst	375	17.8	1.3	33
+n639	Ontbijtspek	Spek ontbijt- Ontbijtspek	312	15.7	0.5	27.5
+n640	Leverworst	Worst lever- Leverworst	294	14.5	1.8	25.3
+n641	Bacon	Bacon	188	18.5	0.5	12.4
+n642	Roompate	Pate room- Roompate	360	9.6	5.7	33
+n643	Casselerrib gerookt/gekookt	Casselerrib gerookt/gekookt	130	18.3	2.8	5.1
+n644	Koffie bereid	Koffie bereid	1	0.2	0.1	0
+n645	Thee bereid	Thee bereid	0	0	0	0
+n650	Kool rode met appeltjes diepvries gekookt	Kool rode m appeltjes diepvries gekookt	57	1.1	9.9	1
+n651	Spinazie a la creme diepvries gekookt	Spinazie a la creme diepvries gekookt	44	2.9	0.8	3
+n653	Ontbijtproduct Rice Krispies Kellogg's	Ontbijtproduct Rice Krispies Kellogg's Ontbijtgranen rice krispies Kellogg's	389	7	86	1.2
+n654	Kaas huttenkase	Kaas huttenkase Cottage cheese	92	11.2	2.3	3.9
+n655	Beschuit volkoren/meergranen	Beschuit volkoren/meergranen	394	14	69	5
+n657	Yoghurtdrank	Yoghurtdrank Drinkyoghurt	57	1.6	12	0.1
+n658	Rijst witte gekookt	Rijst witte gekookt	146	3.2	32.2	0.3
+n659	Pasta witte gemiddeld gekookt	Pasta witte gem gekookt Macaroni/spaghetti/tagliatelle/noedels/mie/vermicelli witte gem gekookt	142	5.1	27.7	0.9
+n660	Bonen bruine blik/glas	Bonen bruine blik/glas Bruine bonen blik/glas	120	6.5	18	0.7
+n664	Grapefruitsap	Sap grapefruit- Grapefruitsap	34	0.5	7.3	0
+n665	Bakbanaan rijp rauw	Banaan bak- rijp rauw Bakbanaan/bakbanen plantain rijp rauw	138	1.3	32	0
+n667	Cassave rauw	Cassave rauw Maniokwortel rauw	142	0.6	33.5	0.2
+n668	Taro rauw	Taro rauw Chinese tajer rauw/Chinese tayer rauw	119	1.4	26.2	0.2
+n669	Yam rauw	Yam rauw	124	1.5	28.2	0.3
+n670	Pomtajer rauw	Pomtajer rauw Tajerknol rauw/Pomtayer rauw	136	2	31	0
+n671	Aardappel zoete rauw	Aardappel zoete rauw Bataat zoete rauw	91	1.2	19.7	0.3
+n672	Agoemawiwiri rauw	Agoemawiwiri rauw	60	5	7	1
+n673	Amsoi rauw	Amsoi rauw Mosterblad rauw	32	2.5	3.2	0.3
+n674	Antroewa rauw	Antroewa rauw Afrikaanse aubergine	30	1	6	0
+n675	Dagoeblad rauw	Dagoeblad rauw Waterspinazie/kangkoeng rauw	34	3	5	0
+n676	Kaisoi rauw	Kaisoi rauw	32	3	5	0
+n677	Klaroen rauw	Klaroen rauw	56	4	7	1
+n679	Kousenband rauw	Kousenband rauw Bonen kousenband rauw	43	3	7	0
+n680	Okra rauw	Okra rauw Oker rauw	23	1.9	1.8	0.2
+n681	Poeng rauw	Poeng rauw	31	1	6	0
+n682	Pompoen rauw	Pompoen rauw	14	0.7	2	0.2
+n683	Sopropo rauw	Sopropo rauw Bitterkomkommer rauw	15	1	0.9	0.2
+n684	Tajerblad rauw	Tajerblad rauw Tayerblad/boterblad	19	2	2	0
+n685	Bonen black eyed gedroogd	Bonen black eyed gedroogd	367	23	62	2
+n686	Spliterwten gele/groene gedroogd	Erwten split- gele/groene gedroogd Splitpesie erwten gedroogd	359	22	61	2
+n689	Avocado	Avocado	186	2	1.8	18.4
+n690	Guave (met roze vruchtvlees)	Guave (met roze vruchtvlees)	75	2.6	10.9	1
+n691	Limoen	Limoen Lemmetje	41	0.7	7.7	0.2
+n692	Mango	Mango	66	0.6	14.3	0.2
+n693	Papaja	Papaja	39	0.5	7.8	0.3
+n694	Tamarinde	Tamarinde	301	3	72	0
+n695	Cassavemeel	Meel cassave- Cassavemeel	354	0.9	82.7	0.5
+n696	Maismeel	Meel mais- Maismeel	363	6.1	76.7	1.7
+n697	Bojo cassavetaart Surinaams	Bojo cassavetaart Surinaams	214	1.9	31	8.6
+n698	Rundvlees gezouten rauw Surinaams	Rundvlees gezouten rauw Surinaams Surinaams zoutvlees rauw	201	14.5	0	15.8
+n699	Rundvlees gezouten gedroogd Surinaams	Rundvlees gezouten gedroogd Surinaams Surinaams zoutvlees gedroogd	305	65	0	5
+n702	Garnalen gezouten gedroogd	Garnalen gezouten gedroogd	274	63	1	2
+n703	Bakkeljauw (gedroogde gezouten kabeljauw)	Bakkeljauw (gedroogde gezouten kabeljauw) Kabeljauw/klipvis gedroogd gezouten	355	82	0	3
+n704	Garnalenpasta trassie	Garnalenpasta trassie	208	37	2.5	5
+n712	Zilvervliesrijst rauw	Rijst zilvervlies- rauw Zilvervliesrijst onbereid	357	8.3	73.5	2.6
+n713	Stroopwafel gemiddeld	Wafel stroop- gem Stroopwafel gemiddeld	473	3.8	70.2	19.3
+n714	Kaas blauwschimmel Roquefort	Kaas blauwschimmel Roquefort	357	19	0	31
+n716	Kaas Saint Paulin/Port Salut	Kaas Saint Paulin/Port Salut	341	21.5	0	28.2
+n717	Melkchocolade met hazelnoten	Chocolade melk- m hazelnoten Melkchocolade m hazelnoten	562	7.7	50.2	35.9
+n718	Kaas Parmezaanse	Kaas Parmezaanse	404	40	0	27
+n719	Roomkaas zachte Mon Chou	Kaas room- zachte Mon Chou Roomkaas verse Mon Chou	316	6.8	2.4	31
+n721	Kaas Limburgse	Kaas Limburgse	283	21	2	21
+n722	Kaas Gruyere	Kaas Gruyere	433	29	1.4	34.5
+n724	Kaas Emmentaler	Kaas Emmentaler	387	29	0	30
+n725	Kaas Cheddar	Kaas Cheddar	415	25.5	0.1	34.4
+n726	Kaas blauwschimmel Bluefort	Kaas blauwschimmel Bluefort Blauwschimmelkaas Bluefort	405	17.9	0	37
+n727	Bonbon met likeur	Bonbon m likeur	383	3.3	49.2	16.6
+n728	Roomkaas zachte Boursin	Kaas room- zachte Boursin Roomkaas zachte boursin/kaas verse boursin	411	7.5	3	41
+n729	Halvanaise	Halvanaise	400	1	9	40
+n736	Vanillepudding	Pudding vanille- Vanillepudding	89	3.9	13.7	2
+n737	Instantaardappelpuree gemiddeld bereid	Aardappelpuree instant- gem bereid	83	2.9	14.1	1.5
+n747	Mineraalwater met en zonder koolzuur gemiddeld	Mineraalwater m en z koolzuur gem Mineraalwater naturel (zonder/met koolzuur)	0	0	0	0
+n749	Vlaaivulling blik	Vlaaivulling blik	99	0.5	23	0.1
+n750	Marshmallows	Marshmallows	329	4.6	77.3	0.1
+n751	Drop Engelse	Drop Engelse	394	3.7	82	5.2
+n752	Winegum/fruitgom	Winegum/fruitgom Fruitgum	319	5	74.2	0.2
+n757	Soep heldere met soepgroente en vermicelli	Soep heldere m soepgroente en vermicelli	17	0.7	2.5	0.4
+n758	Soep heldere met vlees (rund/kip)	Soep heldere m vlees (rund/kip)	39	4.9	0.3	2
+n759	Soep heldere met soepgroente	Soep heldere m soepgroente	10	0.4	1	0.3
+n760	Soep heldere met vlees (rund/kip) en vermicelli	Soep heldere m vlees (rund/kip) en vermicelli	46	5.1	1.9	2
+n761	Soep heldere met vlees (rund/kip) en soepgroente	Soep heldere m vlees (rund/kip) en soepgroente	36	4.1	0.9	1.7
+n762	Soep heldere met vlees (rund/kip), soepgroente en vermicelli	Soep heldere m vlees (rund/kip), soepgroente en vermicelli	42	4.4	2.1	1.7
+n763	Soep gebonden met soepgroente	Soep gebonden m soepgroente	36	0.7	2.7	2.4
+n764	Soep gebonden met vlees (rund/kip)	Soep gebonden m vlees (rund/kip)	64	4.9	2.1	3.9
+n765	Maaltijdsoep met peulvruchten zonder vlees	Soep maaltijd- m peulvruchten z vlees Erwtensoep/bonensoep z vlees en m groente	58	3.3	7	1
+n766	Maaltijdsoep met peulvruchten en vlees	Soep maaltijd- m peulvruchten en vlees Erwtensoep/bonensoep m vlees en m groente	99	6.3	9.3	3.3
+n767	Chocolademousse huishoudelijk bereid	Mousse chocolade- huishoudelijk bereid Chocolademousse huishoudelijk bereid	301	8.9	27.4	16.8
+n782	Theeworst	Worst thee- Theeworst	329	12	0.5	31
+n783	Palingworst	Worst paling- Palingworst	308	13	4	26.6
+n784	Achterham	Ham achter- Achterham	134	18	2.5	5.7
+n785	Schouderham	Ham schouder- Schouderham	133	16.4	2.4	6.2
+n787	Ragout met vlees	Ragout m vlees	101	8.4	3.9	5.7
+n788	Goulash	Goulash	112	10.5	2.5	6.6
+n789	Boterkoek	Koek boter- Boterkoek	456	4.6	49.7	26.1
+n790	Amandelspijs met ei	Amandelspijs m ei	446	10.3	45.1	24.2
+n791	Soep heldere met vermicelli	Soep heldere m vermicelli	15	0.5	2.4	0.4
+n792	Soep gebonden met vlees (rund/kip) en soepgroente	Soep gebonden m vlees (rund/kip) en soepgroente	55	2.9	3.2	3.3
+n796	Worst incl leverproducten gemiddeld	Worst incl leverproducten gem	343	15.7	2.5	29.9
+n797	Soep op groentebasis bereid pakje	Soep op groentebasis bereid pakje Groentesoep pakje bereid	23	0.5	3.3	0.8
+n798	Soep op vleesbasis bereid pakje	Soep op vleesbasis bereid pakje Kippensoep/rundvleessoep pakje bereid	13	0.7	2	0.2
+n799	Soep op peulvruchtenbasis bereid pakje	Soep op peulvruchtenbasis bereid pakje Erwtensoep/bonensoep pakje bereid	45	2.7	6.2	0.5
+n800	Soep op groentebasis kant-en-klaar blik/zak/pak	Soep op groentebasis kant-en-klaar blik/zak/pak Groentesoep blik/zak/pak kant-en-klaar	47	1.3	5.7	1.9
+n801	Soep op vleesbasis kant-en-klaar blik/zak/pak	Soep op vleesbasis kant-en-klaar blik/zak/pak Kippensoep blik/zak/pak kant-en-klaar	25	2	2.5	0.7
+n802	Soep op peulvruchtenbasis kant-en-klaar blik/zak/pak	Soep op peulvruchtenbasis kant-en-klaar blik/zak/pak Erwtensoep/bonensoep blik/zak/pak kant-en-klaar	80	4	9.5	2.3
+n804	Schapenkaas vers	Kaas schapen- vers Schapenkaas vers	238	17	0	18.8
+n805	Kruidenbitter Jagermeister	Kruidenbitter Jagermeister	294	0	14	0
+n807	Fruitspread met zoetstof	Spread fruit- m zoetstof Jam m zoetstof/Suikervrije jam/Fruitspread z suiker	156	0.4	59.2	0.2
+n809	Santen kokoscreme vast	Santen kokoscreme vast Santen klappercreme vast	686	6.8	12.9	67.3
+n810	Filet americain	Filet americain	240	14.2	3	18.8
+n811	Pasta volkoren rauw	Pasta volkoren rauw Macaroni/spaghetti volkoren onbereid	344	13.3	64	2.2
+n812	Room zure	Room zure	134	3	3.4	12
+n813	Schol rauw	Schol rauw	76	16.4	0	1.2
+n814	Vissticks gebakken in zonnebloemolie	Vissticks gebakken in zonnebloemolie	239	16.4	13.9	13
+n815	Vissticks onbereid	Vissticks onbereid	194	13	17	8
+n817	Schol gebakken	Schol gebakken	194	22	2	10.9
+n818	Lekkerbekje gefrituurd in plantaardige olie	Lekkerbekje gefrituurd in plantaardige olie	210	19	8.2	11.2
+n819	Kabeljauw gekookt	Kabeljauw gekookt	105	23	1	1
+n820	Kabeljauw rauw	Kabeljauw rauw	75	17.5	0	0.6
+n822	Bakbokking gebakken	Bokking bak- gebakken Panharing gebakken	299	21.6	3	22.2
+n823	Peper zwarte/witte	Peper zwarte/witte	332	11	52	3
+n824	Mosterd	Mosterd	129	6.7	6.6	7.8
+n825	Nootmuskaat	Nootmuskaat	536	6	45	36
+n826	Kaneel	Kaneel	316	4	56	3
+n827	Komijnzaad gedroogd	Komijnzaad gedroogd	427	18	34	22
+n828	Kruidnagel	Kruidnagel	431	6	52	20
+n829	Bieslook vers	Bieslook vers	62	4	8	1
+n830	Knoflook rauw	Knoflook rauw	158	6.4	31	0.5
+n831	Kervel vers	Kervel vers	44	4	3.6	1
+n832	Gemberwortel	Gemberwortel	81	1.8	15.7	0.8
+n833	Appelcarre	Appelcarre	278	3.7	38.6	11.7
+n835	Kwarktaart	Taart kwark- Kwarktaart/kwarkgebak	218	5.5	21.4	12.2
+n836	Zandkoekje	Koekje zand- Zandkoekje	479	4.6	53.5	27
+n838	Sesamzaad zonder schil	Sesamzaad z schil	632	22.7	1.8	57.4
+n839	Sojabonen gedroogd	Bonen soja- gedroogd Sojabonen gedroogd	418	35.9	15.8	18.6
+n841	Zout met toegevoegd jodium	Zout m toegevoegd jodium Jozo zout	0	0	0	0
+n842	Bouillonpoeder	Bouillonpoeder	197	20.2	17.8	5.1
+n843	Worstenbroodje diepvries bereid in oven	Broodje worsten- diepvries bereid in oven Worstenbroodje diepvries bereid in oven	369	11	38	19
+n844	Dressing naturel zonder olie	Dressing naturel z olie	32	0	7.9	0
+n845	Candybar Twix	Candybar Twix	495	4.5	64.6	23.9
+n847	Gierst rauw	Gierst rauw Gierst onbereid	368	11.8	69.4	4.2
+n848	Grapefruit op siroop blik/glas	Grapefruit op siroop blik/glas	66	0.5	15.5	0
+n849	Venkel rauw	Venkel rauw	17	1	2	0
+n850	Groente zoetzuur atjar tjampoer glas	Groente zoetzuur atjar tjampoer glas	42	1	7.6	0.2
+n851	Paprika zoetzuur glas	Paprika zoetzuur glas	16	0.9	2	0.1
+n852	Selderijsalade lunch/borrel	Salade selderij- lunch/borrel Selderij-/selleriesalade lunch/borrel	206	1	9.1	17.6
+n853	Gado gado zonder rijst en zonder ei	Gado gado z rijst en z ei	103	3.7	5	7
+n854	Vruchtentaart van biscuitdeeg met slagroom	Taart vruchten- v biscuitdeeg m slagroom Vruchtentaart/gebak v biscuitdeeg m slagroom	228	3.1	21.8	14.1
+n855	Speculaas gevulde	Speculaas gevulde	437	7.2	47.1	23.9
+n856	Rosti onbereid	Rosti onbereid	123	2.5	21.5	2.5
+n857	Madeira	Madeira	166	0	10	0
+n858	Juspoeder	Juspoeder	342	10.8	55.2	8.2
+n859	Aroma vloeibaar	Aroma vloeibaar Maggi e.d. vloeibaar aroma	70	10.6	6.4	0.1
+n860	Strooiaroma	Aroma strooi- Aromat e.d. strooiaroma	176	9.9	25	3.9
+n861	Bietensap	Sap bieten- Bietensap	34	0.9	7.7	0
+n862	Milkshake met vers fruit	Milkshake m vers fruit	97	2.4	17.2	1.9
+n863	Vruchtenyoghurt volle	Yoghurt vruchten- volle Vruchtenyoghurt vol	97	3.7	12.7	3.1
+n865	Kipsate met saus bereid	Sate kip- m saus bereid Kipsate m saus bereid	175	13.1	9.1	9.3
+n866	Fruitgom pectine gesuikerd	Fruitgom pectine gesuikerd Vruchtenkoekje/snoep op pectinebasis vruchtensmaak	341	0.3	84.2	0.3
+n867	Lijnzaad	Lijnzaad	477	19	13	31
+n869	Sojameel	Meel soja- Sojameel volvet	429	39.1	7.6	22.9
+n870	Sojadrink zonder suiker	Drink soja- z suiker Sojadrink naturel	35	3.4	1	1.8
+n871	Sojapasta miso	Sojapasta miso	130	11.7	6.2	5
+n872	Zonnebloempitten	Zonnebloempitten	647	18	13	56.5
+n873	Meergranenbiscuit Liga Evergreen krenten	Biscuit meergranen- Liga Evergreen krenten	390	6.9	67	9.1
+n875	Appel met schil gemiddeld	Appel m schil gem	56	0.3	12	0.2
+n876	Pinda's gezouten	Pinda's gezouten Aardnoten gezouten/zoute pinda's	620	24.8	13.2	50.5
+n878	Croissants uit blik afgebakken	Croissants uit blik afgebakken	421	7	46	22.6
+n879	Boter gezouten	Boter gezouten Roomboter gezouten	737	0.7	1.1	81.2
+n880	Smeltjus onbereid pakje	Smeltjus onbereid pakje	650	1	4	70
+n882	Kaas Kernhemmer 60+	Kaas Kernhemmer 60+	443	18.6	0	40.6
+n883	Kaas Old Amsterdam 48+	Kaas Old Amsterdam 48+	404	26	0	33
+n884	Paprika rode rauw	Paprika rode rauw Paprika rood rauw	25	0.8	4.3	0.1
+n885	Paprika rode gekookt	Paprika rode gekookt Paprika rood gekookt	28	0.9	5.1	0.1
+n893	Varkenssate met saus bereid	Sate varkens- m saus bereid Varkenssate m saus bereid	158	11.9	9.3	7.9
+n898	Roomboterpasteibakje	Pasteibakje roomboter- Pasteitje roomboter- bakje ongevuld	570	8.9	43.4	39.6
+n899	Pasteibakje zonder roomboter	Pasteibakje z roomboter Pasteitje z roomboter bakje ongevuld	566	8.4	43.9	39.1
+n901	Worstenbroodje	Broodje worsten- Worstenbroodje	382	11.8	34.2	21.8
+n908	Soepballetjes blik	Soepballetjes blik Gehaktballetjes soep- blik	189	10	3.5	15
+n912	Frambozenpudding met rode bessensaus	Pudding frambozen- m rode bessensaus Frambozenpudding met bessensaus	104	3.4	17.6	2.2
+n917	Vruchtenkwark halfvolle	Kwark vruchten- halfvolle Vruchtenkwark halfvol/Kwark vanille- halfvol	109	5.9	12.8	3.5
+n918	Schol gekookt	Schol gekookt	98	19	1	2
+n919	Koolvis (Atlantisch) gekookt	Koolvis (Atlantisch) gekookt	114	25	0	1.5
+n920	Broccoli gekookt	Broccoli gekookt	27	3.9	0.8	0.3
+n921	Broccoli rauw	Broccoli rauw	27	2.9	0.7	0.7
+n922	Courgette rauw	Courgette rauw	18	1.3	2.3	0.2
+n923	Perensap	Sap peren- Perensap	39	0.1	9.5	0
+n925	Ontbijtkoek volkoren	Koek ontbijt- volkoren Ontbijtkoek volkoren	308	3.1	67.7	1.7
+n927	Kaas 20+ natriumarm	Kaas 20+ natriumarm	264	36.7	0	13
+n928	Kaas 40+ natriumarm	Kaas 40+ natriumarm	339	29.4	0	24.6
+n929	Melkchocolade suikervrij	Chocolade melk- suikervrij Suikervrije melkchocolade	485	7.1	47.8	34.7
+n930	Pleegzusterbloedwijn	Wijn pleegzusterbloed- Pleegzuster Bloedwijn	154	0	14	0
+n931	Vruchtenkwark magere	Kwark vruchten- magere Vruchtenkwark mager	80	8.6	10.3	0.2
+n938	Griesmeelpudding met rode bessensaus	Pudding griesmeel- m rode bessensaus Griesmeelpudding met rode bessensaus	113	2.8	20.5	2.2
+n940	Vanillepudding met aardbeiensaus	Pudding vanille- m aardbeiensaus Vanillepudding met aardbeiensaus	112	4.1	18.8	2.3
+n943	Bitterbal bereid in oven	Bitterbal bereid in oven	302	11	23	18
+n944	Vleeskroket bereid in oven	Kroket vlees- bereid in oven	204	8.9	20.9	9
+n948	Rosti bereid zonder vet	Rosti bereid z vet	149	1.9	22.8	5.1
+n950	Gist vers	Gist vers	66	11.4	1	0.4
+n951	Sperziebonen gekookt	Bonen sperzie- gekookt Sperziebonen/haricots verts gekookt	25	1.8	2.2	0.4
+n952	Boerenkool diepvries gekookt	Kool boeren- diepvries gekookt Boerenkool diepvries gekookt	37	2	2.5	1.6
+n953	Doperwten diepvries gekookt	Doperwten diepvries gekookt	92	6	14.8	0
+n954	Sperziebonen diepvries gekookt	Bonen sperzie- diepvries gekookt Sperziebonen diepvries gekookt	34	1.8	5.4	0.1
+n957	Asperge witte gekookt	Asperge witte gekookt	21	1	3	0.3
+n958	Biet rode gekookt	Biet rode gekookt Rode bieten gekookt/Kroten gekookt	30	1.2	4.6	0.1
+n959	Boerenkool rauw	Kool boeren- rauw Boerenkool rauw	33	3	1.6	0.6
+n960	Schorseneren gekookt	Schorseneren gekookt	84	1	17	1
+n961	Snijbonen gekookt	Bonen snij- gekookt Snijbonen gekookt	23	1.8	1.9	0
+n962	Tuinbonen gekookt	Bonen tuin- gekookt Tuinbonen gekookt	45	5	4	0
+n963	Doperwten gekookt	Doperwten gekookt	69	4	11	0
+n964	Peultjes gekookt	Peultjes gekookt	33	2	5	0
+n966	Courgette gekookt	Courgette gekookt	19	1.5	2.3	0.1
+n967	Venkel gekookt	Venkel gekookt	17	1	2	0
+n969	Kapucijners gekookt	Kapucijners gekookt	127	9.5	15.7	0.9
+n970	Linzen groene en bruine gekookt	Linzen groene en bruine gekookt	99	8.8	11.6	0.7
+n971	Sojabonen gekookt	Bonen soja- gekookt Sojabonen gekookt	123	10.6	4.6	5.5
+n972	Erwten groene gekookt	Erwten groene gekookt	126	8.4	17.2	0.8
+n975	Knackebrod sesam	Knackebrod sesam Cracker knackebrod sesam	421	12.8	67.8	9.8
+n976	Knackebrod lichtgewicht	Knackebrod lichtgewicht Cracker knackebrod lichtgewicht	334	10	59	1.5
+n980	Sportvoeding reep Isostar Energy Bar	Sportvoeding reep Isostar Energy Bar Sportvoeding energiereep isostar high/long energy	399	5	72.5	9.3
+n982	Aardappelen zonder schil gekookt gemiddeld	Aardappelen z schil gekookt gem	83	1.9	17.4	0.3
+n995	Soep op groentebasis natriumarm bereid	Soep op groentebasis natriumarm bereid Groentesoep natriumarm	22	0.8	4	0.2
+n1007	Granaatappel	Granaatappel	91	1	17	1
+n1008	Toetje met room	Toetje m room	105	2.5	15.3	3.8
+n1010	Vijgen vers	Vijgen vers	84	1	19	0
+n1011	Roggebrood volkoren natriumarm	Roggebrood volkoren natriumarm Fries/donker roggebrood natriumarm	201	5.6	37.6	1.3
+n1013	Paneermeel	Paneermeel	357	11.6	69.9	1.6
+n1014	Zilvervliesrijst gekookt	Rijst zilvervlies- gekookt Zilvervliesrijst gekookt	131	3.1	26.4	1
+n1015	Tarwe gebroken bulgur rauw	Tarwe gebroken bulgur rauw Bulgur onbereid	340	12.3	63.4	1.3
+n1017	Tarweroggebrood volkoren	Tarweroggebrood volkoren Volkorenbrood tarwerogge	234	9.7	40.9	1.9
+n1018	Roggevlokken	Vlokken rogge- Roggevlokken	318	8.1	57	1.7
+n1019	Boekweitgrutten	Grutten boekweit- Boekweitgrutten	353	7.5	76.4	1.4
+n1020	Bakmeel zelfrijzend	Meel bak- zelfrijzend Zelfrijzend bakmeel	334	9.8	69.2	1
+n1021	Artisjok rauw	Artisjok rauw	49	2	9.5	0
+n1022	Beschuit natriumarm	Beschuit natriumarm	399	14	71	6
+n1023	Rijstebloem verrijkt met vitamine B1	Bloem rijste- verrijkt m vit B1 Rijstebloem verrijkt	380	7.5	85.3	0.9
+n1025	Gist gedroogd	Gist gedroogd	390	48	36	6
+n1056	Kiwi groene	Kiwi groene	62	0.9	10.8	0.8
+n1057	Kaki / Sharonvrucht	Kaki / Sharonvrucht Persimon	77	0.5	18.6	0
+n1065	Glucosepoeder	Glucosepoeder Druivensuiker/Dextrose	364	0	91	0
+n1074	Passievrucht	Passievrucht Maracuja	52	2.6	5.7	0.4
+n1076	Kefir	Kefir	40	3.5	3.1	1.5
+n1087	Molsla rauw	Sla mol- rauw Molsla/ paardenbloemblad rauw	55	3	8	1
+n1090	Lychee	Lychee	72	0.9	16.1	0.1
+n1094	Pate/smeerworst vegetarisch op basis van voedingsgist	Pate/smeerworst vegetarisch obv voedingsgist Pate Tartex e.d.	218	4.6	9.3	17.5
+n1095	Kikkererwten gekookt	Erwten kikker- gekookt Kikkererwten gekookt	138	7.6	15.9	3
+n1096	Zalm gerookt	Zalm gerookt	188	21.8	0.8	10.8
+n1097	Kaviaar	Kaviaar Kuit van de steur	281	24	0	20.5
+n1098	Inktvis rauw	Inktvis rauw	73	16	0	1
+n1099	Kumquat	Kumquat	52	0.9	9.1	0.5
+n1100	Haring in (zoet)zuur	Haring in (zoet)zuur Zure haring	208	16	0	16
+n1101	Wijngaardslakken	Slakken wijngaard- Escargots	85	16	2	1.4
+n1104	Rookkaas 45+	Kaas rook- 45+ Rookkaas	331	21.2	1.8	26.2
+n1105	Watermeloen	Meloen water- Watermeloen	36	0.5	8	0
+n1106	Suikermeloen	Meloen suiker- Suikermeloen/honingmeloen	30	0.9	6.3	0
+n1108	Kaas Rambol	Kaas Rambol	291	13.6	2.3	25
+n1109	Smeerkaas 60+ Kiri	Kaas smeer- 60+ Kiri Smeerkaas Kiri 60+	330	8.5	2	32
+n1110	Kaas Stilton	Kaas Stilton	388	21.3	0.1	33.4
+n1111	Kaas Camembert 30+	Kaas Camembert 30+	223	24	0	14
+n1112	Kaas rauwmelkse 48+	Kaas rauwmelkse 48+ Boerenkaas 48+/Rauwmelkse kaas 48+	392	26	0	32
+n1113	Kaas 48+ natriumarm	Kaas 48+ natriumarm	381	26.1	0	30.7
+n1116	Meloen op siroop blik/glas	Meloen op siroop blik/glas	80	0.5	19	0
+n1119	Doperwten extra fijn natriumarm blik/glas	Doperwten extra fijn natriumarm blik/glas	51	4	6.5	0
+n1127	Citroensap vers	Sap citroen- vers Citroensap	47	0.4	8	0
+n1132	Tomatengroentensap	Sap tomatengroenten- Tomatengroentensap	21	1	4	0
+n1133	Champignon natriumarm blik/glas	Champignon natriumarm blik/glas	18	2.1	0.2	0.4
+n1134	Kruidenbitter Berenburg	Kruidenbitter Berenburg	189	0	0	0
+n1136	Andijvie diepvries onbereid	Andijvie diepvries onbereid	9	1	0.3	0
+n1139	Doperwten met wortelen diepvries onbereid	Doperwten m wortelen diepvries onbereid	58	3.8	7.1	0.4
+n1141	Groentemix Mexico Melange diepvries onbereid	Groentemix Mexico Melange diepvries onbereid	85	4.5	12	0.9
+n1143	Snijbonen diepvries onbereid	Bonen snij- diepvries onbereid Snijbonen diepvries onbereid	28	1.9	3.6	0.1
+n1144	Soepgroente diepvries onbereid	Groente soep- diepvries onbereid Soepgroente diepvries onbereid	25	2	3	0
+n1146	Spinazie gesneden diepvries onbereid	Spinazie gesneden diepvries onbereid	20	2.3	1.1	0.3
+n1147	Spruitjes diepvries gekookt	Spruitjes diepvries gekookt	47	2.3	5.6	0.7
+n1148	Tuinbonen diepvries onbereid	Bonen tuin- diepvries onbereid Tuinbonen diepvries onbereid	87	7.5	9.3	0.6
+n1150	Aardappelschijfjes/-partjes ed diepvries onbereid	Aardappelschijfjes/-partjes ed diepvries onbereid Aardappelpartjes/-schijfjes ed diepvries onbereid	134	2.5	21.2	3.8
+n1151	Vleeswaren >30 g vet gemiddeld	Vleeswaren >30 g vet gem	393	16.4	2.6	35.1
+n1152	Worst salami	Worst salami	392	18.7	0.9	34.8
+n1155	Gehakt gebraden (vleeswaar)	Gehakt gebraden (vleeswaar) Gebraden gehakt (vleeswaar)	304	12.8	5.6	25.6
+n1156	Tomatengroentensap natriumarm	Sap tomatengroenten- natriumarm Tomatengroentensap natriumarm	21	1	4	0
+n1157	Augurk zoetzuur natriumarm	Augurk zoetzuur natriumarm	17	1.1	2.8	0
+n1158	Zilverui zoetzuur natriumarm glas	Ui zilver- zoetzuur natriumarm glas Zilveruitjes zoetzuur glas natriumarm	21	1	3	0
+n1159	Zilverui zoetzuur zonder suiker glas	Ui zilver- zoetzuur z suiker glas Zilveruitjes zoetzuur suikervrij	21	1	3	0
+n1160	Augurk zoetzuur zonder suiker	Augurk zoetzuur z suiker	14	1.2	1.1	0.3
+n1161	Komkommerschijven zoetzuur glas	Komkommerschijven zoetzuur glas	9	0.7	1	0
+n1162	Worst gekookte	Worst gekookte Gelderse gekookte worst/kookworst	357	11.3	3.7	33
+n1171	Vleeswaren 20-30 g vet gemiddeld	Vleeswaren 20-30 g vet gem	310	13.7	2.9	26.9
+n1172	Vleeswaren 10-20 g vet gemiddeld	Vleeswaren 10-20 g vet gem	213	14.9	3.2	15.5
+n1182	Appelmoes zonder suiker blik/glas	Appelmoes z suiker blik/glas Appelpuree/appelcompote suikervrij blik/glas	48	0.2	10.7	0
+n1187	Bamboespruiten blik/glas	Bamboespruiten blik/glas	33	2	6	0
+n1211	Vleeswaren <10 g vet gemiddeld	Vleeswaren <10 g vet gem	144	18.4	2.5	6.5
+n1212	Mineraalzout natriumarm LoSalt	Zout mineraal- natriumarm LoSalt Mineraalzout natriumarm Losalt	0	0	0	0
+n1213	Ketjap zout	Ketjap zout Ketjap asin/Sojasaus zout	211	2.8	50	0
+n1214	Ketjap zoet natriumarm	Ketjap zoet natriumarm Ketjap manis natriumarm/Sojasaus zoet natriumarm	238	4.5	55	0
+n1215	Ketjap zoet	Ketjap zoet Ketjap manis/Sojasaus zoet	234	3.5	55	0
+n1216	Smaakversterker mononatriumglutamaat Ve-tsin	Smaakversterker mononatriumglutamaat Ve-tsin	0	0	0	0
+n1220	Basilicum gedroogd	Basilicum gedroogd	244	23	10.1	4.1
+n1221	Chilipoeder	Chilipoeder	373	12	32	17
+n1223	Kerrie djawa	Kerrie djawa	370	12	36.5	14
+n1224	Kervel gedroogd	Kervel gedroogd	303	23	38	4
+n1225	Cayennepeper rood	Peper cayenne- rood Cayennepeper rode	379	12	32	17
+n1226	Majoraan gedroogd	Majoraan gedroogd Marjolein gedroogd	319	13	42	7
+n1227	Mosterd natriumarm	Mosterd natriumarm	126	6.5	3.1	9.5
+n1228	Oregano gedroogd	Oregano gedroogd	360	11	49	10
+n1229	Paprikapoeder	Paprikapoeder	359	15	35	13
+n1230	Peterselie gedroogd	Peterselie gedroogd	309	22	41	4
+n1231	Rozemarijn gedroogd	Rozemarijn gedroogd	374	5	46	15
+n1232	Sambal oelek	Sambal oelek	36	1.6	4.9	0.7
+n1233	Sambal oelek natriumarm	Sambal oelek natriumarm	50	3	4	2
+n1234	Sambal gebakken	Sambal gebakken	250	4.4	15.5	18.5
+n1235	Bladselderij vers	Selderij blad- vers	16	1	2	0
+n1236	Serehpoeder	Serehpoeder Citroengras poeder	216	5	30	3
+n1238	Leverworst hausmacher	Worst lever- hausmacher Leverworst hausmacher	266	15.4	5.2	20.4
+n1239	Smeerleverworst	Worst smeerlever- Smeerleverworst	319	12.3	3	28.6
+n1242	Vruchten op eigen sap blik/glas	Vruchten op eigen sap blik/glas Vruchten op sap blik/glas	48	0.6	10.3	0.1
+n1253	Knackebrod vezelrijk	Knackebrod vezelrijk Cracker knackebrod vezelrijk	350	13	48	6.5
+n1255	Makreel in water blik	Makreel in water blik	257	18.6	0	20.3
+n1256	Marsepein	Marsepein	420	5.3	64.2	15.3
+n1260	Mayonaiseproduct met yoghurt	Mayonaiseproduct m yoghurt Yofresh/Mayonaise met yoghurt	281	0.9	13	25
+n1278	Babyvoeding maaltijd 6 mnd	Babyvoeding maaltijd 6 mnd Olvarit e.d. maaltijd 6 mnd	72	3.3	8.7	2.3
+n1279	Kindervoeding maaltijd 15 mnd	Kindervoeding maaltijd 15 mnd Olvarit e.d. maaltijd 15 mnd	70	3.6	9	1.9
+n1280	Babyvoeding fruit 4 mnd	Babyvoeding fruit 4 mnd Olvarit e.d. fruithapje/moes/puree 4 mnd	58	0.5	13	0.1
+n1281	Babyvoeding groente 4 mnd	Babyvoeding groente 4 mnd Olvarit e.d. groentehapje/moes/puree 4 mnd	50	1.3	9.7	0.2
+n1294	Vruchtendrank met zuivel Taksi met suiker	Vruchtendrank m zuivel Taksi m suiker Limonade vruchten-/frisdrank Taksi m suiker	32	0.1	7.9	0
+n1297	Rookspek vet bereid	Spek rook- vet bereid Spekblokjes vet bereid	505	25	0	45
+n1302	Roomkaas zachte Paturain	Kaas room- zachte Paturain Roomkaas zachte Paturain/kaas verse Paturain	354	7	2.3	35.3
+n1305	Kip zonder vel rauw	Kip z vel rauw	139	20.5	0	6.3
+n1306	Soepkip met vel rauw	Kip soep- m vel rauw Soepkip met vel rauw	247	19	0	19
+n1310	Scholfilet gebakken/gestoofd	Scholfilet gebakken/gestoofd	112	18.9	0.5	3.8
+n1311	Chocoladehagelslag gemiddeld	Hagelslag chocolade- gem Chocoladehagelslag gem	449	5.7	69.3	15.3
+n1312	Cracker luchtige Cracottes natural	Cracker luchtige Cracottes natural	381	12	75	2.8
+n1314	Kippenei gebakken	Ei kippen- gebakken Kippeneieren gebakken	220	14.4	0.9	17.6
+n1315	Kabeljauwfilet gebakken/gestoofd	Kabeljauwfilet gebakken/gestoofd	118	21.5	0.6	3.3
+n1317	Kip/bout zonder vel gegrild	Kip/bout z vel gegrild	188	28.5	0.6	7.9
+n1321	Haverbiscuit Liga HaverKick	Biscuit haver- Liga HaverKick	397	5	65	12
+n1326	Gehakt hoh rul gebakken	Gehakt hoh rul gebakken Half om half gehakt rul bereid	317	30.1	0.4	21.6
+n1338	Ontbijtproduct Olvarit pap tarwe en rogge 8+ mnd	Ontbijtproduct Olvarit pap tarwe en rogge 8+ mnd Ontbijtgranen Olvarit pap licht volkoren 8+ mnd	376	11.6	72	2.1
+n1356	Meergranenbiscuit Liga Evergreen ov smaken	Biscuit meergranen- Liga Evergreen ov smaken	387	6.4	68	8.6
+n1361	Tarwebrood wit Turks	Tarwebrood wit Turks Turks brood wit/pide/somun	250	8.5	49.3	1.5
+n1364	Turks fruit	Turks fruit Turkisch delight/helva/lokum	372	0	92.9	0
+n1365	Baklava	Baklava Gebak noten-honing	461	10.4	49.2	24.5
+n1366	Tulumba tatlisi gefrituurde soesjes Turks	Tulumba tatlisi gefrituurde soesjes Turks Turkse soesjes in suikerstroop tulumba tatlisi	391	4.4	54.8	16.9
+n1367	Worst droge sucuk Turks	Worst droge sucuk Turks	446	20.4	6.7	37.5
+n1368	Worst salam Turks	Worst salam Turks	271	14.8	6.5	20.6
+n1369	Kikkererwten geroosterd leblebi Turks	Kikkererwten geroosterd leblebi Turks	400	21.3	53.6	8.1
+n1370	Druivenblad glas	Druivenblad glas	33	3.3	1.8	0
+n1371	Tafelzuur tursu Turks	Tafelzuur tursu Turks	24	0.6	3.9	0
+n1375	Rundergehakt kofte Turks bereid	Gehakt runder- kofte Turks bereid Turkse kofte rundergehakt bereid	251	25.8	8.2	12.6
+n1376	Schapengehakt kofte Turks bereid	Gehakt schapen- kofte Turks bereid Turkse kofte schapengehakt bereid	203	22.6	3.8	10.6
+n1377	Groenteschotel met vlees turlu Turks bereid	Groenteschotel m vlees turlu Turks bereid	74	4.1	6.8	2.9
+n1380	Sojadessert verrijkt met calcium en vitamines	Dessert soja- verrijkt m calcium en vitamines Sojadessert/Plantaardige alternatief voor vla	85	3.1	13.4	1.9
+n1381	Sojadrink met suiker verrijkt met calcium en vitamines	Drink soja- m suiker verrijkt m calcium en vitamines Sojadrink gezoet verrijkt m calcium en vitamines	37	3	3	1.4
+n1382	Kaas 30+ gemiddeld	Kaas 30+ gem Kaas 30+ Milner/Beemster/Linessa e.d.	280	30.1	0	17.7
+n1389	Drop gemiddeld	Drop gem	333	8.4	73.2	0.4
+n1390	Rundergehaktbal met ei gebakken	Gehaktbal runder- m ei gebakken Rundergehaktbal met ei gebakken	308	27	5.2	19.8
+n1391	Spek mager bereid	Spek mager bereid	424	25.7	0.3	35.5
+n1392	Kipfilet bereid	Kipfilet bereid	158	30.9	0	3.8
+n1393	Ui gebakken in plantaardige olie	Ui gebakken in plantaardige olie Uien gebakken	58	1.3	5.4	3
+n1395	Roggebrood volkoren/roggetarwebrood bruin gemiddeld	Roggebrood volkoren/roggetarwebrood bruin gem Roggebrood donker en licht gem	196	5.8	36.1	1.3
+n1397	Tomaat gestoofd	Tomaat gestoofd Tomaten gestoofd	59	0.9	1.9	5.1
+n1398	Boerenkool glas	Kool boeren- glas Boerenkool glas	25	2.4	0.9	0.6
+n1399	Ijsbergsla rauw	Sla ijsberg- rauw Ijsbergsla rauw	14	1	1.4	0.2
+n1400	Runderbiefstuk rauw	Runderbiefstuk rauw	108	22.9	0	1.8
+n1401	Runderbiefstuk van de haas rauw	Runderbiefstuk v de haas rauw Rundertournedos rauw/Ossenhaas rauw	116	23.7	0	2.3
+n1402	Runderentrecote rauw	Runderentrecote rauw	165	23	0	8.1
+n1404	Runderbaklappen rauw	Runderbaklappen rauw	103	21.2	0	2
+n1405	Rundergehakt rauw	Gehakt runder- rauw Rundergehakt rauw	225	18.9	0.2	16.5
+n1406	Runderklapstuk rauw	Runderklapstuk rauw	137	19.8	0	6.4
+n1407	Runderlever rauw	Lever runder- rauw Runderlever rauw	129	21	1.9	4.2
+n1408	Runderpoulet rauw	Runderpoulet rauw	106	22.1	0	2
+n1409	Runderrollade rauw	Runderrollade rauw Runder lenderollade rauw	109	23.2	0.2	1.7
+n1410	Runderrosbief rauw	Runderrosbief rauw	122	22.9	0	3.4
+n1411	Runderschenkel rauw	Runderschenkel rauw	117	22.6	0	3
+n1412	Runderriblappen rauw	Runderriblappen rauw	166	20.1	0	9.5
+n1413	Runder doorregen lappen rauw	Runder doorregen lappen rauw	147	20.6	0	7.2
+n1414	Rundersukadelappen rauw	Rundersukadelappen rauw	135	21.3	0	5.5
+n1415	Rundertartaar rauw	Rundertartaar rauw	137	21.1	0.3	5.7
+n1416	Rundertong rauw	Rundertong rauw	188	17.3	0	13.2
+n1417	Varkensbraadworst rauw	Varkensbraadworst rauw Varkenssaucijs rauw	226	16.8	0.6	17.2
+n1418	Varkensfiletlappen rauw	Varkensfiletlappen rauw	128	23.3	0	3.9
+n1419	Varkensfricandeau rauw	Varkensfricandeau rauw Fricandeau varkens- rauw	120	22.9	0	3.2
+n1420	Varkenshamlappen rauw	Varkenshamlappen rauw	114	22.2	0	2.8
+n1421	Varkensgehakt rauw	Gehakt varkens- rauw Varkensgehakt rauw	177	20.1	0.3	10.7
+n1422	Varkenshaas rauw	Varkenshaas rauw	105	22.4	0	1.7
+n1423	Varkenshamschijf rauw	Varkenshamschijf rauw	191	19.8	0	12.4
+n1424	Varkenshaaskarbonade rauw	Varkenshaaskarbonade rauw	156	23.2	0	7
+n1425	Varkensschouderkarbonade rauw	Varkensschouderkarbonade rauw	186	19.1	0	12.2
+n1426	Varkenslever rauw	Lever varkens- rauw Varkenslever rauw	129	21.3	0.2	4.8
+n1427	Varkenskrabbetjes rauw	Varkenskrabbetjes rauw	250	18.3	0	19.6
+n1429	Varkensoester rauw	Varkensoester rauw	115	23.5	0	2.4
+n1430	Varkensschouderlappen rauw	Varkensschouderlappen rauw	133	20.7	0	5.5
+n1431	Slavink rauw	Vink sla- rauw Slavink rauw	266	15.3	3.3	21.2
+n1432	Speklap rauw	Speklap rauw	320	16.5	0	28.2
+n1434	Gehakt hoh rauw	Gehakt hoh rauw Half om half gehakt rauw	233	19.2	0.3	17.2
+n1435	Hamburger rauw	Hamburger rauw	239	16.8	2.2	18
+n1436	Kalfsentrecote rauw	Kalfsentrecote rauw	150	21.4	0	7.2
+n1437	Kalfsvink rauw	Vink kalfs- rauw Blinde vink kalfs- rauw/kalfsvink rauw	159	20.7	0	8.5
+n1438	Kalfsfricandeau rauw	Kalfsfricandeau rauw	111	22	0	2.6
+n1439	Kalfslever rauw	Lever kalfs- rauw Kalfslever rauw	108	17.7	2	3.3
+n1440	Kalfsschenkel rauw	Kalfsschenkel rauw	112	21.3	0	2.9
+n1441	Kalfstong rauw	Kalfstong rauw	168	17.6	0	10.9
+n1442	Kalfszwezerik rauw	Kalfszwezerik rauw	89	18.4	0	1.7
+n1443	Lamsbout rauw	Lamsbout rauw	174	19.2	0	10.8
+n1444	Gehakt lams-/schapen- rauw	Gehakt lams-/schapen- rauw Lamsgehakt/schapengehakt rauw	218	19.3	0	15.7
+n1445	Lamskarbonade rauw	Lamskarbonade rauw Lamskotelet rauw	223	19.2	0	16.3
+n1446	Lamszadel rauw	Lamszadel rauw	256	18.6	0	20.2
+n1447	Lamsschouder rauw	Lamsschouder rauw	187	20	0	11.9
+n1450	Chocolade puur suikervrij	Chocolade puur suikervrij Suikervrije pure chocolade	454	5.3	42.1	33
+n1451	Melkchocolade met hazelnoten zonder suiker	Chocolade melk- m hazelnoten z suiker Suikervrije melkchocolade m hazelnoten	498	8.9	46.5	35.4
+n1454	Biet rode zoetzuur glas	Biet rode zoetzuur glas Rode bieten zoetzuur glas/Kroten zoetzuur glas	37	0.5	7.6	0.1
+n1455	Aardappelpureepoeder gemiddeld	Aardappelpureepoeder gem	368	8.6	70.2	4.6
+n1456	Frites voorgebakken diepvries onbereid	Frites voorgebakken diepvries onbereid Patat/friet voorgebakken diepvries onbereid	146	2.3	24.4	3.8
+n1457	Aardappelen gebakken	Aardappelen gebakken	119	1.8	16.5	4.8
+n1458	Seitan gekruid	Seitan gekruid Seitan vegetarisch product	198	28.4	4	7.2
+n1459	Tarwekrentenbrood volkoren	Tarwekrentenbrood volkoren Krentenbrood volkoren	253	9.3	46.2	1.9
+n1460	Ontbijtkoek gember	Koek ontbijt- gember Ontbijtkoek met gember/Gemberkoek	318	2.7	70.7	2.1
+n1461	Sesampasta tahin met toegevoegd zout	Pasta sesam- tahin m toegevoegd zout Sesampasta tahin	585	21.9	1.8	51.7
+n1462	Ananassap	Sap ananas- Ananassap	47	0.5	11.2	0
+n1463	Vruchtendrank 2 of meer vruchten	Vruchtendrank 2 of meer vruchten Multivruchtendrank/duodrank	43	0.2	10.7	0
+n1464	Chocolademelk halfvolle	Melk chocolade- halfvolle Chocolademelk halfvolle	76	3.3	11.9	1.6
+n1465	Likeur <15 vol% alc	Likeur <15 vol% alc Likoret e.d.	200	0	29	0
+n1466	Likeur >25 vol% alc	Likeur >25 vol% alc Amaretto e.d./Grand marnier e.d./Cointreau e.d.	291	0	29	0
+n1468	Bier zwaar >7 vol% alcohol	Bier zwaar >7 vol% alcohol	64	0.5	4.3	0
+n1469	Banketbakkersroom	Room banketbakkers- Banketbakkersroom/gele room	143	3.6	22.9	4.1
+n1470	Berliner bol	Berliner bol	293	5.3	44.4	10
+n1471	Biscuit met chocolade	Biscuit m chocolade Chocoladebiscuit	479	7.3	65.8	20
+n1472	Creme au beurre	Creme au beurre Botercreme	567	0.6	40.4	44.8
+n1473	Donut ongevuld	Donut ongevuld	358	6	35.5	21.1
+n1474	Waterijs	IJs water- Waterijs	75	0.2	18	0.2
+n1475	Slagroomsoes	Soes slagroom- Slagroomsoes	283	4.1	15.1	22.9
+n1476	Schuimtaart met creme au beurre	Taart schuim- m creme au beurre Schuimtaart/schuimgebak m creme au buerre	391	4.6	50.7	18.7
+n1477	Koekje suikervrij	Koekje suikervrij	433	6.6	63.7	21.4
+n1478	Kruimelvlaai met vruchten	Vlaai kruimel- m vruchten Kruimelvlaai	199	3.3	30.9	6.4
+n1479	Taart Mon Chou-	Taart Mon Chou- Gebak mon chou	330	2.5	33.2	20.5
+n1480	Koekje PiM's sinaasappel	Koekje PiM's sinaasappel Lu pim's original	373	3.6	60	12.5
+n1481	Rijstwafel naturel met (zee)zout	Wafel rijst- naturel m (zee)zout Rijstwafel naturel met (zee)zout	392	7.8	81.3	3.2
+n1483	Stamppot boerenkool zonder vlees bereid	Stamppot boerenkool z vlees bereid Boerenkoolstamppot z vlees bereid	82	1.9	11.6	2.6
+n1484	Uitjes gebakken kant-en-klaar	Uitjes gebakken kant-en-klaar Fruitjes kant-en-klaar	590	6	40	44
+n1485	Stamppot wortel/ui zonder vlees bereid	Stamppot wortel/ui z vlees bereid Hutspot z vlees bereid	63	1.1	10	1.6
+n1486	Stamppot zuurkool zonder vlees bereid	Stamppot zuurkool z vlees bereid Zuurkoolstamppot z vlees bereid	68	1.5	10.1	2
+n1487	Kaas Brie 60+	Kaas Brie 60+	369	17	1	33
+n1488	Kaassouffle diepvries onbereid	Kaassouffle diepvries onbereid	304	8.1	32.8	15.4
+n1489	Kaas verse light 8% vet	Kaas verse light 8% vet Kaas verse light boursin/paturain e.d.	132	11.3	2.5	8.5
+n1491	Lasagne bolognese koelverse maaltijd	Lasagne bolognese koelverse maaltijd Lasagne met vlees en saus koelverse maaltijd	162	9	12.1	8.4
+n1492	Jus gemiddeld ongebonden bereid zonder juspoeder	Jus gem ongebonden bereid z juspoeder	340	0.2	0.3	37.6
+n1493	Taart hartige van brooddeeg met groente/kaas/ei	Taart hartige v brooddeeg m groente/kaas/ei Quiche v brooddeeg m groente/kaas/ei	159	7.9	13.5	7.8
+n1496	Vissalade lunch/borrel	Salade vis- lunch/borrel Vissalade lunch/borrel	304	8.6	6.9	26.8
+n1497	Salade ham-prei- lunch/borrel	Salade ham-prei- lunch/borrel Ham-preisalade lunch/borrel	243	3.6	7	21.9
+n1498	Salade kip-kerrie- lunch/borrel	Salade kip-kerrie- lunch/borrel Kip-kerriesalade lunch/borrel	285	8.8	6.9	24.3
+n1499	Eisalade lunch/borrel	Salade ei- lunch/borrel Eiersalade/eisalade lunch/borrel	255	7.3	5.6	22.3
+n1501	Kruidenmix met gedroogde groente onbereid	Mix kruiden- m gedroogde groente onbereid Mix voor macaroni/spaghetti/chili con carne e.d.	311	9.5	57	3.8
+n1502	Yoghurt halfvolle	Yoghurt halfvolle	50	4.2	4.3	1.5
+n1505	Chips light naturel	Chips light naturel	490	7.3	63.5	22
+n1506	Kaassoesje	Soesje kaas- Kaassoesje	317	6	8.6	28.5
+n1507	Roomborstplaat	Borstplaat room-	346	0.7	79	3.1
+n1508	Bonbon	Bonbon	512	5.5	51.8	30.7
+n1509	Mueslireep met chocolade	Mueslireep m chocolade Chocolademueslireep	472	7.9	61.7	20.2
+n1512	Schnitzel vegetarisch op basis van soja/tarwe onbereid verrijkt met ijzer en vitamine B12	Schnitzel vegetarisch obv soja/tarwe onbereid verrijkt m ijzer en vit B12	192	15.5	14.5	7
+n1515	Saus op basis roux bereid	Saus op basis roux bereid	84	2.4	6.5	5.3
+n1516	Saus op basis groentenat/melk bereid zonder vet	Saus op basis groentenat/melk bereid z vet	46	2.2	7.2	0.9
+n1517	Saus op basis pakje <3% vet bereid	Saus op basis pakje <3% vet bereid	62	1.7	10.6	1.4
+n1518	Saus op basis pakje >3% vet bereid	Saus op basis pakje >3% vet bereid	76	1.2	7.8	4.4
+n1519	Bier alcoholvrij <0,1 vol% alcohol	Bier alcoholvrij <0,1 vol% alcohol Maltbier	26	0.3	6.1	0
+n1520	Bier alcoholarm 0,1-1,2 vol% alcohol	Bier alcoholarm 0,1-1,2 vol% alcohol	22	0.3	4.5	0
+n1521	Vruchtenlimonade light	Limonade vruchten- light Frisdrank light sinas, cassis, bitter lemon e.d.	3	0	0.7	0
+n1522	Frisdrank light zonder cafeine	Frisdrank light z cafeine Cola light z cafeine/7-up e.d. light/tonic light	0	0	0	0
+n1523	Frisdrank light met cafeine	Frisdrank light m cafeine Cola light m cafeine	0	0	0	0
+n1524	Tomatensaus kant-en-klaar glas	Saus tomaten- kant-en-klaar glas Tomatensaus kant-en-klaar	68	1.6	6.9	3.3
+n1528	Bouillon van blokje bereid	Bouillon v blokje bereid	5	0.1	0.3	0.3
+n1530	Boterproduct halfvolle	Boterproduct halfvolle	337	0.3	0.7	37
+n1531	Stamppot rauwe andijvie zonder vlees bereid	Stamppot rauwe andijvie z vlees bereid Andijviestamppot z vlees bereid	65	1.9	12.7	0.4
+n1533	Taart hartige van bladerdeeg met groente/kaas/ei	Taart hartige v bladerdeeg m groente/kaas/ei Quiche v bladerdeeg m groente/kaas/ei	215	8.7	12.7	14.1
+n1536	Runderbiefstuk bereid	Runderbiefstuk bereid	146	29.3	0	3.2
+n1538	Runderentrecote bereid	Runderentrecote bereid	192	31	0	7.5
+n1539	Runderbaklappen bereid	Runderbaklappen bereid	140	27.5	0	3.3
+n1540	Rundergehakt rul gebakken	Gehakt runder- rul gebakken Rundergehakt rul bereid	331	30.4	0.3	23.1
+n1541	Runderklapstuk bereid	Runderklapstuk bereid	187	29.6	0	7.6
+n1542	Runderlever bereid	Lever runder- bereid Runderlever bereid	161	28.1	0	5.4
+n1543	Runderpoulet bereid	Runderpoulet bereid	216	30.9	0	10.2
+n1544	Runderrollade gebakken	Runderrollade gebakken Runder lenderollade bereid	157	33.5	0.2	2.3
+n1545	Runderrosbief bereid	Runderrosbief bereid	156	27.2	0.2	5.1
+n1546	Runderschenkel bereid	Runderschenkel bereid	140	27.5	0	3.3
+n1547	Runderriblappen bereid	Runderriblappen bereid	230	34.1	0	10.4
+n1548	Runder doorregen lappen bereid	Runder doorregen lappen bereid	212	34.6	0	8.2
+n1549	Rundersukadelappen bereid	Rundersukadelappen bereid	189	33.4	0	6.1
+n1550	Rundertartaar bereid	Rundertartaar bereid	186	30.1	0.3	7.2
+n1551	Varkensbraadworst bereid	Varkensbraadworst bereid Varkenssaucijs bereid	246	22.4	0.6	17.1
+n1552	Varkensfiletlappen bereid	Varkensfiletlappen bereid	157	28.7	0	4.7
+n1553	Varkensfricandeau bereid	Varkensfricandeau bereid	158	31.2	0	3.7
+n1554	Varkenshamlappen bereid	Varkenshamlappen bereid	167	31.1	0	4.7
+n1555	Varkensgehakt gebakken	Gehakt varkens- gebakken Varkensgehakt bereid	243	26.4	0.2	15.2
+n1556	Varkenshaas bereid	Varkenshaas bereid	142	28.7	0	3
+n1557	Varkenshamschijf bereid	Varkenshamschijf bereid	308	37.1	0	17.7
+n1558	Varkenshaaskarbonade bereid	Varkenshaaskarbonade bereid	179	28.5	0	7.3
+n1559	Varkensschouderkarbonade bereid	Varkensschouderkarbonade bereid	308	37.1	0	17.7
+n1560	Varkenslever bereid	Lever varkens- bereid Varkenslever bereid	164	27.9	0	5.8
+n1561	Varkenskrabbetjes bereid	Varkenskrabbetjes bereid	246	22.4	0.6	17.1
+n1563	Varkensoester bereid	Varkensoester bereid	142	28.7	0	3
+n1564	Varkensschouderlappen bereid	Varkensschouderlappen bereid	170	27.6	0	6.6
+n1565	Slavink gebakken	Vink sla- gebakken Slavink bereid	277	20.7	1	21.1
+n1568	Gehaktbal hoh met ei gebakken	Gehaktbal hoh m ei gebakken Half om half gehaktbal bereid	262	20.5	5.3	17.4
+n1569	Hamburger bereid	Hamburger bereid	255	22.5	0.9	17.9
+n1570	Kalfsentrecote bereid	Kalfsentrecote bereid	166	27.5	0	6.3
+n1571	Kalfsvink gebakken	Vink kalfs- gebakken Blinde vink kalfs- bereid/kalfsvink bereid	186	30.1	0.3	7.2
+n1572	Kalfsfricandeau bereid	Kalfsfricandeau bereid	121	25.2	0	2.2
+n1573	Kalfslever bereid	Lever kalfs- bereid Kalfslever bereid	172	27.9	2	5.8
+n1574	Kalfsschenkel bereid	Kalfsschenkel bereid	140	27.5	0	3.3
+n1575	Lamsbout bereid	Lamsbout bereid	256	25.6	0	17.1
+n1576	Lamsgehakt gebakken	Gehakt lams- gebakken Lamsgehakt bereid	252	30.4	0.3	14.4
+n1577	Lamskarbonade bereid	Lamskarbonade bereid Lamskotelet bereid	350	25.8	0	27.5
+n1578	Lamszadel bereid	Lamszadel bereid	308	24.7	0	23.2
+n1579	Lamsschouder bereid	Lamsschouder bereid	284	27.9	0	19.1
+n1583	Mosselen gebakken/gefrituurd in plantaardige olie	Mosselen gebakken/gefrituurd in plantaardige olie	268	17.2	7.2	19
+n1584	Inktvisringen gefrituurd in plantaardige olie	Inktvisringen gefrituurd in plantaardige olie	440	26.2	13.8	31.1
+n1585	Heilbot gerookt	Heilbot gerookt	211	19.4	0	14.8
+n1586	Makreelfilet gerookt	Makreelfilet gerookt	301	21.1	0	24.1
+n1587	Kweekzalm rauw	Zalm kweek- rauw	179	20	0	11
+n1588	Ansjovis in olie blik	Ansjovis in olie blik	208	25	0.1	11.9
+n1589	Tonijn in olie blik	Tonijn in olie blik	206	27	0.1	10.8
+n1590	Tonijn in water blik	Tonijn in water blik	109	24.9	0	1
+n1595	Chili con carne	Chili con carne	134	8.3	10.5	5.6
+n1599	Fructosepoeder	Fructosepoeder	396	0	99	0
+n1601	Rundergehaktbal zonder ei gebakken	Gehaktbal runder- z ei gebakken Rundergehaktbal z ei gebakken	304	26.5	5.5	19.4
+n1605	Bokking gestoomd	Bokking gestoomd Warm gerookte haring	231	20.8	0.5	16.2
+n1607	Sprotfilet gerookt	Sprotfilet gerookt	212	19.9	0	14.8
+n1608	Makreel bereid in magnetron zonder toev	Makreel bereid in magnetron z toev	248	24.4	0	16.7
+n1609	Makreel in olie blik	Makreel in olie blik	267	20	0.1	20.7
+n1610	Kweekzalm bereid in magnetron zonder toev	Zalm kweek- bereid in magnetron z toev	220	25.2	0	13.2
+n1611	Forel bereid in magnetron zonder toev	Forel bereid in magnetron z toev	140	24.5	0	4.6
+n1612	Regenboogforel bereid in magnetron zonder toev	Forel regenboog- bereid in magnetron z toev Regenboogforel/zalmforel bereid in magnetron	167	23.7	0	8
+n1613	Kabeljauw bereid in magnetron zonder toev	Kabeljauw bereid in magnetron z toev	98	23.5	0	0.4
+n1614	Schelvis bereid in magnetron zonder toev	Schelvis bereid in magnetron z toev	100	22.3	0	1.2
+n1615	Koolvis (Atlantisch) bereid in magnetron zonder toev	Koolvis (Atlantisch) bereid in magnetron z toev	108	24.5	0	1.2
+n1616	Wijting bereid in magnetron zonder toev	Wijting bereid in magnetron z toev	101	22.1	0	1.4
+n1617	Schol bereid in magnetron zonder toev	Schol bereid in magnetron z toev	140	29	0	2.6
+n1618	Schar/tongschar bereid in magnetron zonder toev	Schar/tongschar bereid in magnetron z toev	119	23.9	0	2.6
+n1619	Tong bereid in magnetron zonder toev	Tong bereid in magnetron z toev	116	24.5	0	2.1
+n1620	Bot bereid in magnetron zonder toev	Bot bereid in magnetron z toev	106	21.9	0	2
+n1621	Poon bereid in magnetron zonder toev	Poon bereid in magnetron z toev	171	26.1	0	7.4
+n1622	Roodbaars bereid in magnetron zonder toev	Baars rood- bereid in magnetron z toev Roodbaars bereid in magnetron	128	22.3	0	4.3
+n1623	Zeewolf bereid in magnetron zonder toev	Zeewolf bereid in magnetron z toev	127	25.2	0	2.9
+n1624	Paling bereid in magnetron zonder toev	Paling bereid in magnetron z toev	207	24.3	0	12.2
+n1625	Zeepaling bereid in magnetron zonder toev	Paling zee- bereid in magnetron z toev	199	24.3	0	11.4
+n1627	Kuit/hom gebakken	Kuit/hom gebakken	262	13.9	3.9	21.2
+n1628	Kuit/hom van bokking	Kuit/hom v bokking	155	24.5	0	6.3
+n1629	Viskuit gekleurd glas	Kuit vis- gekleurd glas Kaviaar surrogaat/viskuit gekleurd	126	19	0	5.5
+n1630	Mosselen in zuur glas	Mosselen in zuur glas	106	17.2	2.2	3.1
+n1631	Garnalen in water blik	Garnalen in water blik	115	24.3	0.1	1.9
+n1632	Pijlinktvis bereid in magnetron zonder toev	Inktvis pijl- bereid in magnetron z toev	146	25.8	0	4.7
+n1633	Kip met vel bereid	Kip m vel bereid	226	25.3	0	13.8
+n1634	Kipfilet rauw	Kipfilet rauw	109	23.3	0	1.8
+n1635	Kip zonder vel bereid	Kip z vel bereid	183	27.3	0	8.2
+n1641	Kiprollade bereid	Kiprollade bereid	166	24	1.7	7
+n1642	Kiprollade rauw	Kiprollade rauw	175	20.6	0.2	10.3
+n1643	Kipnuggets bereid in oven	Kipnuggets bereid in oven	259	14.4	18.4	13.7
+n1644	Kipnuggets bereid met frituurvet	Kipnuggets bereid m frituurvet Kipnuggets gefrituurd	277	17.5	12.2	17.1
+n1645	Kipburger gepaneerd bereid	Kipburger gepaneerd bereid	307	14.5	9.9	23.2
+n1646	Varkenslappen bereid	Varkenslappen bereid	204	29.8	0.4	9.2
+n1647	Varkensribkarbonade bereid	Varkensribkarbonade bereid Varkenskotelet bereid	177	28.4	0	7.1
+n1650	Geitenkaas verse	Kaas geiten- verse Geitenkaas naturel vers	207	13.4	1	16.6
+n1651	Gerstemoutstroop	Stroop gerstemout- Gerstemoutstroop	283	4.4	66.4	0
+n1652	Maismoutstroop	Stroop maismout- Maismoutstroop	287	2.3	69.4	0
+n1653	Rijstmoutstroop	Stroop rijstmout- Rijstmoutstroop	292	0.3	72.6	0
+n1655	Diksap geconcentreerd	Diksap geconcentreerd Limonadesiroop diksap geconcentreerd	242	0.2	60	0
+n1656	Wortelsap	Sap wortel- Wortelsap	29	0.4	6.4	0.2
+n1657	Zuurkoolsap	Sap zuurkool- Zuurkoolsap	7	0.7	1.1	0
+n1663	Rundvlees <5 g vet rauw gemiddeld	Rundvlees <5 g vet rauw gem	108	22.6	0	2
+n1664	Rundvlees >5 g vet rauw gemiddeld	Rundvlees >5 g vet rauw gem	218	18.4	1.5	15.3
+n1665	Rundvlees <10 g vet bereid gemiddeld	Rundvlees <10 g vet bereid gem	163	30.2	0	4.7
+n1666	Rundvlees >10 g vet bereid gemiddeld	Rundvlees >10 g vet bereid gem	290	26.9	1.2	19.7
+n1667	Varkensvlees <5 g vet rauw gemiddeld	Varkensvlees <5 g vet rauw gem	126	21.8	2.8	3
+n1668	Varkensvlees 5-14 g vet rauw gemiddeld	Varkensvlees 5-14 g vet rauw gem	165	20	0.5	9.1
+n1669	Varkensvlees >15 g vet rauw gemiddeld	Varkensvlees >15 g vet rauw gem	283	16.1	0.5	24
+n1670	Varkensvlees <10 g vet bereid gemiddeld	Varkensvlees <10 g vet bereid gem	158	28.8	0	4.7
+n1671	Varkensvlees 10-19 g vet bereid gemiddeld	Varkensvlees 10-19 g vet bereid gem	260	28.4	0.3	16.1
+n1672	Varkensvlees >19 g vet bereid gemiddeld	Varkensvlees >19 g vet bereid gem	365	21.2	1.1	30.5
+n1673	Kalfsvlees <5 g vet gemiddeld rauw	Kalfsvlees <5 g vet gem rauw	105	22	0	1.8
+n1674	Kalfsvlees >5 g vet gemiddeld rauw	Kalfsvlees >5 g vet gem rauw	159	20.4	0	8.6
+n1675	Lamsvlees >10 g vet rauw gemiddeld	Lamsvlees >10 g vet rauw gem	221	19.3	0	16
+n1676	Vlees <5 g vet excl lever rauw gemiddeld	Vlees <5 g vet excl lever rauw gem	113	22.8	0.7	2.1
+n1677	Vlees >5 g vet excl lever rauw gemiddeld	Vlees >5 g vet excl lever rauw gem	211	18.6	1.1	14.7
+n1678	Aardappelschijfjes diepvries gefrituurd in plantaardige olie	Aardappelschijfjes diepvries gefrituurd in plantaardige olie Aardappelpartjes/-schijfjes diepvries gefrituurd	229	3.1	28	10.9
+n1679	Ovenfrites diepvries bereid in oven	Frites oven- diepvries bereid in oven Patat/ovenfriet diepvries bereid in oven	213	3.8	32.6	6.6
+n1680	Aardappelkroketten diepvries bereid	Aardappelkroketten diepvries bereid	239	3.4	28.2	12
+n1699	Kaaskoekje	Koekje kaas- Kaaskoekje/Kaaszoutje/Kaas-krakeling/stengel/bolletje	495	13.3	41.9	30.1
+n1719	Melk halfvolle verrijkt met calcium	Melk halfvolle verrijkt m calcium Calciumverrijkte melk halfvolle	46	3.4	4.9	1.5
+n1720	Vla volle overige smaken	Vla volle overige smaken	87	2.1	13.6	2.6
+n1721	Vanilleyoghurt halfvolle	Yoghurt vanille- halfvolle Vanilleyoghurt halfvol	72	2.9	11.4	1.3
+n1722	Griesmeelpap	Pap griesmeel- Griesmeelpap	93	3	14	2.9
+n1723	Kaas 20+	Kaas 20+	246	34.5	0	12
+n1724	Kaas 50+	Kaas 50+	380	22.9	0	32.1
+n1725	Gatenkaas Hollandse 45+	Kaas gaten- Hollandse 45+ Hollandse gatenkaas Maasdammer/Leerdammer e.d.	370	27.6	0	28.5
+n1726	Kaas 40+ Leidse/Friese nagel-	Kaas 40+ Leidse/Friese nagel- Nagelkaas friese/leidse 40+	341	27.3	0	25.7
+n1764	Babyvoeding fruit 12 mnd	Babyvoeding fruit 12 mnd Olvarit e.d. fruithapje/moes/puree 12 mnd	64	0.6	14.4	0.1
+n1770	Kindervoeding maaltijd 18 mnd	Kindervoeding maaltijd 18 mnd Olvarit e.d. maaltijd 18 mnd	82	3.3	10.5	2.6
+n1771	Leverkaas/Berliner leverworst	Leverkaas/Berliner leverworst	319	12.3	4.5	27.6
+n1772	Varkensfricandeau gebraden (vleeswaar)	Varkensfricandeau gebraden (vleeswaar) Gebraden fricandeau (vleeswaar)	117	21.6	1.3	2.8
+n1773	Zult zure	Zult zure Zure zult/hoofdkaas	264	12.5	1.7	23
+n1774	Tongenworst	Worst tongen- Tongenworst	247	17.2	2	18.8
+n1775	Ontbijtspek gegrild	Spek ontbijt- gegrild Ontbijtspek gegrild	261	15.2	0.5	22.1
+n1776	Achterham gegrild	Ham achter- gegrild Achterham gegrild	119	18.9	1.8	3.9
+n1777	Beenham	Ham been- Beenham	127	18.3	2.2	5
+n1779	Knackebrod volkoren	Knackebrod volkoren Cracker knackebrod volkoren	363	10.9	64	4
+n1788	Varkensribkarbonade rauw	Varkensribkarbonade rauw Varkenskotelet rauw	150	22.6	0	6.6
+n1789	Varkensschnitzel ongepaneerd bereid	Varkensschnitzel ongepaneerd bereid	142	28.3	0	3.2
+n1790	Varkensschnitzel ongepaneerd rauw	Varkensschnitzel ongepaneerd rauw	109	22.6	0	2
+n1791	Room spuitbus met suiker	Room spuitbus m suiker	305	2.3	11	28
+n1792	Maaltijdvervanger Modifast Intensive Muesli	Maaltijdvervanger Modifast Intensive Muesli	358	35	38	5.8
+n1802	Knackebrod Sandwich Wasa	Knackebrod Sandwich Wasa Cracker knackebrod sandwich wasa	476	10.7	46.8	25
+n1803	Saus oosterse kant-en-klaar glas/zak	Saus oosterse kant-en-klaar glas/zak Orientaalse saus kant-en-klaar glas/zak	64	1.5	13.3	0.4
+n1808	Creme fraiche	Creme fraiche	293	2.6	2.8	30
+n1809	Kaas 45+	Kaas 45+	357	25.4	0	27.3
+n1810	Vruchtenlimonadesiroop Karvan Cevitam	Siroop vruchtenlimonade- Karvan Cevitam Limonadesiroop/ranja Karvan Cevitam	177	0.1	44	0
+n1811	Kousenband gekookt	Kousenband gekookt Bonen kousenband gekookt	29	2.7	2.5	0.2
+n1812	Nectarine	Nectarine	36	1	6.5	0.1
+n1813	Melkdrank Yakult original	Melkdrank Yakult original	66	1.3	15	0
+n1832	Yoghurtdrank Vifit vruchten	Yoghurtdrank Vifit vruchten Drinkyoghurt vifit vruchten	55	3.1	8.3	0.8
+n1876	Komkommersalade lunch/borrel	Salade komkommer- lunch/borrel Komkommersalade lunch/borrel	238	0.8	6.5	23
+n1877	Vleessalade lunch/borrel	Salade vlees- lunch/borrel Vleessalade lunch/borrel	286	5	8.2	25.7
+n1878	Vruchtendrank Roosvicee Multivit	Vruchtendrank Roosvicee Multivit	36	0.1	8.6	0.1
+n1879	Strooiaroma natriumarm	Aroma strooi- natriumarm Aromat e.d. smaakverfijner natriumarm	235	22.1	27.9	3.6
+n1883	Bouillonpoeder natriumarm	Bouillonpoeder natriumarm	348	5.3	67.4	6.3
+n1885	Water gemiddeld	Water gem Kraanwater gem	0	0	0	0
+n1886	Mangochutney	Chutney mango- Mangochutney	215	0.7	52	0.1
+n1887	Dadels vers	Dadels vers Verse dadels	139	1.5	31.3	0.1
+n1888	Carambola	Carambola Stervrucht/Sterfruit	37	0.5	7.2	0.3
+n1889	Couscous rauw	Couscous rauw Couscous onbereid	363	12	72.1	2.1
+n1890	Gerst hele korrel rauw	Gerst hele korrel rauw Gerstekorrels onbereid	330	10.6	59.7	2.1
+n1891	Mierikswortel rauw	Mierikswortel rauw	80	4.5	11	0.3
+n1892	Paksoi rauw	Paksoi rauw	14	1	1.4	0.2
+n1893	Kaas Bel Paese	Kaas Bel Paese	374	25.4	0.1	30.2
+n1894	Kidneybonen rode gedroogd	Bonen kidney- rode gedroogd Rode kidneybonen gedroogd	295	22.1	36.9	1.4
+n1895	Pecannoten ongebrand ongezouten	Noten pecan- ongebrand ongezouten Pecannoten ongezouten	721	9.2	4.4	72
+n1896	Pistachenoten gezouten	Noten pistache- gezouten Pistachenoten gezouten	592	23.8	10.8	48.3
+n1897	Zeewier kelp rauw	Zeewier kelp rauw	47	1.7	8.3	0.6
+n1898	Zeewier agar agar gedroogd	Zeewier agar agar gedroogd	336	6.2	73.2	0.3
+n1899	Jacobsschelpen rauw	Jacobsschelpen rauw	83	16.8	2.4	0.8
+n1900	Geitenvlees rauw gemiddeld	Geitenvlees rauw gem	103	20.6	0	2.3
+n1901	Varkensnier rauw	Nier varkens- rauw	86	15.5	0	2.7
+n1902	Rundernier rauw	Nier runder- rauw	88	17.2	0	2.1
+n1903	Lamsnier rauw	Nier lams- rauw	91	17	0	2.6
+n1904	Groenten gekookt gemiddeld	Groenten gekookt gem	30	1.7	3.6	0.4
+n1905	Groenten rauw gemiddeld	Groenten rauw gem	20	1	2.6	0.4
+n1906	Fruit vers incl citrus- gemiddeld	Fruit vers incl citrus- gem	61	0.7	12.8	0.2
+n1907	Vleeswaren excl leverproducten gemiddeld	Vleeswaren excl leverproducten gem	230	16.9	2.6	16.7
+n1908	Vleeswaren <10 g vet excl leverprod gemiddeld	Vleeswaren <10 g vet excl leverprod gem	133	18.4	2.5	5.3
+n1909	Worst excl leverproducten gemiddeld	Worst excl leverproducten gem	352	16.3	2.5	30.7
+n1910	Vleeswaren 20-30 g vet excl leverprod gemiddeld	Vleeswaren 20-30 g vet excl leverprod gem	311	13.8	3.2	26.9
+n1911	Vleeswaren >30 g vet excl leverprod gemiddeld	Vleeswaren >30 g vet excl leverprod gem	395	17.6	2	35.1
+n1912	Saus Chinese zoetzure huishoudelijk bereid	Saus Chinese zoetzure huishoudelijk bereid	32	0.4	6.9	0.3
+n1913	Satesaus huishoudelijk bereid met water met vet	Saus sate- huishoudelijk bereid m water m vet Satesaus/pindasaus huish bereid m water m vet	295	8.7	10.8	23.3
+n1914	Brooddeeg (bodem voor pizza/hartige taart) onbereid	Brooddeeg (bodem voor pizza/hartige taart) onbereid Pizzabodem	231	5.6	37.6	5.9
+n1915	Soes ongevuld	Soes ongevuld	223	6	13.8	15.9
+n1916	Slagroom geklopt met suiker	Room slag- geklopt m suiker Slagroom geklopt m suiker	348	2	16.5	30.4
+n1917	Vlaaibodem Limburgse	Vlaaibodem Limburgse	297	7.3	41.3	10.9
+n1932	Sinaasappelsap met vruchtvlees	Sap sinaasappel- m vruchtvlees Sinaasappelsap/jus d'orange m vruchtvlees	42	0.7	8.7	0
+n1933	Tomatengroentensap Appelsientje Tomatientje	Sap tomatengroenten- Appelsientje Tomatientje Tomatengroentensap Appelsientje Tomatientje	14	0.7	2.5	0
+n1934	Tomatensap Appelsientje Zontomaat	Sap tomaten- Appelsientje Zontomaat Tomatensap Appelsientje Zontomaat	17	0.9	2.8	0
+n1935	Noten gemengd gezouten	Noten gemengd gezouten	656	18.3	11	58.3
+n1936	Kalkoenfilet rauw	Kalkoenfilet rauw	110	24.8	0	1.2
+n1937	Chips tortilla naturel	Chips tortilla naturel Maischips/mais-chips/tacoschelp/tortillachips	480	6.8	61.8	22
+n1938	Satesaus op basis pakje bereid	Saus sate- op basis pakje bereid Satesaus/pindasaus op basis pakje bereid	148	4.2	19.8	5.6
+n1939	Kaas blauwschimmel Gorgonzola	Kaas blauwschimmel Gorgonzola	359	19.4	0.1	31.2
+n1943	Zoutjes Japanse mix met pinda's	Zoutjes Japanse mix m pinda's	421	10.9	75.6	8
+n1945	Puddingbroodje	Broodje pudding- Puddingbroodje	214	5.2	38	4.3
+n1953	Plantaardig alternatief voor vruchten-/vanilleyoghurt op basis van soja met suiker verrijkt met calcium en vitamines	Plantaardig alternatief voor vruchten-/vanilleyoghurt obv soja m suiker verrijkt m calcium en vitamines Yoghurtvariatie obv soja m vruchten/vanile	66	3.4	8.7	1.7
+n1955	Kaas Mozzarella gemaakt van koemelk	Kaas Mozzarella gemaakt v koemelk	253	18.7	0.7	19.5
+n1956	Halvarineproduct Becel pro-activ	Halvarineproduct Becel pro-activ	362	0.3	0.3	40
+n1957	Slagroomvla	Vla slagroom- Slagroomvla	120	2.7	15.1	5.4
+n1958	Pap karnemelkse gorte-	Pap karnemelkse gorte- Karnemelkse gortepap	53	3.6	8.1	0.5
+n1961	Halvarineproduct Blue Band Goede Start	Halvarineproduct Blue Band Goede Start	347	0.3	1.1	38
+n1962	Chocoladehagelslag melk	Hagelslag chocolade- melk Chocoladehagelslag melk	455	6.3	70.3	15.6
+n1963	Chocoladehagelslag puur	Hagelslag chocolade- puur Chocoladehagelslag pure	446	5.8	67.4	15.3
+n1964	Chocoladepasta melk	Pasta chocolade- melk Chocoladepasta melk	570	2.4	61	35
+n1965	Melkbiscuit Liga Milkbreak	Biscuit melk- Liga Milkbreak Melkbsicuit Liga Milkbreak	444	9.2	62	17
+n1969	Cake met roomboter	Cake m roomboter	401	5.8	42.9	22.7
+n1972	Roomboterkoekje gemiddeld	Koekje roomboter- gem Roomboterkoekje	448	5.3	60.7	20.1
+n1991	Ontbijtproduct Olvarit pap 8 granen 12+ mnd	Ontbijtproduct Olvarit pap 8 granen 12+ mnd Ontbijtgranen Olvarit pap 8 granen 12+ mnd	378	11.5	72.6	2.2
+n1999	Ontbijtproduct Frosties Kellogg's	Ontbijtproduct Frosties Kellogg's Ontbijtgranen Frosties Kellogg's	375	4.5	87	0.6
+n2002	Ontbijtproduct Coco pops Kellogg's	Ontbijtproduct Coco pops Kellogg's Ontbijtgranen Coco Pops Kellogg's	386	6.3	84	1.9
+n2004	Ontbijtproduct All-Bran Fruit 'n Fibre Kellogg's	Ontbijtproduct All-Bran Fruit 'n Fibre Kellogg's Ontbijtgranen All-bran fruit 'n fibre Kellogg's	380	8	69	6
+n2005	Ontbijtproduct Special K Original Kellogg's	Ontbijtproduct Special K Original Kellogg's Ontbijtgranen Special K original Kellogg's	392	8	84	1.3
+n2006	Ontbijtproduct Smacks Kellogg's	Ontbijtproduct Smacks Kellogg's Ontbijtgranen Smacks Kellogg's	377	7.1	81	1.6
+n2007	Ontbijtproduct Honey pops Loops Kellogg's	Ontbijtproduct Honey pops Loops Kellogg's Ontbijtgranen honey loops Kellogg's	396	9.3	76	4.4
+n2009	Vruchtentaart van zandgebak	Taart vruchten- v zandgebak Vruchtengebak van zandtaartdeeg	248	3.1	31.3	11.8
+n2010	Vruchtentaart van cakedeeg	Taart vruchten- v cakedeeg Vruchtengebak van cakedeeg	197	2.6	25.1	9.2
+n2012	Maaltijdvervanger Modifast Intensive Pudding	Maaltijdvervanger Modifast Intensive Pudding	355	36.8	35.6	4.9
+n2013	Maaltijdvervanger milkshake Modifast Intensive	Maaltijdvervanger milkshake Modifast Intensive	355	36.8	35.7	4.9
+n2024	Sportvoeding Isostar Actifood	Sportvoeding Isostar Actifood	204	0.6	49.8	0
+n2027	Sportvoeding Isostar Powertabs	Sportvoeding Isostar Powertabs	320	0	79.9	0
+n2030	Fijngehakt vegetarisch op basis van mycoproteine onbereid	Gehakt fijn- vegetarisch obv mycoproteine onbereid Quorn fijngehakt	95	14.1	0.7	2.5
+n2031	Stukjes vegetarisch op basis van mycoproteine onbereid	Stukjes vegetarisch obv mycoproteine onbereid Quorn vegetarische stukjes	86	12.6	1.5	2.1
+n2041	Sportdrank AA-Drink Isotone	Sportdrank AA-Drink Isotone	23	0	5.7	0
+n2042	Sportdrank hypertone met koolhydraten	Sportdrank hypertone m koolhydraten	59	0	14.8	0
+n2047	Fijngehakt vegetarisch op basis van soja onbereid	Gehakt fijn- vegetarisch obv soja onbereid	148	20	5.8	3
+n2048	Pinda's dry roasted	Pinda's dry roasted Aardnoten dry roasted	577	24	11	47
+n2049	Meergranenrijst rauw	Rijst meergranen- rauw Meergranenrijst onbereid	351	9	74	1.5
+n2051	Ontbijtproduct Brinta Wake Up drinkontbijt	Ontbijtproduct Brinta Wake Up drinkontbijt Ontbijtgranen Brinta Wake Up drinkontbijt	350	5.7	72.5	1.2
+n2054	Babyvoeding maaltijd 12 mnd	Babyvoeding maaltijd 12 mnd Olvarit e.d. menu 12 mnd	72	3.6	9.6	1.7
+n2056	Babyvoeding fruit 6 mnd	Babyvoeding fruit 6 mnd Olvarit e.d. fruithapje/moes/puree 6 mnd	65	0.6	14.5	0.2
+n2057	Lamsvlees <10 g vet rauw gemiddeld	Lamsvlees <10 g vet rauw gem	158	20.7	0	8.3
+n2058	Schapenvlees <10 g vet gemiddeld rauw	Schapenvlees <10 g vet gem rauw	160	20.5	0	8.7
+n2059	Halvarine 40% vet <17 g verz vetz gezouten	Halvarine 40% vet <17 g verz vetz gezouten	356	0.1	0.5	39.2
+n2060	Halvarineproduct 35% vet <10g verz vetz ongezouten	Halvarineproduct 35% vet <10g verz vetz ongezouten	320	0	1.2	35
+n2063	Margarine 80% vet >24 g verz vetz gezouten	Margarine 80% vet >24 g verz vetz gezouten	719	0.1	0.3	79.7
+n2066	Bak- en braadvet vloeib 97% vet <17g verz vetz gezouten	Bak- en braadvet vloeib 97% vet <17g verz vetz gezouten	878	0.5	0.9	96.9
+n2067	Bak- en braadvet vast 97% vet >17 g verz vetz gezouten	Bak- en braadvet vast 97% vet >17 g verz vetz gezouten	873	0.3	0.5	96.7
+n2068	Frituurvet vloeibaar	Vet frituur- vloeibaar Frituurvet vloeibaar	900	0	0	100
+n2069	Frituurvet vast	Vet frituur- vast Frituurvet vast	900	0	0	100
+n2072	Margarineproduct 60% vet <17 g verz vetz ongez	Margarineproduct 60% vet <17 g verz vetz ongez	541	0.1	0.1	60
+n2077	Margarine vloeibaar 80% vet <17 g verz vetz gezouten	Margarine vloeibaar 80% vet <17 g verz vetz gezouten	735	0	0	81.6
+n2079	Drinkontbijt Coolbest FruitOntbijt	Drinkontbijt Coolbest FruitOntbijt	53	0.8	11.6	0.2
+n2081	Ontbijtproduct Cornflakes	Ontbijtproduct Cornflakes Ontbijtgranen cornflakes	373	7.1	82.7	0.6
+n2083	Mayonaiseproduct met olijfolie	Mayonaiseproduct m olijfolie	642	1.1	1.9	70
+n2086	IJsthee met suiker 5-<7 g KH	IJsthee m suiker 5-<7 g KH Frisdrank icetea 5-<7 g KH	25	0	6.2	0
+n2087	IJsthee light	IJsthee light Frisdrank icetea light	2	0.1	0.2	0.1
+n2088	IJsthee met suiker en zoetstof	IJsthee m suiker en zoetstof Frisdrank icetea m suiker en zoetstof	18	0.1	4.1	0.1
+n2089	Struisvogelvlees rauw	Struisvogelvlees rauw	121	22.9	0.4	3.1
+n2090	Kip drumstick met vel rauw	Kip drumstick m vel rauw	147	19.1	0	7.9
+n2106	Frites bereid met hard vet	Frites bereid m hard vet Patat/friet bereid m hard vet	256	3.1	28	13.9
+n2107	Frites bereid met vloeibaar vet	Frites bereid m vloeibaar vet Patat/friet gefrituurd in vlb vet/Frites snackbar	264	3.1	28	14.8
+n2108	Frites bereid gemiddeld	Frites bereid gem Patat/friet bereid gem	263	3.1	28	14.7
+n2109	Cassave gekookt	Cassave gekookt Maniokwortel gekookt	128	0.5	30.4	0.2
+n2110	Taro gekookt	Taro gekookt Chinese tajer gekookt/Chinese tayer gekookt	102	1.2	22.4	0.2
+n2111	Yam gekookt	Yam gekookt	144	1.7	33	0.3
+n2112	Aardappel zoete gekookt	Aardappel zoete gekookt Bataat zoete gekookt	63	1.7	12.3	0.2
+n2113	Pompoen gekookt	Pompoen gekookt	14	0.6	1.8	0.3
+n2134	Vruchtenlimonade Dubbelfrisss	Limonade vruchten- Dubbelfrisss Frisdrank Dubbelfrisss	22	0	5.5	0
+n2135	Vruchtenlimonade Tintelfruit met suiker	Limonade vruchten- Tintelfruit m suiker Frisdrank Tintelfruit m suiker	22	0	5.4	0
+n2137	Vruchtenlimonade Tintelfruit light	Limonade vruchten- Tintelfruit light Frisdrank light Tintelfruit	12	0	2.9	0
+n2141	Mineraalwater met zoetstof	Mineraalwater m zoetstof Frisdrank Crystal Clear e.d.	0	0	0	0
+n2142	Wijn witte zoete	Wijn witte zoete	96	0.2	5.9	0
+n2144	Appelsap verrijkt met vitamine C	Sap appel- verrijkt m vit C Appelsap m vit c	45	0.2	11.1	0
+n2147	Zoutjes Japanse mix zonder pinda's	Zoutjes Japanse mix z pinda's	387	8.5	86	0.9
+n2157	Pasta volkoren gekookt	Pasta volkoren gekookt Macaroni/spaghetti volkoren gekookt	134	5.6	23.7	0.9
+n2158	Couscous gekookt	Couscous gekookt	121	4	24	0.7
+n2159	Gierst gekookt	Gierst gekookt	123	3.9	23.1	1.4
+n2162	Cafe noir	Cafe noir Biscuit cafe noir	420	3.4	89	5.4
+n2163	Maiszoutje Bugles	Zoutje mais- Bugles	537	6.3	55	32
+n2173	Chips op basis van aardappelvlokken	Chips op basis v aardappelvlokken Pringles e.d.	522	4.2	51.8	32.5
+n2176	Pijnboompitten	Pijnboompitten Noten pijnboompitten	675	16.5	9.8	61.9
+n2177	Basilicum vers	Basilicum vers	48	3.1	5.1	0.8
+n2178	Pesto groene	Pesto groene	444	9	4.4	42.8
+n2190	Brownie met noten	Brownie m noten Chocoladecake brownie met noten	447	5.1	50.9	24.3
+n2218	Sportdrank Extran Energy	Sportdrank Extran Energy	43	0	10.8	0
+n2219	Sportdrank Extran Hydro	Sportdrank Extran Hydro	22	0	5.5	0
+n2221	Babybiscuit en dreumes- Bolletje	Biscuit baby- en dreumes- Bolletje	428	8.5	70.5	12
+n2227	Biscuit fourre	Biscuit fourre Sandwichbiscuit	473	5.5	73.2	17.1
+n2228	Koekje Scholiertje	Koekje Scholiertje Scholiertje melk/puur	493	6.3	62.5	23.5
+n2229	Cracker VitaLU	Cracker VitaLU	445	12.3	67	12.3
+n2231	Rijstwafel met chocolade	Wafel rijst- m chocolade Chocoladerijstwafel	502	6.8	60.3	24.9
+n2232	Fruitbiscuit	Biscuit fruit- Fruitbiscuit sultana e.d.	396	5.5	76.3	7.1
+n2233	Ontbijtkoek met rozijnen	Koek ontbijt- m rozijnen Ontbijtkoek met rozijnen	315	2.7	71.5	1.2
+n2234	Graanreep Hero B'tween	Graanreep Hero B'tween	444	6.9	62	17.7
+n2235	Graanreep zonder suiker	Graanreep z suiker	339	7.3	67.3	10.3
+n2237	Graanreep Special K Kellogg's	Graanreep Special K Kellogg's	400	4.6	79.5	6.5
+n2238	Graanreep met melk Kellogg's	Graanreep m melk Kellogg's Kellogg's reep rice krispies/frosties/coco pops	417	6	72.3	11.3
+n2239	Mueslireep	Mueslireep Granenreep/havermoutreep	455	8.2	64.8	16.8
+n2240	Geitenmelk volle	Melk geiten- volle Geitenmelk volle	64	3.3	4.3	3.7
+n2241	Yoghurtsnack Breaker	Yoghurtsnack Breaker	102	3.4	13.3	3.5
+n2244	Roomyoghurt met vruchten	Yoghurt room- m vruchten Vruchtenyoghurt room-/roomyoghurt m vruchten	141	2.9	13.7	7.8
+n2246	Kwark vruchten-/vanille- magere met zoetstof	Kwark vruchten-/vanille- magere m zoetstof	47	7.2	4.1	0.1
+n2248	Vruchtenkwark Danoontje	Kwark vruchten- Danoontje Vruchtenkwark danoontje	96	6.4	9.9	3
+n2250	IJs Festini	IJs Festini	100	0.2	24	0.2
+n2251	IJs room/vanille- met chocoladecoating	IJs room/vanille- m chocoladecoating Ijs met chocoladelaagje magnum ed	324	4.3	34	18.7
+n2252	IJs room/vanille- met fruitcoating	IJs room/vanille- m fruitcoating Ijs met fruitlaagje Solero e.d.	134	1.5	24	3.5
+n2254	Yoghurtdrank met zoetstof	Yoghurtdrank m zoetstof Drinkyoghurt m zoetstof/optimel drink/arla zin	24	2.7	3.4	0
+n2255	Yoghurtdrank met zoetstof Fristi	Yoghurtdrank m zoetstof Fristi Drinkyoghurt fristi met zoetstof	24	1.8	3.2	0
+n2257	Drinkontbijt Goede Morgen Vifit	Drinkontbijt Goede Morgen Vifit	55	3.4	7.9	0.8
+n2258	Yoghurtdrank Actimel naturel	Yoghurtdrank Actimel naturel Drinkyoghurt Actimel naturel	70	3	10.8	1.6
+n2261	Sojadrink Groeidrink 1-3+ Alpro	Drink soja- Groeidrink 1-3+ Alpro Dreumessojadrink Alpro groeidrink 1-3+	60	2.4	8	2
+n2262	Plantaardig alternatief voor room op basis van soja	Plantaardig alternatief voor room obv soja Sojaroomalternatief soja keuken	161	2.2	2.6	15.7
+n2264	Kaas 10+	Kaas 10+	187	32.2	0.2	6.4
+n2265	Melkdrank Yakult Balance	Melkdrank Yakult Balance	58	1.2	14	0
+n2266	Chocolade witte	Chocolade witte Witte chocolade	552	6.4	58.1	32.6
+n2267	Vla magere met zoetstof	Vla magere m zoetstof	47	3.4	8.2	0
+n2268	Creme fraiche halfvolle	Creme fraiche halfvolle	165	3.1	4	15
+n2271	Pasta glutenvrij rauw	Pasta glutenvrij rauw Macaroni/spaghetti glutenvrij onbereid Schar e.d.	358	9	73.7	2.5
+n2272	Taartbodem van biscuitdeeg	Taartbodem v biscuitdeeg	263	7.5	48.4	4.2
+n2275	Kookroom	Room kook- Kookroom	212	2.4	5	20.2
+n2276	Kookroom light	Room kook- light Kookroom light	101	3.2	5.8	7.2
+n2278	Yoghurt volle Activia met granen/muesli	Yoghurt volle Activia m granen/muesli	104	3.6	12.6	3.6
+n2279	Kookroom Blue Band Finesse voor koken	Room kook- Blue Band Finesse voor koken Kookroomproduct met plt vet finesse voor koken	160	2	4	15
+n2287	Vruchtenlimonadesiroop met suiker en zoetstof 40-45 g KH	Siroop vruchtenlimonade- m suiker en zoetstof 40-45 g KH Limonadesiroop/ranja m suiker en zoetst 40-45 g KH	170	0	42.5	0
+n2289	Vruchtenlimonadesiroop light	Siroop vruchtenlimonade- light Limonadesiroop/ranja light	8	0	1.8	0
+n2290	Kokosmelk	Kokosmelk Klappermelk	173	1.4	2.5	17.4
+n2292	Snoepje suikervrij	Snoepje suikervrij Hoestbonbon/keelpastille/zuurtje suikervrij	240	1.1	89.3	2.1
+n2293	Tomaat in blik	Tomaat in blik Tomaatblokjes in blik/tomaten hele in blik	24	1.1	3.7	0.4
+n2296	Koolvis (Atlantisch) rauw	Koolvis (Atlantisch) rauw	82	18	0	1.1
+n2297	Tonijn rauw	Tonijn rauw	101	23.7	0	0.7
+n2298	Tong rauw (vis)	Tong rauw (vis)	76	14.7	0	1.9
+n2299	Tilapia rauw	Tilapia rauw	86	17.9	0	1.6
+n2300	Rookworst magere gekookt	Worst rook- magere gekookt Magere rookworst gekookt	254	14	3.3	20.5
+n2301	Rookworst runder gekookt	Worst rook- runder gekookt Runderrookworst gekookt	240	13	2	20
+n2302	Knakworst magere blik/glas	Worst knak- magere blik/glas Knakworst/Frankfurter/cocktailworstje mager	136	12	6	7
+n2303	Worst gekookte magere	Worst gekookte magere Gelderse gekookte worst magere/kookworst magere	221	14	3	17
+n2304	Cervelaatworst magere	Worst cervelaat- magere	241	23	0.1	16.5
+n2306	Boterhamworst magere	Worst boterham- magere Boterhamworst magere	163	11.6	6.4	10.1
+n2308	Yoghurtdrank Becel pro-activ	Yoghurtdrank Becel pro-activ Drinkyoghurt becel pro-activ	45	3	4.5	1.5
+n2311	Breezer	Breezer	74	0	9.9	0
+n2312	Roti van bloem (sada roti)	Roti v bloem (sada roti) Surinaams gerecht roti	307	6.9	48.8	8.6
+n2313	Rundvlees gezouten gekookt Surinaams	Rundvlees gezouten gekookt Surinaams Surinaams zoutvlees gekookt	271	27.4	0	17.9
+n2314	Spliterwten gele gekookt	Erwten split- gele gekookt Spliterwten gele gekookt	126	8.4	18.6	0.6
+n2315	Pomtajer bereid zonder vet	Pomtajer bereid z vet Tajerknol bereid z vet/Pomtayer bereid z vet	99	3.4	17.2	0.3
+n2316	Tajerblad bereid zonder vet	Tajerblad bereid z vet Tayerblad/boterblad	38	4.6	0.9	1.1
+n2317	Bruine bonen met rijst Surinaams	Bruine bonen m rijst Surinaams Surinaamse BB+R	147	7.7	16.6	4.8
+n2318	Roti van bloem en aardappel	Roti v bloem en aardappel Surinaams gerecht roti met aardappelvulling	218	4.9	35.9	5.6
+n2319	Saus met gele spilterwten Dahl Surinaams	Saus m gele spilterwten Dahl Surinaams	151	7.7	17.5	4.2
+n2320	Ovenschotel met pomtajer Pom Surinaams	Ovenschotel m pomtajer Pom Surinaams	119	8.4	6.8	5.9
+n2321	Groente-vlees schotel Moksi-alesi Surinaams	Groente-vlees schotel Moksi-alesi Surinaams	123	7.8	14.2	3.4
+n2322	Instantaardappelpuree bereid met halfvolle melk	Aardappelpuree instant- bereid m halfvolle melk	96	4.1	16.5	1.3
+n2323	Instantaardappelpuree bereid met water	Aardappelpuree instant- bereid m water	71	1.7	11.8	1.6
+n2324	Aardappelpuree vers bereid met halfvolle melk zonder vet	Aardappelpuree vers bereid m halfvolle melk z vet	74	2.3	14.1	0.6
+n2325	Aardappelen met schil gekookt gemiddeld	Aardappelen m schil gekookt gem	74	1.4	15.4	0.3
+n2326	Aardappelkroketten diepvries onbereid	Aardappelkroketten diepvries onbereid	169	2.7	24.8	6
+n2329	Ontbijtkoek minder suiker	Koek ontbijt- minder suiker Ontbijtkoek minder suiker	287	3.2	59.2	1.5
+n2331	Bamigroenten gekookt	Bamigroenten gekookt Bamigroente bereid zonder vet/Bamipakket gekookt	19	1.2	2	0.2
+n2333	Gehakt rauw gemiddeld	Gehakt rauw gem	222	19.3	0.2	15.9
+n2334	Gehaktbal half-om-half met ei en paneermeel rauw	Gehaktbal half-om-half m ei en paneermeel rauw Gehaktbal half om half m ei en paneermeel rauw	237	18.3	5.2	15.7
+n2335	Vlees gemiddeld excl lever rauw	Vlees gem excl lever rauw	181	19.9	0.9	10.8
+n2336	Rundvlees gemiddeld rauw	Rundvlees gem rauw	201	19.1	1.3	13.2
+n2337	Rundergehaktbal met ei en paneermeel rauw	Gehaktbal runder- m ei en paneermeel rauw Rundergehaktbal met ei en paneermeel rauw	230	18	5.1	15
+n2339	Rundervink rauw	Vink runder- rauw Rundervink rauw	209	16.6	3.2	14.2
+n2340	Varkensschnitzel gepaneerd rauw	Varkensschnitzel gepaneerd rauw	142	20.6	8.1	2.8
+n2341	Kipfilet gepaneerd rauw	Kipfilet gepaneerd rauw	131	21.5	5.6	2.3
+n2342	Kipfilet omhuld met beslag rauw	Kipfilet omhuld m beslag rauw	115	21	3.2	2
+n2343	Gelatinepudding	Pudding gelatine- Gelatinepudding	59	1.8	13	0
+n2344	Varkens cordon bleu rauw	Varkens cordon bleu rauw	153	20.4	5.8	5.2
+n2345	Pinda's suiker-	Pinda's suiker- Suikerpinda's/gesuikerde pinda's/aardnoten	536	15.1	47.1	31
+n2346	Sla gemiddeld rauw	Sla gem rauw	16	1.6	1	0.3
+n2347	Tortellini gekookt	Tortellini gekookt	155	7.7	23.3	3.1
+n2348	Tarwebrood volkoren gemiddeld van fijn en grof met pompoenpitten	Tarwebrood volkoren gem v fijn en grof m pompoenpitten Volkorenbrood m pompoenpitten	275	13.4	34.7	7.6
+n2349	Meergranenbrood gemiddeld van wit en bruin met zaden met extra lijnzaad	Meergranenbrood gem v wit en bruin m zaden m extra lijnzaad Lijnzaadbrood	287	13.1	36	7.9
+n2350	Meergranenbrood gemiddeld van wit en bruin met zaden	Meergranenbrood gem v wit en bruin m zaden Meergranenbrood m zaden gem	261	12.3	39.1	4.8
+n2351	Tarwebrood wit gemiddeld van melk- en waterwit	Tarwebrood wit gem v melk- en waterwit Witbrood gem van melk- en waterwit	250	9.1	48.1	1.7
+n2352	Tarwekrentenbrood wit met spijs	Tarwekrentenbrood wit m spijs Krentenbrood wit met spijs	303	8.2	51.7	6.1
+n2353	Tarwemueslibrood bruin/volkoren	Tarwemueslibrood bruin/volkoren Tarwebrood bruin/volkoren m noten en fruit/Mueslibrood bruin/volkoren	295	10.6	42.5	7.6
+n2354	Tarwenotenbrood volkoren	Tarwenotenbrood volkoren Volkoren notenbrood	298	12.2	34.5	10.9
+n2355	Tarwesuikerbrood wit	Tarwesuikerbrood wit Suikerbrood wit	306	7.9	60.5	3
+n2356	Tarwestokbrood wit met kaas en uien	Tarwestokbrood wit m kaas en uien Stokbrood wit kaas-uien	243	10	35.9	6
+n2357	Tarwebrood volkoren gemiddeld van fijn en grof met zonnebloempitten	Tarwebrood volkoren gem v fijn en grof m zonnebloempitten Volkorenbrood m zonnebloempitten	284	11.9	35.9	8.7
+n2358	Tarwebrood wit gemiddeld van melk- en waterwit met zonnebloempitten	Tarwebrood wit gem v melk- en waterwit m zonnebloempitten Witbrood gem van melk- en waterwit m zonnebloempitten	297	10.2	43.9	8.3
+n2359	Wrap/tortilla op basis van tarwe naturel	Wrap/tortilla obv tarwe naturel	298	8.5	50.8	5.5
+n2360	Rijstwafel met karamel	Wafel rijst- m karamel Karamelrijstwafel	394	5.5	87	2.4
+n2362	Frikandel diepvries onbereid	Frikandel diepvries onbereid	235	13.1	6.1	17.2
+n2363	Gehakt cordon bleu rauw	Gehakt cordon bleu rauw	270	14.8	10.8	18.4
+n2364	Kipschnitzel gepaneerd rauw	Kipschnitzel gepaneerd rauw	156	19.1	5.6	6.1
+n2365	Kip cordon bleu rauw	Kip cordon bleu rauw	150	22	4.4	4.8
+n2367	Pindakaas light	Pindakaas light	535	18	13.7	39.6
+n2369	Soepstengel	Soepstengel	401	12.5	71.3	6.6
+n2370	Zoutje luchtig maisbasis	Zoutje luchtig maisbasis Chipito's e.d./hamka's e.d./ringlings e.d.	518	7.5	60.7	27
+n2371	Tiramisu	Tiramisu	248	4.5	30.7	10.6
+n2372	Rozijnen omhuld met chocolade melk-	Rozijnen omhuld m chocolade melk- Melkchocoladerozijnen	429	5	61.8	17.3
+n2373	After eight	After eight Chocolade m mint after eight	419	2.1	74.6	12.2
+n2374	Melkchocolade met rozijnen	Chocolade melk- m rozijnen Melkchocolade m rozijnen	501	6.2	55.9	27.4
+n2375	Chocolade puur met hazelnoten	Chocolade puur m hazelnoten Pure chocolade m hazelnoten	565	9	36.2	41
+n2376	Melkchocolade met gepofte rijst	Chocolade melk- m gepofte rijst Melkchocolade m crisp	531	7.1	55.2	30.7
+n2377	Tomaat gedroogd in olie blik/glas, uitgelekt	Tomaat gedroogd in olie blik/glas, uitgelekt Tomaten gedroogd blik/glas in olie	197	4.4	9.4	14
+n2378	Tomaat zongedroogd	Tomaat zongedroogd Tomaten zongedroogde	331	14.1	55.8	3
+n2379	Rozijnen gedroogd geweekt	Rozijnen gedroogd geweekt	258	2.5	59.5	0.4
+n2380	Toffee met chocolade	Toffee m chocolade Chocoladetoffee chocotoff e.d.	427	1.8	77.8	11.7
+n2381	Smeerpate magere	Pate smeer- magere Smeerpate magere	187	9.7	10	12
+n2382	Tarwebrood bruin met zonnebloempitten	Tarwebrood bruin m zonnebloempitten Bruinbrood m zonnebloempitten	287	10.9	39.7	8.3
+n2383	Noga met chocolade	Noga m chocolade	489	7.2	64.2	21.8
+n2384	Drop met pepermunt	Drop m pepermunt Schoolkrijtjes	375	2.8	90.4	0.1
+n2385	Salmiakkogel/-lolly	Salmiakkogel/-lolly	375	1.2	92.3	0
+n2386	Noga	Noga	469	6.5	72.1	16.7
+n2387	Popcorn zoete gepoft zonder olie	Popcorn zoete gepoft z olie	389	9.9	78.7	3
+n2389	Vruchtenlimonadesiroop Albert Heijn	Siroop vruchtenlimonade- Albert Heijn Limonadesiroop/ranja blik albert heijn	164	0.1	41	0
+n2391	Marmercake	Cake marmer- Marmercake	396	5.6	44.9	21.2
+n2392	Appelcake zonder roomboter	Cake appel- z roomboter Appelcake	260	3.5	30.5	13.5
+n2393	Rozijnencake	Cake rozijnen- Rozijnencake	384	5.3	47.1	19.1
+n2394	Bananensoes	Soes bananen- Bananensoes	245	3.5	16.1	18.4
+n2395	Slagroomsoes met chocolade	Soes slagroom- m chocolade Moorkop/Slagroomsoes met chocola	303	4.2	17.6	23.8
+n2396	Chocoladetaart met slagroom	Taart chocolade- m slagroom Chocoladegebak m slagroom	337	4.8	32.9	20.4
+n2397	Ontbijtkoek met noten	Koek ontbijt- m noten Ontbijtkoek m noten	337	4	66.2	5.4
+n2398	Ontbijtkoek met kandij	Koek ontbijt- m kandij Ontbijtkoek m kandij/kandijkoek	312	2.8	71.5	1
+n2399	Spekkoek met roomboter	Spekkoek m roomboter	422	5.3	25.1	33.3
+n2400	Chocoladecroissant	Croissant chocolade- Chocoladecroissant/Pain au chocolat	434	8.9	44.3	24
+n2401	Koek met gelei/appelvulling	Koek m gelei/appelvulling Appelkoek	398	3.3	65.5	13.3
+n2402	Kappertjes	Kappertjes	43	2.4	4.9	0.9
+n2403	Glacekoek	Koek Glace- Roze koek	427	3.6	59.5	19.2
+n2405	Koekje chocolate chip cookie	Koekje chocolate chip cookie Chocoladezandkoekje/zandkoekje m chocolade	501	6.3	60.6	25.3
+n2406	Kinderkoekje gemiddeld	Koekje kinder- gem Kinderkoekje gemiddeld	450	7.6	70.6	14.8
+n2409	Sprits met chocolade	Sprits m chocolade	541	4.7	61.5	30.3
+n2410	Schuimzoenen	Schuimzoenen	439	2.2	71.4	15.3
+n2412	Kletskop	Kletskop	492	5.7	59.2	25.4
+n2413	Mergpijpje gevuld met cake en creme	Mergpijpje gevuld m cake en creme	457	2.7	62.7	21.6
+n2416	Roomijs stracciatella	IJs room- stracciatella	248	3.3	26.8	13.9
+n2417	Oranjekoek	Koek oranje- Oranjekoek	375	4.7	66.3	9.7
+n2418	Saus warm vloeibaar kant-en-klaar <12% vet	Saus warm vloeibaar kant-en-klaar <12% vet	91	1.3	6.4	6.6
+n2419	Kaassaus op basis roux bereid	Saus kaas- op basis roux bereid Kaassaus	127	5.5	5.6	9.1
+n2420	Saus warm vloeibaar kant-en-klaar >12% vet	Saus warm vloeibaar kant-en-klaar >12% vet	195	1.2	5.2	18.8
+n2422	Halvarineproduct Becel Omega-3 Plus	Halvarineproduct Becel Omega-3 Plus	353	0.3	2.6	38
+n2424	Chocoladehagelslag wit	Hagelslag chocolade- wit Chocoladehagelslag witte	455	5.5	78.4	13.2
+n2425	Galettewafel	Wafel galette- Galette wafel	480	6.9	65.2	20.9
+n2427	Schuddebuikjes Bolletje	Schuddebuikjes Bolletje	486	5	70	20
+n2428	Wafel melk-hazelnootchocolade Knoppers	Wafel melk-hazelnootchocolade Knoppers Knoppers gevulde wafel	548	8.8	52	33.3
+n2429	Cake met noten	Cake m noten Notencake	449	8.1	36	29.8
+n2430	Banaanbeignet	Beignet banaan- Bananenbeignet	282	2.9	20.6	20.5
+n2431	Slagroomtaart omhuld met marsepein	Taart slagroom- omhuld m marsepein Gebak m marsepein/Chipolatataart	342	4.8	39.6	18
+n2432	Notentaart	Taart noten- Notengebak	467	7.6	46.7	27.2
+n2433	Rijstdrink zonder suiker verrijkt met calcium en vitamines	Drink rijst- z suiker verrijkt m calcium en vitamines	53	0.3	11.3	0.7
+n2435	Frisdrank met suiker en zoetstof 2-<5 g KH zonder cafeine	Frisdrank m suiker en zoetstof 2-<5 g KH z cafeine Tonic/7-up e.d. m suiker en zoetstof 2-<5 g kh	12	0	2.9	0
+n2436	Vruchtenlimonade met suiker en zoetstof 4-6 g KH	Limonade vruchten- m suiker en zoetstof 4-6 g KH Frisdrank met suiker en zoetstof 4-6 g KH	18	0	4.6	0
+n2437	Vruchtenlimonade Capri-Sun Multivitamin	Limonade vruchten- Capri-Sun Multivitamin Frisdrank Capri-Sun Multivitamin	20	0	4.9	0
+n2441	Vruchtenlimonadesiroop bereid 1 op 7	Siroop vruchtenlimonade- bereid 1 op 7 Limonadesiroop/ranja verdund 1 op 7	28	0	7	0
+n2444	Kruidenthee oplos gezoet bereid	Thee kruiden- oplos gezoet bereid Kruidenthee oplos bereid gezoet/Oplosthee bereid gezoet	19	0	4.7	0
+n2445	Botersaus	Saus boter- Botersaus	180	0.6	3.1	18.3
+n2447	Saus van halfvolle melk en maizena	Saus v halfvolle melk en maizena	57	3.3	7.8	1.4
+n2449	Jus 25% vet ongebonden bereid met juspoeder	Jus 25% vet ongebonden bereid m juspoeder	230	1	4.8	22.9
+n2450	Jus 50% vet ongebonden bereid met juspoeder	Jus 50% vet ongebonden bereid m juspoeder	431	1.1	4.9	45.1
+n2451	Jus 25% vet gebonden bereid met juspoeder	Jus 25% vet gebonden bereid m juspoeder	233	1	7	22.3
+n2452	Jus 25% vet gebonden bereid zonder juspoeder	Jus 25% vet gebonden bereid z juspoeder	223	0.1	2.7	23.5
+n2453	Jus 50% vet gebonden bereid zonder juspoeder	Jus 50% vet gebonden bereid z juspoeder	436	0.3	2.9	47.1
+n2454	Jus 75% vet gebonden bereid zonder juspoeder	Jus 75% vet gebonden bereid z juspoeder	650	0.4	3.2	70.6
+n2455	Saus Aardappel Anders gemiddeld	Saus Aardappel Anders gem	171	1.5	3.9	16.6
+n2456	Jus 5% vet gebonden bereid zonder juspoeder	Jus 5% vet gebonden bereid z juspoeder	53	0	2.6	4.7
+n2457	Saus sate huishoudelijk bereid met halfvolle melk zonder vet	Saus sate huishoudelijk bereid m hv melk z vet Satesaus/pindasaus huish bereid m halfv melk z vet	297	10.2	12.8	22
+n2458	Saus sate huishoudelijk bereid met water zonder vet	Saus sate huishoudelijk bereid m water z vet	280	8.9	11.1	21.4
+n2459	Jus 50% vet ongebonden bereid zonder juspoeder	Jus 50% vet ongebonden bereid z juspoeder	439	0.3	0.4	48.5
+n2460	Jus 75% vet ongebonden bereid zonder juspoeder	Jus 75% vet ongebonden bereid z juspoeder	658	0.4	0.6	72.7
+n2461	Jus 50% vet gebonden bereid met juspoeder	Jus 50% vet gebonden bereid m juspoeder	429	1.1	7.1	43.9
+n2462	Jus 5% vet ongebonden bereid zonder juspoeder	Jus 5% vet ongebonden bereid z juspoeder	44	0	0	4.8
+n2466	Vinaigrettedressing	Dressing vinaigrette- Vinaigrettedressing	596	0.5	0.4	65.1
+n2467	Fritessaus circa 13% olie	Saus frites- ca 13% olie Fritessaus/slasaus/saus sla-/dressing ca 13% olie	158	0.3	9.4	13.1
+n2468	Dressing honing/mosterd-	Dressing honing/mosterd- Honing-mosterd dressing	299	1.2	15	26
+n2470	Fritessaus 5% olie	Saus frites- 5% olie Fritessaus 5% olie	100	0.8	9.8	5.3
+n2471	Mayonaiseproduct circa 35% olie	Mayonaiseproduct ca 35% olie	338	0.5	10.5	32.7
+n2472	Wokolie	Olie wok- Wokolie	900	0	0	100
+n2473	Pasta kruiden-/boemboe	Pasta kruiden-/boemboe Kruidenpasta/boemboe	306	4	25.6	20.4
+n2476	Koffie cappuccino vers bereid	Koffie cappuccino vers bereid	31	1.8	2.3	1.7
+n2477	Koffie cappuccino oplos- bereid	Koffie cappuccino oplos- bereid Oploscappuccino/instant cappuccino bereid	37	1.2	4.7	1.3
+n2478	Koffie cappuccino oplos- poeder	Koffie cappuccino oplos- poeder Oploscappuccino/instant cappuccino poeder	407	13.9	52.4	14.9
+n2480	Energydrink Golden Power/Bullit/Freeway	Energydrink Golden Power/Bullit/Freeway Energiedrank golden power/bullit/Freeway	44	0.2	10.7	0
+n2483	Vruchtendrank ACE	Vruchtendrank ACE ACE-drank gem	44	0.2	10.9	0
+n2487	Soep op groente- en vleesbasis kant-en-klaar blik/zak/pak	Soep op groente- en vleesbasis kant-en-klaar blik/zak/pak Groentesoep blik/zak/pak m vlees kant-en-klaar	41	2	5.3	1.2
+n2488	Soep op groente- en vleesbasis bereid pakje	Soep op groente- en vleesbasis bereid pakje Groentesoep pakje m vlees	18	0.6	2.7	0.5
+n2489	Speculoospasta	Pasta speculoos- Speculoospasta/speculaaspasta	579	3.2	56.6	37.5
+n2490	Vruchtendrank multivit 12vr nectar light	Vruchtendrank multivit 12vr nectar light	23	0.2	5.4	0
+n2491	Vruchtendrank met zoetstof 5-<8 g KH	Vruchtendrank m zoetstof 5-<8 g KH	28	0.1	6.9	0
+n2493	Aardappelpureepoeder zonder melkpoeder zonder vet	Aardappelpureepoeder z melkpoeder z vet	364	7.9	78.4	0.5
+n2495	Chocolademelk met halfvolle melk en gezoete cacaopoeder	Melk chocolade- m halfvolle melk en gezoete cacaopoeder Chocolademelk van hv melk en gezoete cacaopoeder	78	3.5	12.2	1.6
+n2496	Zuiveldrank Fruitmelk Campina	Zuiveldrank Fruitmelk Campina	54	3.3	9.2	0.5
+n2498	Tomaat gezeefd pak	Tomaat gezeefd pak Tomaten gezeefde pak	39	1.8	6.3	0.3
+n2499	Aardappelpureepoeder met melkpoeder met vet	Aardappelpureepoeder m melkpoeder m vet	373	9.2	62	8.6
+n2501	Vruchtenyoghurt halfvolle	Yoghurt vruchten- halfvolle Vruchtenyoghurt halfvol	79	4.2	11.6	1.5
+n2503	Yoghurt Griekse volle	Yoghurt Griekse volle	122	3.8	3.8	10
+n2504	Vruchtenkwark volle	Kwark vruchten- volle Vruchtenkwark vol	125	5.7	13.3	5.1
+n2505	Fruit gedroogd op brandewijn	Fruit gedroogd op brandewijn Boerenjongens/Boerenmeisjes	201	0.6	27.2	0.1
+n2507	Multivruchtensap	Sap multivruchten- Multivruchtensap	47	0.4	10.7	0.1
+n2513	Cider	Cider	55	0.1	6.4	0
+n2514	Diksap bereid 1 op 13	Diksap bereid 1 op 13 Limonadesiroop diksap verdund	17	0	4.2	0
+n2515	Vruchtendrank multivit nectar light Surango	Vruchtendrank multivit nectar light Surango	21	0.2	5	0
+n2516	Smeerkaas 15+ Balans ERU	Kaas smeer- 15+ Balans ERU Smeerkaas ERU Balans	132	17.3	3.3	5.5
+n2517	Smeerkaas Kids ERU	Kaas smeer- Kids ERU Smeerkaas ERU Kids	169	15	2.3	11.1
+n2518	Geitenkaas hard	Kaas geiten- hard Geitenkaas hard	396	22.4	0.1	32.5
+n2519	Vla halfvolle alle smaken	Vla halfvolle alle smaken	85	2.3	15.1	1.7
+n2520	Pudding luchtige	Pudding luchtige Bavarois/Chipolatapudding	179	4.2	22	8.1
+n2521	Lammetjespap bereid met volle melk	Pap lammetjes- bereid m volle melk Lammetjespap bereid m volle melk	84	3.9	9.8	3.2
+n2522	Dubbelvlaflip Campina	Vlaflip dubbel- Campina	96	2.9	15	2.6
+n2524	Peper Spaanse rauw	Peper Spaanse rauw Chilipeper rauw	30	1.8	4.2	0.3
+n2525	Frituurvet horeca	Vet frituur- horeca Frituurvet horeca	900	0	0	100
+n2527	Biscuit hartig Sultana Crunchers	Biscuit hartig Sultana Crunchers	413	8.5	70.5	10.3
+n2528	Croutons	Croutons	491	11.8	58.6	22.3
+n2529	Ovenchips	Chips oven- Ovenchips Lay's e.d.	411	6.4	72.8	9.3
+n2530	Maltesers	Maltesers	500	8.3	61.5	24.3
+n2531	Chocoladevlokken gemiddeld	Vlokken chocolade- gem Chocoladevlokken gemiddeld	452	5.5	71.6	14.9
+n2532	Drop suikervrij	Drop suikervrij	167	1	61	0.2
+n2533	Winegum met drop	Winegum m drop	334	3.5	79.6	0.2
+n2535	Cacaopoeder gezoet Nesquik	Cacaopoeder gezoet Nesquik	376	5	79	3
+n2537	Vlaflip van vla en yoghurt	Vlaflip v vla en yoghurt	77	3.4	12.3	1.5
+n2538	Pudding huishoudelijk bereid met halfvolle melk	Pudding huishoudelijk bereid m hv melk	92	2.9	17	1.4
+n2539	Vla zacht & luchtig	Vla zacht & luchtig	142	2.9	16	7.4
+n2540	Noodlesoep bereid	Soep noodle- bereid Noedelsoep bereid	86	1.7	11.7	3.4
+n2541	Boterhamworst vegetarisch verrijkt met ijzer en vitamine B12	Worst boterham- vegetarisch verrijkt m ijzer en vit B12 Boterhamworst vegetarisch	181	6.6	4.6	14.7
+n2547	Bamibal/bamischijf diepvries onbereid	Bamibal/bamischijf diepvries onbereid	165	5.8	29	2.8
+n2548	Vleeskroket diepvries onbereid	Kroket vlees- diepvries onbereid	187	7.6	18.9	8.7
+n2549	Loempia diepvries onbereid	Loempia diepvries onbereid Maaltijdloempia diepvries onbereid	152	6.1	21.2	4.5
+n2551	Croissant ham-kaas-	Croissant ham-kaas- Ham-kaascroissant	378	11.2	35.7	20.6
+n2552	Kipkorn diepvries onbereid	Kipkorn diepvries onbereid Kipkorn diepvries onbereid	293	11.6	16.5	19.7
+n2553	Kaasbroodje van bladerdeeg	Broodje kaas- v bladerdeeg Kaasbroodje v bladerdeeg	481	10	39.8	30.9
+n2555	Viandel onbereid Mora	Viandel onbereid Mora	300	9.5	17	21.2
+n2556	Meergranenbiscuit LU Time Out	Biscuit meergranen- LU Time Out	484	7.6	64.3	20.8
+n2557	Margarine 80% vet >24 g verz vetz ongezouten	Margarine 80% vet >24 g verz vetz ongezouten	724	0.2	0.3	80.2
+n2558	Margarine vloeibaar 80% vet <17 g verz vetz ongezouten	Margarine vlb 80% vet <17 g verz vetz ongezouten	738	0	0.1	82
+n2559	Halvarineproduct Bewust light 30% vet <10g verz vetz ongezouten	Halvarineproduct Bewust light 30% vet <10g verz vetz ongezouten	275	0.1	1.1	30
+n2560	Appelflap met bladerdeeg zonder roomboter	Appelflap m bladerdeeg z roomboter	305	4	38	14.8
+n2561	Soep gebonden zonder vulling	Soep gebonden z vulling Kerriesoep/mosterdsoep ongevuld	41	0.6	2.7	3
+n2562	Bak- en braadvet vloeibaar 97% vet <17g verz vetz ongezouten	Bak- en braadvet vlb 97% vet <17g verz vetz ongezouten	883	0.4	0.5	97.7
+n2563	Bak- en braadvet vast 97% vet >17 g verz vetz ongezouten	Bak- en braadvet vast 97% vet >17 g verz vetz ongezouten	880	0.4	0.7	97.3
+n2565	Margarine 80% vet <24 g verz vetz ongezouten	Margarine 80% vet <24 g verz vetz ongezouten	720	0	0	80
+n2566	Halvarine 40% vet <17g verz vetz ongezouten	Halvarine 40% vet <17g verz vetz ongezouten	360	0	0	40
+n2567	Halvarineproduct Albert Heijn smeerbaar cholesterol verlagend	Halvarineproduct Albert Heijn smeerbaar cholesterol verlagend	317	0	0.2	35
+n2568	Kruimelvlaai met pudding	Vlaai kruimel- m pudding Puddingkruimelvlaai	286	5.2	43	10
+n2569	Ontbijtkoek met noten en vruchten	Koek ontbijt- m noten en vruchten Ontbijtkoek m noten en vruchten	343	4.5	63.7	6.9
+n2570	Puddingvlaai met vruchten	Vlaai pudding- m vruchten Vruchtenvlaai met pudding	146	2.9	24.7	3.6
+n2571	Bitterkoekjescake	Cake bitterkoekjes- Bitterkoekjescake	398	5.8	45.3	21.3
+n2573	Knoflooksaus 20-<30% olie	Saus knoflook- 20-<30% olie Knoflooksaus 20-<30% olie	246	0.8	13.4	21
+n2575	Aardappelpuree vers bereid met volle melk en margarine	Aardappelpuree vers bereid m volle melk en margarine	87	2.2	13.9	2.3
+n2577	Appelcake met roomboter	Cake appel- m roomboter Appelcake m roomboter	263	3.6	30.6	13.7
+n2580	Jus 5% vet gebonden bereid met juspoeder	Jus 5% vet gebonden bereid m juspoeder	76	0.9	6.8	5
+n2581	Pannenkoek volkoren huishoudelijk bereid met vloeibare margarine	Pannenkoek volkoren huishoudelijk bereid m vloeibare margarine	181	6.6	22.4	6.6
+n2582	Pannenkoek volkoren huishoudelijk bereid met margarine	Pannenkoek volkoren huishoudelijk bereid m margarine	180	6.6	22.4	6.5
+n2583	Pindakoek	Koek pinda- Pindakoek	513	10.6	51.9	28.4
+n2588	Jus 25% vet ongebonden bereid zonder juspoeder	Jus 25% vet ongebonden bereid z juspoeder	219	0.1	0.2	24.2
+n2595	Candybar KitKat	Candybar KitKat	520	7.1	59	27.7
+n2605	Dressing olijfolie-azijn	Dressing olijfolie-azijn Vinaigrettedressing met olijfolie	607	0.4	0.5	66.4
+n2606	Mix voor marinade poeder onbereid	Mix voor marinade poeder onbereid Marinademix poeder onbereid	285	8.4	50.5	4.3
+n2607	Koekje met noten en chocolade	Koekje m noten en chocolade	517	7.5	55.5	28.7
+n2609	Koekje met noten	Koekje m noten	509	6.6	64.9	24.1
+n2610	Wijn rose	Wijn rose	71	0.1	2.5	0
+n2611	Joppiesaus	Saus Joppie- Joppiesaus	346	0.8	22.8	28
+n2612	Tapenade van olijven	Tapenade v olijven	326	1.8	5.2	32.4
+n2613	Mix seasoning Mexicaans onbereid	Mix seasoning Mexicaans onbereid Seasoningmix mexicaans onbereid	318	12	48.8	5.7
+n2614	Salsa tomatendipsaus	Salsa tomatendipsaus	45	0.9	9.3	0.2
+n2615	Azijn	Azijn	22	0.4	0.6	0
+n2617	Broodje bapao vlees	Broodje bapao vlees	252	8.9	38.1	6.7
+n2619	Berenklauw rauw	Berenklauw rauw	154	11.3	5.4	9.4
+n2622	Appeltaart van zandtaartdeeg met roomboter	Taart appel- v zandtaartdeeg m roomboter Appeltaart m roomboter/appelgebak m roomboter	225	2.4	31.9	9.1
+n2633	Oploskoffie poeder	Koffie oplos- poeder Oploskoffie/instantkoffie poeder	114	7.8	3.1	0.2
+n2634	Vruchtendrank 2 of meer vruchten verrijkt met vitamine C	Vruchtendrank 2 of meer vruchten verrijkt m vit C Multivruchtendrank/duodrank m vit c	48	0.2	11.4	0.1
+n2639	Smoothie vruchten	Smoothie vruchten	56	0.7	12.3	0.2
+n2640	Smoothie vruchten met zuivel	Smoothie vruchten m zuivel	51	1.3	10.3	0.1
+n2641	Frisdrank met suiker en zoetstof 2-<5 g KH met cafeine	Frisdrank m suiker en zoetstof 2-<5 g KH m cafeine Cola m suiker en zoetst 2-<5 g kh m cafeine	11	0	2.6	0
+n2646	Sportdrank Aquarius	Sportdrank Aquarius	29	0	7.1	0
+n2647	Automaatkoffie met suiker en melk	Koffie automaat- m suiker en melk	28	0.2	5.3	0.7
+n2648	Automaatkoffie met melk	Koffie automaat- m melk	12	0.2	1.3	0.7
+n2649	Kruidenthee oplos gezoet poeder	Thee kruiden- oplos gezoet poeder Kruidenthee oplospoeder gezoet/Oplosthee poeder gezoet	372	0	92.9	0
+n2650	Jus zonder vet bereid met juspoeder	Jus z vet bereid m juspoeder	28	0.9	4.6	0.7
+n2651	Saus cocktail/party/tafel- >25% olie	Saus cocktail/party/tafel- >25% olie Cocktailsaus >25% olie	374	1.2	15.9	33.9
+n2653	Rijstwafel gekruid	Wafel rijst- gekruid Rijstwafel gekruid	402	7.9	74.4	7.7
+n2654	Kipfilet (vleeswaar)	Kipfilet (vleeswaar)	125	17.5	3.4	4.4
+n2655	Yoghurt 0% vet Activia met vruchten	Yoghurt 0% vet Activia m vruchten Vruchtenyoghurt 0% vet activia	53	4.6	7.5	0.1
+n2656	Chocoladehagelslag mix wit en puur	Hagelslag chocolade- mix wit en puur Chocoladehagelslag mix wit en puur/hagelmix	449	3.2	73.9	14.7
+n2657	Duopasta met chocolade	Pasta duo- m chocolade Duopasta chocolade-/Chocoladepasta Duo Penotti e.d.	576	1.8	59.5	36.5
+n2658	Duopasta zonder chocolade	Pasta duo- z chocolade Duopasta zonder chocolade	567	0.8	62.5	34.9
+n2659	Snoep schuim-/gum-	Snoep schuim-/gum-	336	4.9	78.5	0.2
+n2660	Winegum met schuimlaag	Winegum m schuimlaag	333	4.8	78.5	0
+n2661	Luiksewafel	Wafel Luikse- Luikse wafel	446	5.7	57.1	21.3
+n2662	Wafel zachte/suiker-/flash-	Wafel zachte/suiker-/flash- Suikerwafel/flashwafel	493	7.6	53.8	27.3
+n2665	Frisdrank met suiker en zoetstof 5-<8 g KH met cafeine	Frisdrank m suiker en zoetstof 5-<8 g KH m cafeine Cola m suiker en zoetst 5-<8 g kh m cafeine	27	0.3	6.5	0
+n2667	Sladressing 20% olie met yoghurt	Dressing sla- 20% olie m yoghurt Sladressing 20% olie m yoghurt	258	1.2	12.3	22.7
+n2671	Mix voor nasi/bami onbereid	Mix voor nasi/bami onbereid Mix kruiden- voor nasi/bami onbereid	300	11	45.8	5.8
+n2672	Energydrink Red Bull	Energydrink Red Bull Energiedrank Red Bull	44	0	11	0
+n2673	Energydrink Red Bull sugarfree	Energydrink Red Bull sugarfree Energiedrank Red Bull sugar free	0	0	0	0
+n2675	Muesli krokante met noten	Muesli krokante m noten Cruesli e.d. m noten/Granola m noten	454	10.2	60.1	17.5
+n2676	Muesli krokante met chocolade	Muesli krokante m chocolade Cruesli e.d. m chocolade/Granola m chocolade	445	10.2	60.4	16.1
+n2677	Muesli krokante met noten en chocolade	Muesli krokante m noten en chocolade Cruesli e.d./granola m noten en chocolade	436	10.7	63	13.9
+n2678	Zuivelspread naturel/kruiden	Zuivelspread naturel/kruiden	248	5.1	3.1	23.9
+n2679	Zuivelspread naturel/kruiden light	Zuivelspread naturel/kruiden light	175	8.1	4.2	13.8
+n2681	Kruidenmix Wereldgerechten onbereid	Mix kruiden- Wereldgerechten onbereid Kruidenmix wereldgerecht onbereid	312	11.8	50.4	5.1
+n2682	Meergranenrijst gekookt	Rijst meergranen- gekookt Meergranenrijst gekookt	140	3.6	29.6	0.6
+n2683	Ontbijtproduct Coco pops Chocos Kellogg's	Ontbijtproduct Coco pops Chocos Kellogg's Ontbijtgranen Chocos Kellogg's	380	10	77	2.2
+n2684	Ontbijtproduct Special K chocolade Kellogg's	Ontbijtproduct Special K chocolade Kellogg's Ontbijtgranen Special K chocolade Kellogg's	417	8	81	5.6
+n2685	Abrikozen gedroogd geweekt	Abrikozen gedroogd geweekt	159	2.8	33	0
+n2686	Appelmoes zonder suiker met zoetstof blik/glas	Appelmoes z suiker m zoetstof blik/glas Appelcompote light suikervrij m zoetstof	48	0.2	11	0
+n2687	Kruidnoten met chocolade puur	Kruidnoten m chocolade puur Chocoladekruidnoten/chocoladepepernoten pure	482	6.1	63.4	21.7
+n2688	Kruidnoten met chocolade melk-	Kruidnoten m chocolade melk- Chocoladekruidnoten/chocoladepepernoten melk-	490	6.4	65.8	21.8
+n2691	Kauwbonbon fruitsmaak	Kauwbonbon fruitsmaak Fruittella e.d. snoepje	395	1	82.9	6.6
+n2696	Bitterkoekje	Koekje bitter- Bitterkoekje	411	7	68.7	11.5
+n2698	Chocoladecake zonder roomboter	Cake chocolade- z roomboter Chocoladecake z roomboter	396	5.6	46.5	20.3
+n2699	Frou frou	Frou frou Wafel frou frou	534	4.3	60.4	30.5
+n2700	Biscuit Sultana Yofruit	Biscuit Sultana Yofruit Biscuit fruit- met yoghurtlaagje Sultana	412	5.1	74.1	10.1
+n2701	Kruidnoten met chocolade witte	Kruidnoten m chocolade witte Chocoladekruidnoten/chocoladepepernoten witte	491	6.1	68.5	21.2
+n2703	Tarwebrood volkoren gemiddeld van fijn en grof met zaden	Tarwebrood volkoren gem v fijn en grof m zaden Volkorenbrood m zaden	274	12.5	35.5	7.4
+n2704	Tarwebrood bruin met zaden	Tarwebrood bruin m zaden Bruinbrood m zaden	278	11.4	39.2	7
+n2705	Ontbijtproduct All-Bran flakes Kellogg's	Ontbijtproduct All-Bran flakes Kellogg's Ontbijtgranen All-bran flakes Kellogg's	358	11	65	2.2
+n2706	Chips/kroepoek cassave	Chips/kroepoek cassave	474	1.4	67.5	21.4
+n2707	Tarwemaisbrood wit met zonnebloempitten	Tarwemaisbrood wit m zonnebloempitten Maisbrood wit m zonnebloempitten	307	11.6	41.2	9.6
+n2708	Sla rode rauw	Sla rode rauw	18	1.3	2.3	0.2
+n2710	Kool rode met appeltjes blik/glas	Kool rode m appeltjes blik/glas	58	0.8	11.9	0.3
+n2711	Margarineproduct Albert Heijn Balans	Margarineproduct Albert Heijn Balans	405	0	0	45
+n2712	Margarineproduct vloeibaar <60% vet <17 g verz vetz ongezouten	Margarineproduct vloeibaar <60% vet <17 g verz vetz ongezouten	507	0.3	0.3	56
+n2713	Margarineproduct vloeibaar <60% vet <17 g verz vetz gezouten	Margarineproduct vloeibaar <60% vet <17 g verz vetz gezouten	507	0.3	0.3	56
+n2714	Meergranenbiscuit Liga Evergreen crunchy	Biscuit meergranen- Liga Evergreen crunchy	395	6.6	59.7	12.3
+n2715	Meringue	Meringue Schuimpje eiwitschuim	382	0.5	95	0
+n2721	Donut met glazuur	Donut m glazuur	358	5.4	40.8	19
+n2722	Wafel Luikse met chocolade	Wafel Luikse m chocolade Luikse wafel m chocolade	457	5.8	55.8	22.9
+n2724	IJsthee met suiker 4-<5 g KH	IJsthee m suiker 4-<5 g KH Frisdrank icetea 4-<5 g KH	18	0	4.5	0
+n2726	Wortel bospeen rauw	Wortel bospeen rauw Waspeen/worteltjes rauw	31	0.9	5	0.3
+n2727	Wortel bospeen gekookt	Wortel bospeen gekookt Waspeen/worteltjes gekookt	30	0.8	4.8	0.2
+n2728	Wortel winterpeen rauw	Wortel winterpeen rauw Winterwortel rauw	34	0.6	5.7	0.3
+n2729	Wortel winterpeen gekookt	Wortel winterpeen gekookt Winterwortel gekookt	34	0.6	5.6	0.3
+n2730	Trostomaat rauw	Tomaat tros- rauw Trostomaat/trostomaten rauw	22	0.7	3	0.5
+n2731	Kerstomaat rauw	Tomaat kers- rauw Kerstomaatjes/cherrytomaten rauw	30	0.9	3.9	0.8
+n2732	Vleestomaat rauw	Tomaat vlees- rauw Vleestomaat/vleestomaten rauw	19	0.6	2.3	0.5
+n2733	Vleestomaat gekookt	Tomaat vlees- gekookt Vleestomaat/vleestomaten gekookt	22	0.7	2.9	0.5
+n2734	Tomaat rauw gemiddeld	Tomaat rauw gem Tomaten rauw	25	0.8	3.4	0.6
+n2735	Tomaat gekookt gemiddeld	Tomaat gekookt gem Tomaten gekookt gem	23	0.7	2.9	0.7
+n2736	Sla rucola rauw	Sla rucola rauw Rucolasla rauw/Raketsla rauw	22	3.6	0	0.4
+n2737	Slaui rauw	Ui sla- rauw Slauien/bosuien rauw	31	1.5	4.2	0.4
+n2738	Slaui gekookt	Ui sla- gekookt Slauien/bosuien gekookt	26	1.2	3.5	0.3
+n2739	Komkommer met schil rauw	Komkommer m schil rauw	13	0.7	1.3	0.4
+n2740	Paprika gele rauw	Paprika gele rauw Paprika geel rauw	25	0.7	3.9	0.2
+n2741	Paprika gele gekookt	Paprika gele gekookt Paprika geel gekookt	27	0.8	4.6	0.1
+n2742	Paprika rauw gemiddeld	Paprika rauw gem	25	0.8	4.2	0.1
+n2743	Paprika gekookt gemiddeld	Paprika gekookt gem	27	0.9	4.8	0.1
+n2744	Aardappelen Nicola zonder schil gekookt	Aardappelen Nicola z schil gekookt	80	1.7	16.6	0.4
+n2745	Aardappelen Eigenheimer zonder schil gekookt	Aardappelen Eigenheimer z schil gekookt	75	1.8	15.7	0.2
+n2746	Aardappelen Red Baron zonder schil gekookt	Aardappelen Red Baron z schil gekookt	91	1.8	19.1	0.5
+n2747	Aardappelen kruimig zonder schil gekookt gemiddeld	Aardappelen kruimig z schil gekookt gem	81	2	17	0.2
+n2748	Peer met schil	Peer m schil Peren m schil	55	0.2	11.7	0.3
+n2749	Druiven blauwe met schil	Druiven blauwe m schil Druif blauw m schil	75	0.6	16.8	0.1
+n2750	Druiven witte met schil	Druiven witte m schil Druif witte m schil	76	0.5	16.9	0.4
+n2751	Appel Elstar met schil	Appel Elstar m schil	55	0.3	12	0.2
+n2752	Appel Elstar zonder schil	Appel Elstar z schil	55	0.2	12.4	0.2
+n2753	Appel Jonagold met schil	Appel Jonagold m schil	55	0.2	12.1	0.2
+n2754	Appel Jonagold zonder schil	Appel Jonagold z schil	52	0.2	11.6	0.1
+n2755	Sinaasappelsap vers geperst	Sap sinaasappel- vers geperst Sinaasappelsap/jus d'orange vers geperst	44	0.6	9.1	0.1
+n2756	Kaas Goudse 48+ jong	Kaas Goudse 48+ jong	364	22.8	0	29.6
+n2757	Kaas Goudse 48+ jong belegen	Kaas Goudse 48+ jong belegen	370	22.7	0	29.9
+n2758	Kaas Goudse 48+ belegen	Kaas Goudse 48+ belegen	377	22.5	0	30.8
+n2759	Kaas Goudse 48+ oud	Kaas Goudse 48+ oud	414	24.6	0.1	33.7
+n2760	Chocolademelk automaat	Melk chocolade- automaat Chocolademelk uit automaat	66	3	10.8	1
+n2761	Koek gevulde met roomboter	Koek gevulde m roomboter Pencee/kano/rondo/gevuld heertje m roomboter	415	7.1	58.7	16.5
+n2762	Koek gevulde zonder roomboter	Koek gevulde z roomboter Pencee/kano/rondo/gevuld heertje z roomboter	406	5.2	61.7	14.9
+n2763	Speculaas met roomboter	Speculaas m roomboter	484	5.5	65.2	21.7
+n2764	Speculaas zonder roomboter	Speculaas z roomboter	467	5	65.1	20.1
+n2765	Pangasius bereid in magnetron zonder toev	Pangasius bereid in magnetron z toev	89	18.6	0	1.6
+n2766	Rookworst varkens gekookt	Worst rook- varkens gekookt Varkensrookworst gekookt	340	14.3	2.8	30.1
+n2767	Rookworst varkens ambachtelijke slagerij gekookt	Worst rook- varkens ambachtelijke slagerij gekookt Varkensrookworst ambachtelijke slagerij gekookt	311	15.2	1	27.1
+n2768	Ossenworst	Worst ossen- Ossenworst	166	18.6	1.1	9.4
+n2769	Kippenei scharrel rauw	Ei kippen- scharrel rauw Scharrelei/scharrelkippeneieren rauw	132	12.3	0.2	9.1
+n2770	Kippenei scharrel gekookt	Ei kippen- scharrel gekookt Scharrelei/scharrelkippeneieren gekookt	125	12.2	0	8.5
+n2771	Kippenei biologisch rauw	Ei kippen- biologisch rauw Biologische kippeneieren rauw	135	12.3	0.2	9.5
+n2772	Kippenei biologisch gekookt	Ei kippen- biologisch gekookt Biologische kippeneieren gekookt	136	12.7	0	9.5
+n2773	Kippenei mais rauw	Ei kippen- mais rauw Maisei/maiskippeneieren rauw	129	12.2	0.2	8.8
+n2774	Kippenei mais gekookt	Ei kippen- mais gekookt Maisei/maiskippeneieren gekookt	148	13	0	10.7
+n2775	Biscuit tarwe-/digestive- met chocolade	Biscuit tarwe-/digestive- m chocolade Tarwebiscuit m chocolade	488	6.5	63.8	22.2
+n2776	Appelkruimelvlaai	Vlaai appelkruimel- Appelkruimelvlaai	304	3.9	45.6	11.4
+n2777	Vlaai wener bodem met bakkersroom	Vlaai wener bodem m bakkersroom	295	4.1	33	16
+n2778	Vlaai zachte bodem met bakkersroom	Vlaai zachte bodem m bakkersroom	253	3.5	30.8	12.5
+n2779	Pasta witte zonder ei gekookt	Pasta witte z ei gekookt Macaroni/spaghetti/noedels/mie/vermicelli witte z ei gekookt	146	5.2	28.7	0.8
+n2780	Pasta witte met ei gekookt	Pasta witte m ei gekookt Macaroni/spaghetti/noedels/mie witte m ei gekookt	124	4.7	23.4	0.8
+n2781	Pasta witte vers gekookt	Pasta witte vers gekookt Macaroni/spaghetti/noedels/mie witte vers gekookt	129	4.9	23.9	1.3
+n2782	Tarwebrood volkoren grof	Tarwebrood volkoren grof Volkorenbrood grofvolkoren	236	11.3	38.9	2.4
+n2783	Meergranenbrood wit met zaden	Meergranenbrood wit m zaden	267	12.5	40.4	5
+n2784	Meergranenbrood bruin met zaden	Meergranenbrood bruin m zaden	255	12.2	37.8	4.5
+n2785	Tarwemaisbrood wit	Tarwemaisbrood wit Maisbrood wit	261	10.8	44.9	3.2
+n2786	Tarwebrood gemiddeld van bruin en volkoren met pompoenpitten	Tarwebrood gem v bruin en volkoren m pompoenpitten Bruinbrood en volkorenbrood gem m pompoenbloempitten	254	13.9	33.3	5.5
+n2787	Tarwebrood gemiddeld van bruin en volkoren met zonnebloempitten	Tarwebrood gem v bruin en volkoren m zonnebloempitten Bruinbrood en volkorenbrood gem m zonnebloempitten	272	12.5	36	6.7
+n2788	Tarwedesembrood volkoren	Tarwedesembrood volkoren Zuurdesembrood volkoren	235	9.3	40.5	2.6
+n2789	Tarwe ciabatta wit ongevuld	Tarwe ciabatta wit ongevuld Witbrood ciabatta ongevuld	255	9.1	48.9	1.8
+n2790	Tarwebrood wit pita	Tarwebrood wit pita Pitabroodje wit/shoarmabroodje wit	245	8.6	50.1	0.7
+n2791	Stol met spijs zonder noten	Stol m spijs z noten Kerststol/paasstol/pinksterstol z noten	276	7.7	53.8	2.4
+n2792	Stol met spijs met noten	Stol m spijs m noten Kerststol/paasstol/pinksterstol m noten	288	7.8	51.9	4.3
+n2793	Tarwestokbrood wit	Tarwestokbrood wit Stokbrood wit	270	9.7	53.6	1.2
+n2794	Tarwestokbrood bruin	Tarwestokbrood bruin Stokbrood bruin	258	9.8	49.8	1.4
+n2795	Tarwebroodje wit hard	Tarwebroodje wit hard Pistolet wit/Triangelbroodje wit	279	9.9	54.9	1.5
+n2796	Tarwebroodje bruin hard	Tarwebroodje bruin hard Pistolet bruin/Triangelbroodje bruin	278	11	52.8	1.5
+n2797	Tarwebroodje bruin zacht	Tarwebroodje bruin zacht Tarwebolletje bruin/bruin bolletje	258	11	42.3	3.8
+n2798	Tarwebroodje volkoren zacht	Tarwebroodje volkoren zacht Volkorenbolletje/volkorenbroodje zacht	247	11.3	39.5	3.2
+n2799	Meergranenbroodje bruin hard	Meergranenbroodje bruin hard Pistolet bruin meergranen/Triangelbroodje bruin meergranen	294	12.9	43.8	5.9
+n2800	Meergranenbroodje bruin zacht	Meergranenbroodje bruin zacht Meergranenbolletje bruin zacht	283	13.4	38.7	6.8
+n2801	Roombotercroissant	Croissant roomboter-	414	9.5	42.2	22.5
+n2802	Croissant zonder roomboter	Croissant z roomboter	392	9.8	42.3	19.9
+n2803	Tarwekrentenbol wit	Tarwekrentenbol wit Krentenbol wit/rozijnenbol wit	268	8.4	51.1	2.5
+n2804	Tarwemueslibol bruin/volkoren	Tarwemueslibol bruin/volkoren Tarwebol bruin/volkoren m noten en fruit/Mueslibol bruin/volkoren	290	10.7	43.9	6.6
+n2805	Maanzaad	Maanzaad	455	19.2	2.4	35.6
+n2806	Pompoenpitten	Pompoenpitten	574	30.3	2.7	47.2
+n2807	Spijs gemiddeld	Spijs gem Amandelspijs/banketspijs/imitatiespijs	434	9.9	44.8	22
+n2809	Muesli met fruit/naturel	Muesli m fruit/naturel Fruitmuesli/vruchtenmuesli/muesli naturel	341	10.7	56.6	5.3
+n2810	Stroopwafel zonder roomboter	Wafel stroop- z roomboter Stroopwafel z roomboter	483	3.6	71.5	19.9
+n2811	Tarwebrood volkoren fijn	Tarwebrood volkoren fijn Volkorenbrood fijnvolkoren	233	10.9	39.2	2.2
+n2812	Tarwekrenten/rozijnenbrood wit gemiddeld met spijs	Tarwekrenten/rozijnenbrood wit gem m spijs Krentenbrood en rozijnenbrood wit gem m spijs	303	8.2	51.3	6.2
+n2813	Tarwekrenten/rozijnenbrood wit gemiddeld	Tarwekrenten/rozijnenbrood wit gem Krentenbrood en rozijnenbrood wit gem	272	7.8	52.8	2.6
+n2814	Tarwerozijnenbrood wit met spijs	Tarwerozijnenbrood wit m spijs Rozijnenbrood wit m spijs	303	8.1	50.8	6.4
+n2815	Tarwebrood bruin tijger-	Tarwebrood bruin tijger- Tijgerbrood bruin/Tarwebrood bruin m gerstemoutmeel	243	9.9	44.2	1.9
+n2816	Tarwebrood wit tijger-	Tarwebrood wit tijger- Tijgerbrood wit/Tarwebrood wit m gerstemoutmeel	252	9	48.7	1.7
+n2817	Stol met spijs gemiddeld met en zonder noten	Stol m spijs gem m en z noten Kerststol/paasstol/pinksterstol gem m en z noten	282	7.7	52.8	3.4
+n2818	Croissant gemiddeld	Croissant gem	403	9.6	42.2	21.2
+n2819	Zout zonder toegevoegd jodium	Zout z toegevoegd jodium Nezo zout	0	0	0	0
+n2820	Stroopwafel met roomboter	Wafel stroop- m roomboter Stroopwafel m roomboter	462	3.9	69	18.6
+n2821	Tarwebrood bruin met pompoenpitten	Tarwebrood bruin m pompoenpitten Bruinbrood m pompoenpitten	278	12.3	38.4	7.2
+n2822	Yoghurt vruchten-/vanille- magere met zoetstof	Yoghurt vruchten-/vanille- magere m zoetstof Vruchtenyoghurt/vanilleyoghurt mager m zoetstof	35	3.4	4.8	0
+n2823	Stracciatellayoghurt volle	Yoghurt stracciatella- volle Stracciatellayoghurt vol	128	3.3	15.4	5.6
+n2826	Kipschnitzel sate gepaneerd rauw	Kipschnitzel sate gepaneerd rauw	206	14.8	16.5	8.5
+n2827	Varkensschnitzel sate gepaneerd rauw	Varkensschnitzel sate gepaneerd rauw	231	13.3	16.7	11.8
+n2828	Likeur met room 15-25 vol% alc	Likeur m room 15-25 vol% alc Baileys e.d.	294	2.7	22.7	11.8
+n2829	Chocoladereep gevuld Kinder	Chocoladereep gevuld Kinder Kinder bueno chocolade melk-	567	8.9	52.1	35.7
+n2830	Kaascroissant	Croissant kaas- Kaascroissant	401	10.6	39	21.9
+n2831	Vruchtenlimonadesiroop met suiker en zoetstof 10-15 g KH	Siroop vruchtenlimonade- m suiker en zoetstof 10-15 g KH Limonadesiroop/ranja m suiker en zoetst 10-15g KH	47	0	11.7	0
+n2832	Chocoladecake met roomboter	Cake chocolade- m roomboter Chocoladecake m roomboter	400	5.8	46.7	20.6
+n2834	Aardappelbolletjes/-wafeltjes ed diepvries onbereid	Aardappelbolletjes/-wafeltjes ed diepvries onbereid Aardappelwafeltjes/lachebekjes e.d. diepvries onb	175	2.6	24.3	6.9
+n2835	IJskoffie	IJskoffie	72	2.7	10.2	2.3
+n2836	Grillworst met kaas	Worst grill- m kaas Grillworst met kaas	331	14.3	2.7	29.3
+n2837	Bier met vruchtensmaak	Bier m vruchtensmaak Kriek/kersenbier/citroenbier/rosebier	52	0.3	6	0
+n2840	Kool rode met appeltjes huishoudelijk bereid	Kool rode m appeltjes huishoudelijk bereid	52	0.9	8.3	1.1
+n2843	Ananas op eigen sap blik/glas	Ananas op eigen sap blik/glas Ananas op sap blik/glas	59	0.4	13.9	0.1
+n2844	Macadamianoten ongezouten	Noten macadamia- ongezouten Macademianoten ongezouten	753	7.8	5.4	76.1
+n2846	Vruchtendrank met zuivel Taksi met zoetstof	Vruchtendrank m zuivel Taksi m zoetstof Limonade vruchten-/frisdrank Taksi m zoetstof	10	0.1	2.3	0
+n2851	Vruchtensap mild multifruit met vitamine C	Sap vruchten- mild multifruit m vit C Vruchtensap mild multifruit m vit c	49	0.4	11.7	0.1
+n2858	Sojadrink light verrijkt met calcium en vitamines Alpro	Drink soja- light verrijkt m calcium en vitamines Alpro Sojadrink light verrijktm calcium en vitamines Alpro	29	2.1	1.8	1.2
+n2859	Kaaspannenkoek huishoudelijk bereid	Pannenkoek kaas- huishoudelijk bereid	239	11.3	23.3	10.8
+n2862	Pannenkoek appel-rozijnen- huishoudelijk bereid	Pannenkoek appel-rozijnen- huishoudelijk bereid	200	7.3	30.2	5
+n2863	Taart appel-noten	Taart appel-noten Appeltaart/appelgebak m noten	346	5.5	39.3	18.1
+n2864	Stroopkoek met chocolade	Koek stroop- m chocolade Stroopkoek met chocolade	497	4	63.7	24.9
+n2868	Pannenkoek huishoudelijk bereid met vloeibare margarine	Pannenkoek huishoudelijk bereid m vloeibare margarine	176	5.7	24.2	5.9
+n2869	Appelbeignet	Beignet appel- Appelbeignet	265	2.5	17	20.4
+n2870	Candybar Lion	Candybar Lion	493	5.5	65.5	22.9
+n2873	Karameldessertsaus	Dessertsaus karamel- Karamelsaus	302	2.7	63.9	3.9
+n2875	Fruitsnack Knijpfruit/Slurpfruit	Fruitsnack Knijpfruit/Slurpfruit	63	0.4	14.2	0.2
+n2876	Brioche	Brioche Briochebrood	338	8.5	50	11
+n2877	Ontbijtproduct Weetabix original	Ontbijtproduct Weetabix original Ontbijtgranen weetabix original	362	12	69	2
+n2880	Koffie wiener melange oplos poeder	Koffie wiener melange oplos poeder Oploskoffie/instantkoffie wiener melange poeder	427	9.4	65.9	13.6
+n2881	Koffie wiener melange oplos bereid	Koffie wiener melange oplos bereid Oploskoffie/instantkoffie wiener melange bereid	46	1	7.1	1.5
+n2883	Runderrookvlees licht gezouten	Runderrookvlees licht gezouten	116	22.8	0.7	2.5
+n2884	Rietsuiker	Suiker riet- Rietsuiker	400	0.5	99.5	0
+n2885	Cranberrycompote gezoet	Cranberrycompote gezoet Veenbessencompote gezoet	172	0.4	41.9	0.1
+n2886	Cashewnoten gezouten	Noten cashew- gezouten Cashewnoten gezouten	615	21.2	20.8	48.9
+n2887	Noten amandelen zonder vliesje gezouten	Noten amandelen z vliesje gezouten	631	21.7	7.1	55.8
+n2888	Plantaardig alternatief voor yoghurt op basis van soja met suiker verrijkt met calcium en vitamines	Plantaardig alternatief voor yoghurt obv soja m suiker verrijkt m calcium en vitamines Yoghurtvariatie obv soja naturel m suiker	47	3.7	3.6	1.9
+n2890	Cranberry gedroogd gezoet	Cranberry gedroogd gezoet Veenbessen/cranberries gedroogd gezoet	335	0.5	77.6	1.4
+n2891	Jodekoek	Koek jode- Jodekoek	505	4.5	65.2	24.9
+n2892	Pennywafel	Wafel penny- Pennywafel	562	5.8	47	38.5
+n2893	Cake Indische	Cake Indische	313	4.3	60.8	5.7
+n2894	Digestivebiscuit	Biscuit digestive-	492	6.7	65.4	21.8
+n2895	Halvarineproduct AH omega-3	Halvarineproduct AH omega-3	345	0	0.8	38
+n2897	Vruchtenlimonade Ocean Spray Cranberry classic	Limonade vruchten- Ocean Spray Cranberry classic Frisdrank Ocean Spray Cranberry classic	37	0	9.3	0
+n2898	Paardenrookvlees	Paardenrookvlees	103	21.7	0.9	1.4
+n2899	Balkenbrij	Balkenbrij	165	6.4	14.9	8.5
+n2900	Mais blik/glas	Mais blik/glas Suikermais blik/glas	91	2.9	14.8	1.5
+n2901	Runderbraadworst gebakken	Runderbraadworst gebakken Rundersaucijs bereid	228	23.8	0.3	14.6
+n2902	Runderborstlappen bereid	Runderborstlappen bereid	217	36.8	0	7.7
+n2903	Rundervink gebakken	Vink runder- gebakken Rundervink bereid	223	22.4	0.5	14.5
+n2904	Runder T-bone steak bereid	Runder T-bone steak bereid	254	33.6	0	13.3
+n2905	Runder ribeye steak bereid	Runder ribeye steak bereid	214	29.6	0	10.6
+n2906	Varkensshoarmavlees bereid	Shoarmavlees varkens- bereid	239	28.2	0.6	13.8
+n2907	Rookspek mager bereid	Spek rook- mager bereid Spekblokjes/spekreepjes mager gerookt bereid	379	23.1	0	31.9
+n2908	Varkensspareribs bereid	Spareribs varkens- bereid	249	29.5	0.1	14.5
+n2909	Varkenspoulet bereid	Varkenspoulet bereid	280	37.4	0	14.5
+n2910	Kalfsvleesreepjes gebakken	Kalfsvleesreepjes gebakken	185	27.1	0	8.5
+n2911	Kalfssukadelappen bereid	Kalfssukadelappen bereid	158	27	0	5.5
+n2912	Kalfsbraadworst gebakken	Kalfsbraadworst gebakken Kalfssaucijs bereid	237	22.9	0.4	16
+n2913	Kalfsriblappen bereid	Kalfsriblappen bereid	197	27	0	9.9
+n2914	Kalfslappen mager bereid	Kalfslappen mager bereid	142	28.4	0	3.1
+n2915	Kalfsoester bereid	Kalfsoester bereid	143	28.8	0	3.1
+n2916	Cracker VitaLU verrijkt met calcium	Cracker VitaLU verrijkt m calcium Vitalu cracker volkoren/meerzaden	419	12	67.5	9.2
+n2921	Yoghurtdrank 7-9g KH	Yoghurtdrank 7-9g KH Drinkyoghurt fristi	39	1.8	7.8	0
+n2922	Aardappelen vastkokend zonder schil gekookt gemiddeld	Aardappelen vastkokend z schil gekookt gem	86	1.8	17.9	0.5
+n2923	Chips naturel	Chips naturel	541	6.4	51.3	33.5
+n2924	Chips paprika ea smaken	Chips paprika ea smaken	536	6.3	53.1	32.3
+n2925	Kaas Mascarpone	Kaas Mascarpone	455	7.6	0.3	47
+n2926	Chips light paprika ea smaken	Chips light paprika ea smaken	481	7.2	63.5	21
+n2927	Fritessticks naturel	Fritessticks naturel	515	6.5	61	26.6
+n2928	Fritessticks paprika	Fritessticks paprika	529	6.5	60	28.5
+n2929	Chips Lays Sensations diverse smaken	Chips Lays Sensations diverse smaken	511	6.8	58	27.1
+n2930	Chocoladepasta wit	Pasta chocolade- wit Chocoladepasta wit	592	4.6	53	40
+n2932	Soep 1-kops bereid	Soep 1-kops bereid Soep Cup-a-Soup e.d. bereid	40	1	5.4	1.6
+n2933	Eierkoek volkoren/meergranen	Koek eier- volkoren/meergranen Eierkoek volkoren/meergranen	305	8	59.3	3.2
+n2934	Halvarineproduct Becel pro-activ calorie light	Halvarineproduct Becel pro-activ calorie light	216	0.3	2	23
+n2935	Yoghurt volle Activia naturel	Yoghurt volle Activia naturel	68	3.9	4.7	3.5
+n2936	Yoghurtdrank Activia	Yoghurtdrank Activia Drinkyoghurt Activia Start	64	3	10.8	0.9
+n2937	Toast Melba naturel	Toast Melba naturel Cracker Melba toast naturel	398	12.7	79.3	2.4
+n2938	Toast Melba overige soorten	Toast Melba overige soorten Cracker melba toast sesam/volkoren/meergranen	403	15.4	64.9	7.2
+n2939	Plantaardig alternatief voor roomijs/yoghurtijs op basis van kokos	Plantaardig alternatief voor roomijs/yoghurtijs obv kokos Kokosijs plantaardig	195	1.4	21.8	11.2
+n2942	Pizza met kaas en groenten diepvries onbereid	Pizza m kaas en groenten diepvries onbereid	232	9.3	25.9	9.7
+n2943	Pizza met vlees diepvries onbereid	Pizza m vlees diepvries onbereid	228	9.2	26.5	9
+n2944	Pizza met vis diepvries onbereid	Pizza m vis diepvries onbereid	225	9.6	25.3	9
+n2945	Pizza salami diepvries onbereid	Pizza salami diepvries onbereid	259	9.9	27.4	11.8
+n2946	Pizza hawaii diepvries onbereid	Pizza hawaii diepvries onbereid Pizza m ham en ananas diepvries onbereid	221	8.5	27.4	8.2
+n2947	Rolmops	Rolmops	182	16	0.5	12.8
+n2948	Eisalade maaltijd	Salade ei- maaltijd Maaltijdsalade Russisch ei m aardappel	193	4.3	11.7	14.1
+n2949	Zalmsalade maaltijd	Salade zalm- maaltijd Zalmsalade maaltijd-/maaltijdsalade zalm-	199	3.1	15.9	13.2
+n2950	Vleessalade maaltijd	Salade vlees- maaltijd Vleessalade maaltijd-/maaltijdsalade vlees-	168	3.8	14.2	10.2
+n2952	Kruidnoten met chocolade gemiddeld	Kruidnoten m chocolade gem Chocoladekruidnoten/chocoladepepernoten gem	488	6.2	65.9	21.6
+n2953	Zeezout	Zout zee- Zeezout	0	0	0	0
+n2954	Appeltjes gedroogd geweekt	Appeltjes gedroogd geweekt	85	0.6	18.9	0.1
+n2955	Peren gedroogd geweekt	Peren gedroogd geweekt Peer gedroogd geweekt	83	0.6	18.9	0
+n2956	Pruimen gedroogd geweekt	Pruimen gedroogd geweekt Pruim gedroogd gekweekt	57	0.5	13.9	0.1
+n2957	Tuttifrutti gedroogd geweekt	Tuttifrutti gedroogd geweekt	96	1	21.2	0.1
+n2995	Smeerkaas 45+	Kaas smeer- 45+ Smeerkaas 45+	231	14.3	1	18.9
+n2996	Worst Chorizo	Worst Chorizo	358	20.7	3.4	29.1
+n2997	Grillworst	Worst grill- Grillworst	310	13.2	3.1	27.2
+n3001	Kalkoenfilet (vleeswaar)	Kalkoenfilet (vleeswaar)	113	19.8	3.2	2.4
+n3002	Katenspek	Spek katen- Katenspek	309	14	1.2	27.6
+n3003	Knakworst runder blik/glas	Worst knak- runder blik/glas Knakworst/Frankfurter/cocktailworstje runder	180	13	7	11
+n3007	Tarwebrood bruin koolhydraatverlaagd	Tarwebrood bruin koolhydraatverlaagd Koolhydraatarm brood bruin	241	17.2	21	8.9
+n3009	Shandy	Shandy	42	0	9.7	0
+n3016	Kalfsschnitzel ongepaneerd rauw	Kalfsschnitzel ongepaneerd rauw	104	22.4	0	1.6
+n3017	Kalfsgehakt rauw	Gehakt kalfs- rauw Kalfsgehakt rauw	214	19	0.3	15.1
+n3018	Kalfsoester rauw	Kalfsoester rauw	108	22.9	0	1.9
+n3019	Kalfslappen mager rauw	Kalfslappen mager rauw	104	21.8	0	1.9
+n3020	Kalfsriblappen rauw	Kalfsriblappen rauw	167	20.6	0	9.4
+n3021	Kalfsbraadworst rauw	Kalfsbraadworst rauw Kalfssaucijs rauw	217	17.2	0.5	16.1
+n3022	Kalfssukadelappen rauw	Kalfssukadelappen rauw	117	17.7	0	5.1
+n3023	Kalfsvleesreepjes rauw	Kalfsvleesreepjes rauw	98	22	0	1.1
+n3024	Varkenspoulet rauw	Varkenspoulet rauw	123	21.5	0	4.1
+n3025	Rookspek mager rauw	Spek rook- mager rauw Spekblokjes/spekreepjes mager gerookt rauw	325	15.3	0	29.4
+n3026	Speklap bereid in eigen vet	Speklap bereid in eigen vet	435	29.1	0	35.4
+n3027	Varkensshoarmavlees rauw	Shoarmavlees varkens- rauw	146	19.9	0.6	7
+n3028	Runderborstlappen rauw	Runderborstlappen rauw	152	22.3	0	7
+n3029	Kalfsgehakt rul gebakken	Gehakt kalfs- rul gebakken Kalfsgehakt rul gebakken	286	27.1	0.2	19.6
+n3030	Runderbraadworst rauw	Runderbraadworst rauw Rundersaucijs rauw	207	18.1	1	14.6
+n3031	Varkensspareribs rauw	Spareribs varkens- rauw	200	20.4	0.1	13
+n3032	Runder ribeye steak rauw	Runder ribeye steak rauw	170	21.2	0	9.4
+n3033	Runder T-bone steak rauw	Runder T-bone steak rauw	189	22	0	11.2
+n3034	Gehakt mager runder- rauw	Gehakt mager runder- rauw Rundergehakt mager rauw	182	20	0.3	11.1
+n3035	Gehakt mager runder- rul gebakken	Gehakt mager runder- rul gebakken Rungergehakt mager rul gebakken	293	29.6	0.4	19.1
+n3036	Jus 75% vet gebonden bereid met juspoeder	Jus 75% vet gebonden bereid m juspoeder	625	1.2	7.3	65.6
+n3037	Jus 75% vet ongebonden bereid met juspoeder	Jus 75% vet ongebonden bereid m juspoeder	632	1.2	5.1	67.4
+n3038	Jus 5% vet ongebonden bereid met juspoeder	Jus 5% vet ongebonden bereid m juspoeder	69	0.9	4.6	5.1
+n3039	Kalfsschnitzel ongepaneerd bereid	Kalfsschnitzel ongepaneerd bereid	144	29.4	0	2.9
+n3040	Schnitzel vegetarisch op basis van melk gevuld met kaas onbereid verrijkt met ijzer	Schnitzel vegetarisch obv melk gevuld m kaas onbereid verrijkt m ijzer Schnitzel Valess m kaas	218	14.8	16.6	9.6
+n3041	Schnitzel vegetarisch op basis van melk gevuld diverse smaken onbereid verrijkt met ijzer	Schnitzel vegetarisch obv melk gevuld diverse smaken onbereid verrijkt m ijzer Schnitzel Valess gevuld	206	11.4	19.8	8.3
+n3042	Pizza Turkse zonder toevoegingen	Pizza Turkse z toevoegingen	204	7.6	33.7	3.7
+n3043	Yoghurt Turkse 4% vet	Yoghurt Turkse 4% vet	69	3.9	3.3	4.2
+n3044	Kaas Turkse 60+ op basis van koemelk blik	Kaas Turkse 60+ obv koemelk blik	287	12.7	0.4	26
+n3045	Kaas schapen-/geiten- Turkse 50+ blik	Kaas schapen-/geiten- Turkse 50+ blik Turkse schapenkaas/geitenkaas 50+ blik	297	15.5	0.1	26.1
+n3046	Tarwebrood bruin Turks	Tarwebrood bruin Turks Turks bruinbrood	248	10.6	44.2	1.7
+n3047	Yoghurt Turkse 10% vet	Yoghurt Turkse 10% vet	119	3.5	3.1	10.1
+n3048	Paprika oranje rauw	Paprika oranje rauw	28	0.8	4.7	0.3
+n3049	Bonen witte blik/glas	Bonen witte blik/glas Witte bonen blik/glas	105	6.9	14	0.8
+n3050	Havermoutpap bereid met halfvolle melk ongezoet	Pap havermout- bereid m halfvolle melk ongezoet Havermoutpap bereid m hv melk ongezoet	79	4.4	10.5	2
+n3051	Lijnzaadolie	Olie lijnzaad- Lijnzaadolie	900	0	0	100
+n3052	Boterproduct melange ongezouten	Boterproduct melange ongezouten	676	0.7	0.9	74.3
+n3056	Tarwebrood bruin natriumarm	Tarwebrood bruin natriumarm Bruinbrood natriumarm	239	9.9	43.3	1.8
+n3058	Haverzemelen	Zemelen haver- Haverzemelen	375	16.2	52.2	7.4
+n3060	Appelflap met bladerdeeg met roomboter	Appelflap m bladerdeeg m roomboter	311	2.6	43	13.7
+n3063	Ahornsiroop	Siroop ahorn- Maple syrup	269	0	67.2	0.1
+n3064	Appelstroop verrijkt met ijzer	Stroop appel- verrijkt m ijzer Appelstroop verrijkt met ijzer	287	1.6	67.6	0
+n3066	Room spuitbus minder vet met suiker	Room spuitbus minder vet m suiker	222	2.6	11.3	18.5
+n3067	Roomsnoepje hard	Snoepje room- hard Karamelsnoepje hard	414	0.5	83.9	8.6
+n3069	Soepgroente gekookt	Groente soep- gekookt Soepgroente gekookt	31	1.1	4.6	0.3
+n3070	Tonijn bereid zonder vet	Tonijn bereid z vet	122	29.2	0	0.6
+n3071	Tilapia bereid zonder vet	Tilapia bereid z vet	128	26.2	0	2.7
+n3072	Gefrituurde peulvruchtensnack Bara Surinaams	Gefrituurde peulvruchtensnack Bara Surinaams	284	7.3	39.8	9.6
+n3073	Mungbonen gekookt	Bonen mung- gekookt Urdi gekookt/Katjang idjoe gekookt	102	7.6	13.3	0.4
+n3074	Yoghurt volle Activia met vruchten/vanille	Yoghurt volle Activia m vruchten/vanille Vruchtenyoghurt/vanilleyoghurt vol Activia	94	3.8	12.2	3
+n3075	Kaassouffle bereid met vloeibaar frituurvet	Kaassouffle bereid m vlb frituurvet Kaassouffle snackbar/Kaassouffle gefrituurd	359	7.3	29.8	23.1
+n3076	Bladerdeeg met roomboter, bereid	Bladerdeeg m roomboter, bereid	511	5.1	57	28.7
+n3080	Knackebrod glutenvrij Fette Croccanti Schar	Knackebrod glutenvrij Fette Croccanti Schar Cracker knackebrod glutenvrij fettecroccanti Schar	368	7.4	79.1	1.9
+n3084	Vleeswaren 10-20 g vet excl leverprod gemiddeld	Vleeswaren 10-20 g vet excl leverprod gem	200	15.3	3.3	14
+n3085	Amsoi gekookt	Amsoi gekookt Mosterdblad gekookt	21	2	1.8	0.2
+n3086	Paksoi gekookt	Paksoi gekookt	17	1.6	1.7	0.2
+n3127	Pastinaak rauw	Pastinaak rauw	71	1.8	11	1.1
+n3128	Pastinaak gekookt	Pastinaak gekookt	68	1.6	11.4	1.2
+n3134	Sopropo gekookt	Sopropo gekookt Bitterkomkommer gekookt	18	0.8	2.3	0.2
+n3135	Okra gekookt	Okra gekookt Oker gekookt	22	1.9	2	0.2
+n3137	Bakkeljauw (gedroogde gezouten kabeljauw) geweekt gekookt	Bakkeljauw (gedroogde gezouten kabeljauw) geweekt gekookt Gedroogd gezouten kabeljauw/klipvis geweekt gekookt	138	32.5	0	0.9
+n3138	Ketjapsaus	Saus ketjap- Ketjapsaus	253	1.6	61	0.1
+n3139	Kippengehakt rauw	Gehakt kippen- rauw Kippengehakt rauw	147	21.5	0	6.8
+n3152	Margarineproduct 60% vet >17g verz vetz gezouten	Margarineproduct 60% vet >17g verz vetz gezouten	532	0.2	0.2	59
+n3153	Quinoa rauw	Quinoa rauw Quinoa onbereid	354	14.1	57.2	6.1
+n3154	Quinoa gekookt	Quinoa gekookt	114	4.4	18.5	1.9
+n3155	Kaas 30+ jong	Kaas 30+ jong	280	30.1	0	17.7
+n3163	Kaas 30+ jong belegen	Kaas 30+ jong belegen	278	29.3	0	17.9
+n3164	Kaas 30+ belegen	Kaas 30+ belegen	306	31.9	0	19.8
+n3165	Kaas 30+ oud	Kaas 30+ oud	307	31.7	0	20
+n3166	Kaasproduct met plantaardige vetten Kees jong belegen	Kaasproduct m plantaardige vetten Kees jong belegen	387	29	0	30.1
+n3167	Kaasproduct met plantaardige vetten Kees oud	Kaasproduct m plantaardige vetten Kees oud	403	31	0	31
+n3174	Sandwichspread overige smaken	Spread sandwich- overige smaken Sandwichspread overige smaken	186	1.6	14.9	13.2
+n3175	Salade coleslaw	Salade coleslaw	191	1.4	7.1	16.9
+n3176	Plantaardig alternatief voor room op basis van soja Alpro Cuisine Light	Plantaardig alternatief voor room obv soja Alpro Cuisine Light Sojaroomalternatief soja keuken light	61	2	2.5	4.7
+n3180	Sojadrink zonder suiker verrijkt met calcium en vitamines	Drink soja- z suiker verrijkt m calcium en vitamines Sojadrink ongezoet verrijkt m calcium en vitamines	34	3.4	0.6	1.8
+n3184	Kidneybonen rode blik/glas	Bonen kidney- rode blik/glas Rode kidneybonen blik/glas	116	8.2	15.1	0.7
+n3185	Kikkererwten blik/glas	Erwten kikker- blik/glas Kikkererwten blik/glas	140	7.9	17.9	2.5
+n3190	Tarwebrood volkoren verrijkt met vitamine D en vezel Vollerkoren	Tarwebrood volkoren verrijkt m vit D en vezel Vollerkoren Volkorenbrood verrijkt m vit D en vezel Vollerkoren	231	10.6	35.6	3
+n3191	Pasta verrijkt met vezel rauw	Pasta verrijkt m vezel rauw Macaroni/spaghetti vezelrijk onbereid	336	11	64	1.5
+n3192	Bouillon 1-kops bereid	Bouillon 1-kops bereid Bouillon Cup-a-Soup e.d. bereid	6	0.3	0.9	0.1
+n3194	Meergranenbrood bruin met zaden verrijkt met ijzer en vitamines Vikorn Vitaminebrood	Meergranenbrood bruin m zaden verrijkt m ijzer en vitamines Vikorn Vitaminebrood	265	11.4	39.9	5.5
+n3195	Meergranenbrood bruin met zaden verrijkt met ijzer en vitamines Vikorn Volvezel	Meergranenbrood bruin m zaden verrijkt m ijzer en vitamines Vikorn Volvezel	268	11.1	39.4	5.8
+n3198	Mispel	Mispel	50	0.5	10.6	0.2
+n3199	Ansjovis rauw	Ansjovis rauw	125	20.4	0	4.8
+n3200	Tarwe gebroken bulgur gekookt	Tarwe gebroken bulgur gekookt	80	3.1	14.1	0.2
+n3201	Yoghurtdrank Ayran Turks	Yoghurtdrank Ayran Turks Drinkyoghurt Ayran Turks	33	2.3	2	1.6
+n3202	Manti gevulde pasta gekookt Turks	Manti gevulde pasta gekookt Turks	145	7.4	23.4	2.2
+n3203	Rundvlees gezouten gedroogd gekruid Pastirma Turks	Rundvlees gezouten gedroogd gekruid Pastirma Turks	155	30	2	3
+n3204	Rundergehakt ambachtelijke slagerij rauw	Gehakt runder- ambachtelijke slagerij rauw Rundergehakt van de ambachtelijke slager rauw	180	20	0.3	10.9
+n3206	Mihoen gekookt	Mihoen gekookt Rijstnoedels gekookt	103	1.8	23	0.2
+n3207	Hummus naturel	Hummus naturel Hoemoes naturel/kikkererwtenspread	320	7.7	11.3	25.8
+n3208	Zeekraal rauw	Zeekraal rauw	14	0.7	1.1	0.2
+n3209	Tarwebrood volkoren fijn met zaden	Tarwebrood volkoren fijn m zaden Volkorenbrood fijnvolkoren m zaden	273	12.3	35.7	7.3
+n3210	Tarwebrood volkoren fijn met zonnebloempitten	Tarwebrood volkoren fijn m zonnebloempitten Volkorenbrood fijnvolkoren m zonnebloempitten	283	11.8	36.1	8.6
+n3211	Tarwebrood volkoren grof met zaden	Tarwebrood volkoren grof m zaden Volkorenbrood grofvolkoren m zaden	276	12.6	35.4	7.5
+n3212	Tarwebrood volkoren grof met zonnebloempitten	Tarwebrood volkoren grof m zonnebloempitten Volkorenbrood grofvolkoren m zonnebloempitten	285	12.1	35.8	8.8
+n3213	Tarwebrood volkoren grof met pompoenpitten	Tarwebrood volkoren grof m pompoenpitten Volkorenbrood grofvolkoren m pompoenpitten	276	13.6	34.6	7.7
+n3214	Bier wit	Bier wit Witbier	47	0.5	3.7	0
+n3215	Wodka	Wodka	234	0	0	0
+n3216	Spliterwten groene gekookt	Erwten split- groene gekookt Spliterwten groene gekookt	122	7.9	16.6	1.2
+n3218	Vruchtendrank appelnectar	Vruchtendrank appelnectar	37	0	9.1	0
+n3219	Kiwi gele	Kiwi gele	66	1	12.4	0.3
+n3220	Asperge groene rauw	Asperge groene rauw	28	3	2.8	0.1
+n3221	Olijven zwart in water blik/glas	Olijven zwart in water blik/glas Zwarte olijven	162	0.9	1.7	14
+n3222	Pesto rode	Pesto rode	368	5	7	35
+n3223	Grillworst kip	Worst grill- kip Grillworst kip-	209	13.8	4.4	15
+n3224	Groente roerbakmix Hollandse gekookt	Groente roerbakmix Hollandse gekookt Hollandse roerbakgroente gekookt	26	1.6	3.2	0.3
+n3225	Groente roerbakmix Italiaanse gekookt	Groente roerbakmix Italiaanse gekookt Italiaanse roerbakgroente gekookt	27	1.1	3.9	0.3
+n3226	Groente roerbakmix oosterse gekookt	Groente roerbakmix oosterse gekookt Oosterse roerbakgroente gekookt	22	1	2.8	0.2
+n3227	Zeewier nori gedroogd	Zeewier nori gedroogd	254	31.5	10.5	1.5
+n3228	Noodles instant bereid	Noodles instant bereid Instantnoedels bereid	227	3.4	27.8	11.1
+n3229	Salade kip-sate- lunch/borrel	Salade kip-sate- lunch/borrel Kipsate salade lunch/borrel	262	9.6	16.5	17.3
+n3230	Zalmsalade lunch/borrel	Salade zalm- lunch/borrel Zalmsalade lunch/borrel	338	9.3	5.2	31
+n3231	Tonijnsalade lunch/borrel	Salade tonijn- lunch/borrel Tonijnsalade lunch/borrel	288	11.4	6.2	24.1
+n3232	Krabsalade lunch/borrel	Salade krab- lunch/borrel Krabsalade lunch/borrel	282	5.2	11.5	24
+n3233	Garnalensalade lunch/borrel	Salade garnalen- lunch/borrel Garnalensalade lunch/borrel	299	6.7	5.9	27.6
+n3235	Popcorn zoute gepoft zonder olie	Popcorn zoute gepoft z olie	377	12.7	70.3	3.9
+n3236	Tarwestokbrood wit met kruidenboter kant-en-klaar	Tarwestokbrood wit m kruidenboter kant-en-klaar Stokbrood wit met kruidenboter	303	7.8	39.4	12.2
+n3237	Oliebol ongevuld	Oliebol ongevuld	245	6.5	32.2	9.6
+n3238	Brownie ongevuld	Brownie ongevuld Brownie zonder noten	421	4.4	55.4	19.8
+n3239	Taai-taai	Taai-taai	353	5.3	79.9	0.9
+n3240	Melk halfvolle lactosevrij	Melk halfvolle lactosevrij Melk lactosevrij halfvol	44	3.4	4.4	1.5
+n3241	Kruidenboter	Boter kruiden- Kruidenboter	623	1.2	2.1	67.7
+n3242	Schenkstroop	Stroop schenk- Schenkstroop	288	0	72	0
+n3243	Kokosolie	Olie kokos- Kokosolie/Kokosvet	892	0	0	99.1
+n3244	Fudge/karamel zachte	Fudge/karamel zachte	435	1.9	70.8	16
+n3245	Muisjes gestampte/roze&witte/blauwe&witte	Muisjes gestampte/roze&witte/blauwe&witte	402	2	92	2.4
+n3246	Chocoladevlokken mix wit en puur	Vlokken chocolade- mix wit en puur Chocoladevlokken mix wit en puur	450	3.2	75.2	14.4
+n3247	Vruchtenlimonadesiroop met suiker en zoetstof 20-25 g KH	Siroop vruchtenlimonade- m suiker en zoetstof 20-25 g KH Limonadesiroop/ranja m suiker en zoetst 20-25 g KH	94	0.1	23.3	0
+n3248	Vruchtenlimonadesiroop met 45-50 mg vitamine C	Siroop vruchtenlimonade- m 45-50 mg vit C Limonadesiroop/ranja m 45-50 mg vit C	238	0	59.6	0
+n3249	Mentos	Mentos	387	0	92.5	1.9
+n3250	Pasta glutenvrij gekookt	Pasta glutenvrij gekookt Macaroni/spaghetti glutenvrij gekookt Schar	143	3.6	29.5	1
+n3251	Pasta verrijkt met vezel gekookt	Pasta verrijkt m vezel gekookt Macaroni/spaghetti vezelrijk gekookt	134	4.4	25.6	0.6
+n3252	Surimi	Surimi Imitatiekrab	122	6.8	15.5	3.6
+n3253	Chips tortilla overige smaken	Chips tortilla overige smaken Maischips/mais-chips/tortillachips	487	6.6	56.6	25
+n3254	Groente roerbakmix champignon gekookt	Groente roerbakmix champignon gekookt Champignon roerbakgroente gekookt	25	1.9	2.6	0.3
+n3256	Sardines gegrild	Sardines gegrild	171	25.3	0	7.8
+n3257	Vis vet >5 g vet gemiddeld bereid in magnetron zonder toev	Vis vet >5 g vet gem bereid in magnetron z toev	202	24.7	0	11.5
+n3258	Filodeeg onbereid	Filodeeg onbereid	286	8	57.9	1.9
+n3259	Melkdrank Yakult Plus	Melkdrank Yakult Plus	45	1.3	10.2	0
+n3267	Bier Radler	Bier Radler	39	0.4	6.5	0
+n3268	Bokbier	Bier bok- Bokbier	61	0.6	5.2	0
+n3282	Yoghurt halfvolle lactosevrij	Yoghurt halfvolle lactosevrij	42	4.5	2	1.5
+n3316	Yoghurtdrank Actimel vruchten	Yoghurtdrank Actimel vruchten Drinkyoghurt Actimel vruchten	72	2.7	11.7	1.5
+n3318	Koolvis (Alaska) rauw	Koolvis (Alaska) rauw Alaska pollak rauw	72	16.4	0	0.7
+n3319	Koolvis (Alaska) gestoomd	Koolvis (Alaska) gestoomd Alaska pollak gestoomd	120	27.4	0	1.2
+n3320	Garnalen roze gekookt	Garnalen roze gekookt Noordse garnaal gekookt	70	15.4	0	0.9
+n3321	Tongschar rauw	Tongschar rauw	73	16.7	0	0.7
+n3322	Pangasius rauw	Pangasius rauw	74	14.9	0	1.6
+n3323	Rostirondjes diepvries onbereid	Rostirondjes diepvries onbereid	178	2	24.5	7.3
+n3324	Vleeswaren natriumarm	Vleeswaren natriumarm	179	16.1	3.5	11.1
+n3325	Rijstwafel naturel zonder zout	Wafel rijst- naturel z zout Rijstwafel naturel zonder zout	390	6.6	81.8	3
+n3326	Tarwebrood volkoren fijn met pompoenpitten	Tarwebrood volkoren fijn m pompoenpitten Volkorenbrood fijnvolkoren m pompoenpitten	274	13.2	34.9	7.5
+n3327	Tarwebrood gemiddeld van bruin en volkoren	Tarwebrood gem v bruin en volkoren Bruinbrood en volkorenbrood gem	237	10.5	41.1	2
+n3328	Tarwebrood gemiddeld van bruin en volkoren met zaden	Tarwebrood gem v bruin en volkoren m zaden Bruinbrood en volkorenbrood gem m zaden	276	11.9	37.4	7.2
+n3330	Halvarineproduct Vita d'Or Goed begin	Halvarineproduct Vita d'Or Goed begin	347	0	1.1	38
+n3331	Artisjokharten blik/glas	Artisjokharten blik/glas	27	2.1	1.5	0.4
+n3332	Sla romaine rauw	Sla romaine rauw Bindsla/Sla bind-/Sla Romaanse/Sla Romeinse	17	1.2	1.2	0.3
+n3333	Aardappel(product) naturel voorgekookt koelvers	Aardappel(product) naturel voorgekookt koelvers	80	1.7	16.6	0.4
+n3334	Rijstolie	Olie rijst- Rijstolie/Rijstvliesolie	900	0	0	100
+n3335	Frituurolie	Olie frituur- Frituurolie	900	0	0	100
+n3336	Olijven gemiddeld in water blik/glas	Olijven gem in water blik/glas	122	0.9	0.8	11.6
+n3340	Halvarine 40% vet <17 g verz vetz verrijkt met vitamine E gezouten	Halvarine 40% vet <17 g verz vetz verrijkt m vit E gezouten	360	0	0	40
+n3341	Meloen cantaloupe	Meloen cantaloupe Meloen kantaloep	38	0.8	7.9	0.2
+n3342	Bak- en braadvet Vita d'Or Vlees&jus vloeibaar	Bak- en braadvet Vita d'Or Vlees&jus vloeibaar	878	0.3	0.9	97
+n3343	Chilisaus	Saus chili- Chilisaus	149	0.3	35.8	0.3
+n3344	Knoflooksaus 30-<40% olie	Saus knoflook- 30-<40% olie Knoflooksaus 30-<40% olie	378	1	12	36.2
+n3345	Runderrosbief (vleeswaar)	Runderrosbief (vleeswaar)	156	27.2	0.2	5.1
+n3346	Ontbijtproduct Special flakes met chocolade	Ontbijtproduct Special flakes m chocolade Ontbijtgranen tarweflakes met chocolade	404	8.8	73.4	6.7
+n3349	Bolognesesaus kant-en-klaar glas	Saus bolognese- kant-en-klaar glas Pastasaus bolognesesaus kant-en-klaar	101	4.3	8.5	5.3
+n3350	Chocoladehagelslag extra puur	Hagelslag chocolade- extra puur Chocoladehagelslag extra puur	424	7.8	53.7	18.3
+n3351	Marmelade	Marmelade Jam marmelade	260	0.3	63.9	0.2
+n3352	Soeppoeder	Soeppoeder	372	9.6	54.2	12.1
+n3353	Zoutje luchtig mais- Organix Goodies	Zoutje luchtig mais- Organix Goodies	452	8.2	73.2	13.7
+n3355	Chocoladevlokken wit	Vlokken chocolade- wit Chocoladevlokken wit	458	5.9	77	14
+n3356	Kaas Heks'n-	Kaas Heks'n- Heksenkaas	356	1.9	9.7	34.3
+n3357	Gembersiroop	Siroop gember- Gembersiroop	215	0	52.2	0.4
+n3358	Schuimpje	Schuimpje Banaanschuimpje	366	2.1	89.2	0.1
+n3359	Kokoswater naturel	Kokoswater naturel Kokosnootwater	18	0	4.5	0
+n3360	Appelstroop peren	Stroop appel- peren Appel-perenstroop	253	1.1	60.3	0
+n3362	Kaas Feta	Kaas Feta	274	16.6	0.6	22.8
+n3363	Nasischijf diepvries onbereid	Nasischijf diepvries onbereid Nasibal diepvries onbereid	197	5.3	31.4	5.4
+n3364	Yoghurtdrank verrijkt met calcium	Yoghurtdrank verrijkt m calcium Drinkyoghurt verrijkt met calcium	55	1.8	11.7	0
+n3366	Vruchtendrank met zuivel met suiker en zoetstof	Vruchtendrank m zuivel m suiker en zoetstof Vruchtendrank met zuivel Zappie/Xoozz	32	0.1	7.8	0
+n3367	Ovenkroket vlees diepvries onbereid	Kroket oven- vlees diepvries onbereid Ovenkroket vlees- diepvries onbereid	247	8.1	21.5	14
+n3368	Roomkaas met kruiden 25-30 g vet	Kaas room- m kruiden 25-30 g vet Roomkaas met kruiden 25-30 g vet/Kaas verse met kruiden 25-30 g vet	291	5.3	3.4	28.4
+n3369	Sorbetijs	IJs sorbet- Sorbetijs	126	0.2	30.8	0.1
+n3370	Kaas witte 45+	Kaas witte 45+ Witte saladekaas 45+ feta-achtig obv koemelk	247	17.1	0.6	19.6
+n3371	Ovenbitterbal diepvries onbereid	Bitterbal oven- diepvries onbereid Ovenbitterbal diepvries onbereid	246	7.9	21.3	14.1
+n3372	Halvarineproduct Vita d'Or Bewust light	Halvarineproduct Vita d'Or Bewust light	270	0	0	30
+n3373	Frikandelbroodje bladerdeegbasis	Broodje frikandel- bladerdeegbasis Frikandelbroodje bladerdeegbasis	327	8	25.4	21.2
+n3374	Focaccia	Focaccia Brood focaccia	266	7.7	38.4	8.7
+n3375	Bladerdeegzoutje	Zoutje bladerdeeg- Zoute bladerdeegstengel/Bladerdeegzoutje	501	10	53	27
+n3376	Sesamolie	Olie sesam- Sesamolie	898	0.2	0	99.7
+n3377	Kaas Ricotta	Kaas Ricotta	141	8	3.9	10.3
+n3378	Pinda's omhuld met melkchocolade	Pinda's omhuld m melkchocolade Melkchocoladepinda's	568	16.1	35.5	39.1
+n3442	Ontbijtproduct Tresor Kellogg's	Ontbijtproduct Tresor Kellogg's Ontbijtgranen Tresor Kellogg's	452	7.3	69	15.5
+n3444	Ontbijtproduct Honey pops Kellogg's	Ontbijtproduct Honey pops Kellogg's Ontbijtgranen honey pops Kellogg's	384	5.2	85	1.5
+n3445	Gojibessen gedroogd	Bessen goji- gedroogd Gojibessen	343	14.3	64.1	0.4
+n3446	Hennepzaad	Hennepzaad	592	31.6	4.7	48.8
+n3447	Chiazaad gedroogd	Chiazaad gedroogd	443	16.5	7.7	30.7
+n3448	Moerbeibessen rauw	Bessen moerbei- rauw Moerbeibessen	45	1.4	8.1	0.4
+n3449	Olie koolzaad-/raapzaad-	Olie koolzaad-/raapzaad- Koolzaadolie/Raapzaadolie	899	0	0	99.9
+n3450	Munt vers	Munt vers	49	3.8	5.1	0.7
+n3451	Palmolie	Olie palm- Palmolie/Palmvet	899	0	0	99.9
+n5039	Koffie latte macchiato vers bereid	Koffie latte macchiato vers bereid	46	2.5	3.4	2.5
+n5040	Tarwebrood volkoren tijger-	Tarwebrood volkoren tijger- Tijgerbrood volkoren/Volkorenbrood m gerstemoutmeel	238	10.8	40.4	2.3
+n5041	Olie plantaardig gemiddeld	Olie plantaardig gem	898	0.1	0	99.7
+n5042	Drop met schuim	Drop m schuim	334	6.1	76.6	0.3
+n5043	Tarwemaisbrood wit met zaden	Tarwemaisbrood wit m zaden Maisbrood wit m zaden	298	12.2	40.7	8.2
+n5044	Tarwebrood wit gemiddeld van melk- en waterwit met zaden	Tarwebrood wit gem v melk- en waterwit m zaden Witbrood gem van melk- en waterwit m zaden	288	10.7	43.5	6.9
+n5048	Aardappel(product) gekruid voorgekookt koelvers	Aardappel(product) gekruid voorgekookt koelvers	80	1.7	16.6	0.4
+n5049	Noten amandelen met vliesje ongezouten	Noten amandelen m vliesje ongezouten	622	25.4	5	53.4
+n5050	Paranoten gezouten	Noten para- gezouten Paranoten gezouten	687	14.3	2.6	67.1
+n5051	Melkbiscuit AH/Jumbo	Biscuit melk- AH/Jumbo	488	9.9	62	21
+n5054	Automaatthee met suiker	Thee automaat- m suiker	15	0	3.7	0
+n5059	Automaatkoffie met suiker	Koffie automaat- m suiker	16	0.2	3.8	0
+n5062	Tomatensoep met vermicelli	Soep tomaten- m vermicelli Tomatensoep met vermicelli	24	0.8	3.6	0.6
+n5063	Ontbijtbiscuit Liga Belvita	Biscuit ontbijt- Liga Belvita	446	7.7	67.7	14.8
+n5064	Kikkers/muizen fondant met chocolade	Kikkers/muizen fondant m chocolade	393	1	84.7	5.3
+n5065	Vruchtensap Healthy People Cranberry	Sap vruchten- Healthy People Cranberry Vruchtensap Healthy People Cranberry	49	0.1	12	0
+n5068	Bier Radler alcoholvrij	Bier Radler alcoholvrij	34	0.2	8.3	0
+n5072	Notenrijst rauw met geconfijt fruit, noten en zaden	Rijst noten- rauw m geconfijt fruit, noten en zaden Notenrijst onbereid	385	7.9	51.7	15.1
+n5074	Kaassalade lunch/borrel	Salade kaas- lunch/borrel Kaassalade lunch/borrel	422	9	6.8	39.4
+n5079	Perzik met schil	Perzik m schil	40	1	7.2	0.1
+n5082	Vruchtendrank sap met water	Vruchtendrank sap m water	22	0.2	5	0
+n5083	Ontbijtkoek met chocolade	Koek ontbijt- m chocolade Ontbijtkoek met chocolade	316	2.8	67.1	3.3
+n5084	Pap Nestle Pyjamapapje kant-en-klaar	Pap Nestle Pyjamapapje kant-en-klaar	83	2.3	12.3	2.7
+n5088	Gehakt rul vegetarisch op basis van soja onbereid verrijkt met ijzer en vitamine B12 De Vegetarische Slager	Gehakt rul vegetarisch obv soja onbereid verrijkt m ijzer en vit B12 De Vegetarische Slager	125	24	2.9	0.5
+n5089	Poedersuiker	Suiker poeder- Poedersuiker	396	0	99	0
+n5091	Chocolade gevuld met karamel Rolo	Chocolade gevuld m karamel Rolo	477	4.4	68.4	20.4
+n5094	Varkensrollade (vleeswaar)	Varkensrollade (vleeswaar)	129	19.7	1.1	5.1
+n5095	Minicracker naturel	Cracker mini- naturel Minicracker naturel	442	10.9	69.3	12.9
+n5098	Minicracker met smaakje	Cracker mini- m smaakje Minicracker m smaakje	435	10.4	68.3	12.6
+n5099	Aardappelschijfjes/-partjes ed gekruid diepvries onbereid	Aardappelschijfjes/-partjes ed gekruid diepvries onbereid Aardappelpartjes/-schijfjes ed gekruid diepvries onbereid	134	2.5	21.2	3.8
+n5100	Tapenade van tomaten	Tapenade v tomaten	291	3.1	12.2	24.7
+n5101	Rijstdrink zonder suiker	Drink rijst- z suiker Rijstdrink	65	0.3	13.7	1
+n5102	Aioli	Aioli Saus knoflook- aoli/Knoflooksaus aioli	726	1.5	2.9	78.6
+n5104	Knackebrod Oerknack Bolletje	Knackebrod Oerknack Bolletje Cracker knackebrod Oerknack Bolletje	427	15	60.3	12.3
+n5106	Boerenbeschuit	Beschuit boeren-	440	16	56	15
+n5110	Walnoten gezouten	Noten wal- gezouten Walnoten gezouten	706	15.9	5.1	68.1
+n5111	Noten macadamia gezouten	Noten macadamia gezouten Macadamianoten gezouten	753	7.8	5.4	76.1
+n5112	Noten pistache ongezouten	Noten pistache ongezouten Pistachenoten ongezouten	592	23.8	10.8	48.3
+n5113	Noten amandelen met vliesje gezouten	Noten amandelen m vliesje gezouten	622	25.4	5	53.4
+n5116	Amandeldrink met suiker verrijkt met calcium en vitamines	Drink amandel- m suiker verrijkt m calcium en vitamines Amandeldrink Orignal/Amandeldrink naturel	23	0.4	2.9	1.1
+n5119	Amandeldrink zonder suiker verrijkt met calcium en vitamines	Drink amandel- z suiker verrijkt m calcium en vitamines Amandeldrink ongezoet	13	0.3	0.5	1.1
+n5120	Kiwi gemiddeld	Kiwi gem	64	1	11.4	0.6
+n5121	Guacamole	Guacamole	153	1.7	2.5	14.5
+n5122	Suikerglazuur	Glazuur suiker-	354	0	88.4	0
+n5126	Ontbijtproduct Cornflakes Plus/1 de Beste	Ontbijtproduct Cornflakes Plus/1 de Beste Ontbijtgranen cornflakes Plus/1 de Beste	375	7.8	83	0.5
+n5127	Boterproduct melange gezouten	Boterproduct melange gezouten	675	0.7	0.9	74.3
+n5133	Ontbijtproduct Honey hoops Crownfield	Ontbijtproduct Honey hoops Crownfield Ontbijtgranen Honey hoops Crownfield	386	9.1	76.8	3
+n5134	Ontbijtproduct Chocoschelpjes G'woon	Ontbijtproduct Chocoschelpjes G'woon Ontbijtgranen Chocoschelpjes G'woon	381	10	75.6	2.9
+n5139	Vruchtenlimonadesiroop met zoetstof Karvan Cevitam	Siroop vruchtenlimonade- m zoetstof Karvan Cevitam Limonadesiroop/ranja met zoetstof Karvan Cevitam	25	0.2	5.9	0
+n5140	Rijstwafel met vruchtensmaak Organix	Wafel rijst- m vruchtensmaak Organix Rijstwafel met vruchtensmaak Organix	390	6.8	88	1.1
+n5141	Tzatziki	Tzatziki	156	4	4.1	13.4
+n5143	Cake madeleine cakereepjes Lotus	Cake madeleine cakereepjes Lotus	424	6.2	49.4	21.4
+n5146	Kruidnoten	Kruidnoten Pepernoten	442	5.8	77.1	11.8
+n5147	Chocolade extra puur	Chocolade extra puur	578	9.2	27.2	45.4
+n5149	Bakmix voor pannenkoeken meergranen-	Bakmix voor pannenkoeken meergranen- Pannenkoekenmix meergranen	339	11.4	63.8	2
+n5152	Roomijs met karamel en noten	IJs room- m karamel en noten Roomijs met karamel en noten/Karamelijs met noten	243	3.2	29.8	12.3
+n5153	Oestersaus	Saus oester- Oestersaus	105	1.5	24.3	0.2
+n5156	Anijszaad	Anijszaad	384	17.6	35.4	15.9
+n5158	Pecannoten gebrand met olie gezouten	Noten pecan- gebrand m olie gezouten Pecannoten gezouten gebrand	750	9.2	4.3	75.2
+n5160	Notenrijst gekookt met geconfijt fruit, noten en zaden	Rijst noten- gekookt m geconfijt fruit, noten en zaden Notenrijst gekookt	206	5.6	30.8	6.3
+n5163	Varkensgehaktbal met ei en paneermeel rauw	Gehaktbal varkens- m ei en paneermeel rauw Varkensgehaktbal m ei en paneermeel rauw	187	19.1	5.1	9.9
+n5164	Ontbijtproduct Honingringetjes 1 de Beste	Ontbijtproduct Honingringetjes 1 de Beste Ontbijtgranen honingringetjes 1 de Beste	381	9	76.7	2.8
+n5165	Metworst	Worst met- Metworst	484	22.3	2.7	42.5
+n5167	Bonen black eyed blik/glas	Bonen black eyed blik/glas Zwartoogbonen blik/glas	126	7.8	18.9	0.9
+n5168	Bonen bruine gekookt	Bonen bruine gekookt Bruine bonen gekookt	108	6.1	15.2	0.7
+n5169	Linzen bruine blik/glas	Linzen bruine blik/glas	112	7.6	15.6	0.8
+n5170	Bonen cannellini blik/glas	Bonen cannellini blik/glas Cannellini bonen blik/glas	113	7.1	15	1.1
+n5171	Chilibonen blik/glas	Bonen chili- blik/glas Chilibonen blik/glas	106	6.3	15.8	0.8
+n5172	Kapucijners jonge blik/glas	Kapucijners jonge blik/glas Veldertjes blik/glas	93	5.7	13.2	0.7
+n5173	Kidneybonen rode gekookt	Bonen kidney- rode gekookt Rode kidneybonen gekookt	115	8.3	13.9	0.7
+n5174	Linzen rode gekookt	Linzen rode gekookt	110	7.7	16.1	0.6
+n5175	Bonen witte gekookt	Bonen witte gekookt Witte bonen gekookt	113	7.8	13.4	1
+n5176	Bonen zwarte blik/glas	Bonen zwarte blik/glas Zwarte bonen blik/glas	113	7.9	14.1	1
+n5177	Erwtensoep met vlees	Soep erwten- m vlees Erwtensoep met vlees	77	4.9	6.3	3
+n5182	Berenklauw bereid met vloeibaar frituurvet	Berenklauw bereid m vloeibaar frituurvet Berenklauw snackbar/Berenklauw gefrituurd	213	10.3	4.9	16.6
+n5183	Kipkorn bereid met vloeibaar vet	Kipkorn bereid m vloeibaar vet Kipkorn snackbar/Kipkorn gefrituurd	381	11.6	16.5	29.7
+n5195	Kippenvet	Vet kippen- Kippenvet	900	0	0	100
+n5196	Palmpitolie	Olie palmpit- Palmpitolie	899	0	0	99.9
+n5234	Kaas Danish Blue	Kaas Danish Blue Blauwschimmelkaas Catello blue/Danablu ed	350	20.5	0	29.5
+n5235	Melk halfvolle verrijkt met calcium en vitamine D	Melk halfvolle verrijkt m calcium en vit D	47	3.5	4.7	1.6
+n5236	Appeltaart zandtaardeeg gemiddeld	Taart appel- zandtaardeeg gem Appeltaart/appelgebak gemiddeld	225	2.9	31.9	9.1
+n5237	Cake naturel gemiddeld	Cake naturel gem	398	5.7	42.8	22.5
+n5238	Bladerdeeg gemiddeld bereid	Bladerdeeg gem bereid	500	7.8	46.6	30.9
+n5239	Appelcake gemiddeld	Cake appel- gem Appelcake gemiddeld	261	3.5	30.5	13.5
+n5240	Appelflap gemiddeld	Appelflap gem	307	3.6	39.3	14.5
+n5241	Irish coffee	Irish coffee	166	0.7	6.7	8.7
+n5242	Chocoladecake gemiddeld	Cake chocolade- gem Chocoladecake gem	396	5.7	46.5	20.3
+n5244	Kaasfondue huishoudelijk bereid	Kaasfondue huishoudelijk bereid	323	21.4	1.8	24.2
+n5245	Chocolademelk halfvolle met zoetstof	Melk chocolade- halfvolle m zoetstof Chocolademelk halfvolle met zoetstof	48	3.3	4.5	1.7
+n5246	Wijn alcoholvrij	Wijn alcoholvrij	23	0.1	5.3	0.1
+n5247	Plantaardig alternatief voor yoghurt op basis van soja zonder suiker verrijkt met calcium en vitamines	Plantaardig alternatief voor yoghurt obv soja z suiker verrijkt m calcium en vitamines Yoghurtvariatie obv soja naturel ongezoet verrijkt m calcium en vitamines	39	4	0	2.3
+n5248	Cheesecake	Cheesecake Taart met kwark/roomkaas uit de oven	320	5.4	24	22.3
+n5249	Popcorn zoute kant-en-klaar (gepoft met olie)	Popcorn zoute kant-en-klaar (gepoft m olie)	505	8.4	52.3	27.1
+n5251	Popcorn zoete kant-en-klaar (gepoft met olie)	Popcorn zoete kant-en-klaar (gepoft m olie)	419	4.7	84.7	5.8
+n5253	Azijn balsamico	Azijn balsamico	123	0.7	25.3	0
+n5254	Carrotcake	Carrotcake Worteltaart	357	4.5	36.9	20.9
+n5255	Bananenbrood	Bananenbrood Banana bread	298	4.7	38.9	13.2
+n5256	Kruidenpaneermeel	Paneermeel kruiden- Kruidenpaneermeel	343	10.3	65.1	3.7
+n5257	Peper zoete gevuld met roomkaas	Peper zoete gevuld m roomkaas	161	3.6	2.2	15.2
+n5258	Chocoladehagelslag mix wit en melk	Hagelslag chocolade- mix wit en melk Chocoladehagelslag mix wit en melk/Hagelmix melk	452	5.8	74.2	14.1
+n5260	Chocoladevlokken mix wit en melk	Vlokken chocolade- mix wit en melk Chocoladevlokken mix wit en melk	456	5.9	74.5	14.5
+n5261	Skyr met vruchten magere	Skyr m vruchten magere Vruchtenyoghurt Skyr (IJslandse stijl) mager	71	9.3	7.9	0
+n5262	Bakmix voor cake naturel	Bakmix voor cake naturel Cakemix naturel	372	5	85.7	0.6
+n5263	Bamigroenten rauw	Bamigroenten rauw Bamipakket rauw	27	1.8	3.5	0.1
+n5264	Cracker luchtige naturel	Cracker luchtige naturel	380	13	72	3.5
+n5265	Tonijn met groente en tomatensaus in blik	Tonijn m groente en tomatensaus in blik	98	11.7	4.8	3.5
+n5266	Zeevruchten bereid	Zeevruchten bereid Zeebanket bereid/Fruits de mer bereid	112	16.9	4.6	2.9
+n5267	Groente roerbakmix champignon rauw	Groente roerbakmix champignon rauw Champignon roerbakgroente rauw	25	1.7	2.8	0.3
+n5268	Groente roerbakmix Hollandse rauw	Groente roerbakmix Hollandse rauw Hollandse roerbakgroente rauw	27	1.5	3.5	0.3
+n5269	Groente roerbakmix Italiaanse rauw	Groente roerbakmix Italiaanse rauw Italiaanse roerbakgroente rauw	28	1.2	4.2	0.2
+n5270	Groente roerbakmix oosterse rauw	Groente roerbakmix oosterse rauw Oosterse roerbakgroente rauw	29	1.7	3.9	0.2
+n5271	Yoghurt Griekse magere	Yoghurt Griekse magere	56	8.2	5	0.1
+n5272	Ontbijtkoek zonder suiker	Koek ontbijt- z suiker Ontbijtkoek zonder suiker/Ontbijtkoek suikervrij	238	2.9	53.2	1.2
+n5273	Fruitreep met noten	Fruitreep m noten	424	7.8	47.6	20.9
+n5275	Pindakaas 100% pinda's ongezouten	Pindakaas 100% pinda's ongezouten	611	26.5	11.6	49.1
+n5277	Vet dierlijk gemiddeld	Vet dierlijk gem	897	0	0	99.7
+n5279	Bosvruchten gemiddeld	Vruchten bos- gem Bosvruchten gem/Rood fruit gem	39	0.9	6	0.1
+n5280	Kalfsvlees gemiddeld rauw	Kalfsvlees gem rauw	127	21.3	0	4.7
+n5286	Bakkerszout met toegevoegd jodium	Zout bakkers- m toegevoegd jodium Bakkerszout met toegevoegd jodium	0	0	0	0
+n5290	Cacaopoeder magere	Cacaopoeder magere	332	23.4	12.4	11
+n5292	Notenpasta 100% noten ongezouten	Pasta noten- 100% noten ongezouten Notenpasta	639	19.8	10.9	55.9
+n5294	Yoghurtijs met vruchten	IJs yoghurt- m vruchten Yoghurtijs m vruchten	165	2.6	23.9	6.4
+n5295	Skyr naturel magere	Skyr naturel magere Yoghurt Skyr (IJslandse stijl) naturel mager	60	10.6	3.7	0
+n5299	Bakmix voor appeltaart	Bakmix voor appeltaart Appeltaartmix	371	6	82.3	0.7
+n5300	Bakmix voor kwarktaart	Bakmix voor kwarktaart Kwarktaartmix	438	7.7	77.5	10.6
+n5304	Groentefrites voorgebakken diepvries onbereid	Frites groente- voorgebakken diepvries onbereid Groentenfrites/Groentenpatat/Groentefriet voorgebakken diepvries onbereid	142	2.2	15	7
+n5305	Soeppoeder 1-kops soep	Soeppoeder 1-kops soep	372	9.6	54.2	12.1
+n5306	Melk volle lactosevrij	Melk volle lactosevrij Melk lactosevrij vol	64	3.4	4.6	3.6
+n5315	Zoetstof intensief op basis van koolhydraten als vulmiddel	Zoetstof intensief obv koolhydraten als vulmiddel	358	2.8	85.7	0.2
+n5317	Witlof met ham en kaas uit de oven	Witlof m ham en kaas uit de oven	101	8.1	1.8	6.5
+n5318	Ratatouille bereid zonder vlees	Ratatouille bereid z vlees	56	1.1	3.3	3.9
+n5319	Bonenschotel met groente in tomatensaus blik/glas/zak	Bonenschotel m groente in tomatensaus blik/glas/zak	71	3.4	9	1.4
+n5320	Stoofperen bereid met gezoet kookvocht	Stoofperen bereid m gezoet kookvocht Peer stoof- met vocht	58	0.2	13.5	0.1
+n5321	Omelet/roerei	Omelet/roerei	161	10.2	0.7	13.1
+n5322	Omelet ham-kaas	Omelet ham-kaas Omelet kaas-ham	209	11.5	0.8	17.6
+n5323	Omelet met aardappel Spaanse tortilla	Omelet m aardappel Spaanse tortilla	137	6	8.1	8.8
+n5324	Omelet met aardappel, groente en spek Spaanse tortilla	Omelet m aardappel, groente en spek Spaanse tortilla Boerenomelet	126	6.5	4.4	8.9
+n5325	Bobotie zonder rijst	Bobotie z rijst	129	7	5.5	8.5
+n5326	Mosselen rauw	Mosselen rauw	67	11.1	1.9	1.7
+n5328	Carbonarasaus huishoudelijk bereid	Saus carbonara- huishoudelijk bereid Pastasaus carbonarasaus huishoudelijk bereid	284	13.5	1	25.1
+n5329	Hachee	Hachee Stoofvlees met uien	98	8	4.7	5.1
+n5330	Knoflook bereid zonder vet	Knoflook bereid z vet Knoflook geroosterd	127	5.6	23.8	0.3
+n5337	Paprika gevuld met gehakt	Paprika gevuld m gehakt	145	5.7	6.5	10.4
+n5339	Geitenyoghurt volle	Yoghurt geiten- volle Geitenyoghurt volle	74	3.7	3.6	4.7
+n5340	Roomijs chocolade	IJs room- chocolade Chocoladeroomijs	226	3.5	28.6	10.4
+n5341	Shaslick spies varkensvlees met groente bereid	Shaslick spies varkensvlees m groente bereid Sjaslik/schaschlik varkensspies met groente bereid	75	12.8	1.5	1.8
+n5342	Viscuisine koolvis met paneermeel-kruidenkorst bereid	Viscuisine koolvis m paneermeel-kruidenkorst bereid	217	16.3	10.4	11.9
+n5345	Roomijs vanille	IJs room- vanille Vanilleroomijs	220	3	24.9	12
+n5346	Vanilleijs	IJs vanille- Vanilleijs/Schepijs vanille-	212	2.9	25.8	10.7
+n5347	Roomijs met vruchten	IJs room- m vruchten Vruchtenijs/Aardbeienijs	194	2.7	27.1	8.1
+n5348	IJs room/vanille- cornet met vruchten	IJs room/vanille- cornet m vruchten IJs Cornetto e.d.	269	3.1	40.5	10.3
+n5349	Bakmix voor pannenkoeken volkoren-	Bakmix voor pannenkoeken volkoren- Pannenkoekenmix volkoren	347	12.2	62.3	3.3
+n5352	Broodje gezond van witbrood	Broodje gezond v witbrood	218	11.7	25.8	7
+n5353	Chocolademousse kant-en-klaar	Mousse chocolade- kant-en-klaar Chocolademousse kant-en-klaar	189	5.3	23.9	7.5
+n5354	Tosti ham-kaas van witbrood	Tosti ham-kaas v witbrood	253	12.7	27.7	9.7
+n5355	Broodje hamburger huishoudelijk bereid	Broodje hamburger huishoudelijk bereid	213	10.8	13.6	12.5
+n5356	Frikandel speciaal	Frikandel speciaal	230	10.2	9.2	16.5
+n5358	Salade Griekse zonder dressing	Salade Griekse z dressing	81	4.7	2.3	5.6
+n5359	Risotto bereid	Risotto bereid	196	5.8	25.6	7.6
+n5360	Sushi met zalm en komkommer	Sushi m zalm en komkommer	133	5.5	22.8	1.8
+n5363	Wrap met kip	Wrap m kip	166	13.2	16.6	4.8
+n5364	Aardpeer rauw	Aardpeer rauw Topinamboer rauw/Jeruzalem artisjok rauw	75	2	13.4	0.5
+n5369	Meloen gemiddeld	Meloen gem	31	0.5	6.9	0
+n5370	Candybar gemiddeld	Candybar gem	478	5.4	65.1	21.5
+n5371	Pindarotsjes	Pindarotsjes	582	15.8	31	42.6
+n5372	Snoepmix	Snoepmix	328	5.8	75.3	0.3
+n5376	Vruchtenlimonadesiroop met suiker en zoetstof 30-35 g KH	Siroop vruchtenlimonade- m suiker en zoetstof 30-35 g KH Limonadesiroop/ranja m suiker en zoetst 30-35 g KH	134	0	33.4	0
+n5378	Wentelteefje van wit tarwebrood	Wentelteefje v wit tarwebrood	199	5.9	24.7	8.3
+n5382	Spekpannenkoek koelvers	Pannenkoek spek- koelvers Spekpannenkoek kant-en-klaar supermarkt	210	6.6	18.6	11.9
+n5386	Salade nicoise met dressing	Salade nicoise m dressing Salade met vis, ei en slasaus (nicoise)	75	4.4	2.5	4.8
+n5393	Pastagerecht carbonara huishoudelijk bereid	Pastagerecht carbonara huishoudelijk bereid	182	7.5	20.2	7.6
+n5394	Frites speciaal	Frites speciaal Patat/friet speciaal met saus en uitjes	249	2.6	25.6	14.5
+n5395	Frites met sauzen en uitjes	Frites m sauzen en uitjes Patatje oorlog/friet oorlog met saus en uitjes	255	3.1	25.3	15.1
+n5396	Frites kapsalon	Frites kapsalon Friet/patat kapsalon	216	9.6	8.8	15.6
+n5397	Noodles instant onbereid	Noodles instant onbereid Instantnoedels onbereid	461	10.2	64.6	17.2
+n5398	Quiche Lorraine	Quiche Lorraine Taart hartige met ui en spek	296	11.7	14.4	20.9
+n5401	Stamppot boerenkool met rookworst en spekjes	Stamppot boerenkool m rookworst en spekjes Boerenkoolstamppot met rookworst en spekjes	137	5.2	9.4	8.4
+n5402	Stamppot rauwe andijvie met gehaktbal en spekjes	Stamppot rauwe andijvie m gehaktbal en spekjes Andijviestamppot met gehaktbal en spekjes	101	5.2	11.3	3.6
+n5404	Zaden en pitten gemiddeld	Zaden en pitten gem	562	19.1	10.5	44.8
+n5407	Fruitspread	Spread fruit- Jam 33% minder suiker/fruitspread	162	0.5	38	0.1
+n5408	Vruchtendrank Dubbeldrank	Vruchtendrank Dubbeldrank	45	0.2	10.8	0
+n5409	Margarineproduct 60% vet <17g verz vetz gezouten	Margarineproduct 60% vet <17g verz vetz gezouten	536	0	0.2	59.5
+n5410	Halvarine Blue Band	Halvarine Blue Band	357	0.3	1.1	39
+n5411	Glutenvrij brood donker	Glutenvrij brood donker Glutenvrij bruinbrood	205	4.1	35	3.6
+n5412	Glutenvrij brood licht	Glutenvrij brood licht Glutenvrij witbrood	212	4.1	38.9	3.1
+n5413	Glutenvrij brood meerzaden	Glutenvrij brood meerzaden Glutenvrij meerzadenbrood	236	5	33.5	7
+n5414	Glutenvrij brood zuurdesem	Glutenvrij brood zuurdesem Glutenvrij zuurdesembrood	266	4.3	49	4.2
+n5415	Tuinkruiden vers gemiddeld	Kruiden tuin- vers gem Groene kruiden vers gemiddeld	43	3.3	4.1	0.7
+n5416	Margarineproduct 45% vet <17 g verz vetz ongezouten	Margarineproduct 45% vet <17 g verz vetz ongezouten	406	0.2	0.2	45
+n5417	Gnocchi gekookt	Gnocchi gekookt	155	3.5	34	0.2
+n5418	Gnocchi onbereid	Gnocchi onbereid	174	3.9	37.9	0.3
+n5420	Vruchtenlimonade met suiker en zoetstof 7-9 g KH	Limonade vruchten- m suiker en zoetstof 7-9 g KH Frisdrank met suiker en zoetstof 7-9 g KH	31	0	7.7	0
+n5421	Halvarineproduct Albert Heijn light	Halvarineproduct Albert Heijn light	270	0	0	30
+n5422	Halvarineproduct Albert Heijn Goed Begin	Halvarineproduct Albert Heijn Goed Begin	351	0	0	39
+n5423	Halvarineproduct Jumbo Goed Begin	Halvarineproduct Jumbo Goed Begin	347	0.1	1.1	38
+n5424	Halvarine Jumbo	Halvarine Jumbo	356	0.1	1.2	39
+n5425	Smeltjus bereid	Smeltjus bereid	260	0.4	1.6	28
+n5427	Haverdrink zonder suiker verrijkt met calcium en vitamines	Drink haver- z suiker verrijkt m calcium en vitamines Haverdrink m calcium en vitamines	44	0.5	6.7	1.5
+n5428	Bonen bruine blik/glas geen zout toegevoegd	Bonen bruine blik/glas geen zout toegevoegd Bruine bonen blik/glas zonder toegevoegd zout	118	8	15.9	0.9
+n5429	Linzen blik/glas geen zout toegevoegd	Linzen blik/glas geen zout toegevoegd Linzen blik/glas zonder toegevoegd zout	93	7.7	12.5	0.5
+n5430	Kikkererwten blik/glas geen zout toegevoegd	Erwten kikker- blik/glas geen zout toegevoegd Kikkererwten blik/glas zonder toegevoegd zout	117	6.8	13.5	2.5
+n5431	Kidneybonen rode blik/glas geen zout toegevoegd	Bonen kidney- rode blik/glas geen zout toegevoegd Kidneybonen rode blik/glas zonder toegevoegd zout	102	7.7	13	0.7
+n5432	Pizza met mozzarella Margherita	Pizza m mozzarella Margherita Pizza Margherita/Pizza caprese/Pizza mozzarella	203	7.5	23	8.6
+n5437	Pizza quattro formaggi	Pizza quattro formaggi Pizza 4 kazen	233	9.2	23.3	11
+n5440	Peulvruchten gemiddeld gekookt	Peulvruchten gem gekookt	117	8.2	14.4	1.3
+n5448	Hutspotgroente rauw	Groente hutspot- rauw Hutspotgroente rauw	35	0.9	5.9	0.2
+n5449	Hutspotgroente gekookt	Groente hutspot- gekookt Hutspotgroente gekookt	34	0.8	5.9	0.2
+n5450	Groente roerbakmix Mexicaanse rauw	Groente roerbakmix Mexicaanse rauw Mexicaanse roerbakgroente rauw	51	2.7	7.1	0.5
+n5451	Groente roerbakmix Mexicaanse gekookt	Groente roerbakmix Mexicaanse gekookt Mexicaanse roerbakgroente gekookt	48	2.4	6.7	0.5
+n5456	Taco met gehakt en bonen	Taco m gehakt en bonen	152	7.4	12.8	7.2
+n5457	Burrito met gehakt	Burrito m gehakt Enchilada m gehakt	205	9.4	12.5	12.5
+n5458	Groentenlasagne koelverse maaltijd	Lasagne groenten- koelverse maaltijd	112	3.3	10.6	5.9
+n5459	Ui rode rauw	Ui rode rauw	37	1.3	5.6	0.4
+n5460	Broodje cheeseburger kant-en-klaar	Broodje cheeseburger kant-en-klaar	240	12.7	20.7	11.4
+n5461	Ui rode gekookt	Ui rode gekookt	43	1.7	7.6	0.2
+n5462	Maiswafel naturel met zout	Wafel mais- naturel m zout Maiswafel m zout	385	7.4	85	1.1
+n5463	Haverdrink zonder suiker	Drink haver- z suiker Haverdrink z suiker	40	0.3	7.1	1.1
+n5464	Amandeldrink zonder suiker	Drink amandel- z suiker Amandeldrink z suiker	26	0.9	0.6	2.2
+n5465	Plantaardig alternatief voor Goudse kaas op basis van kokosolie	Plantaardig alternatief voor Goudse kaas obv kokosolie Veganistische kaas	268	0.3	17.4	21.5
+n5466	Plantaardig alternatief voor Goudse kaas op basis van kokosolie verrijkt met Ca en Vit B12	Plantaardig alternatief voor Goudse kaas obv kokosolie verrijkt m Ca en Vit B12 Veganistische kaas verrijkt m Ca en vit B12	286	0.1	22.7	21.3
+n5467	Hummus met groente	Hummus m groente Hoemoes m groente/Kikkererwtenspread m groente	251	5.3	11	19.1
+n5468	Soepstengel volkoren	Soepstengel volkoren	385	14.1	61.9	6.5
+n5469	Satesaus geconcentreerd	Saus sate- geconcentreerd Pindasaus geconcentreerd/Satesaus geconcentreerd	437	13.5	36.5	25.5
+n5470	Sojasaus	Saus soja- Sojasaus	40	5.5	4.4	0
+n5471	Woksaus teriyaki	Saus wok- teriyaki Woksaus teriyaki	164	1.9	38.2	0.3
+n5473	Zoutje luchtig aardappelbasis	Zoutje luchtig aardappelbasis Zoutje luchtig Heartbreakers/Pom Bar e.d.	514	3.6	59.7	28.4
+n5474	Kokosdrink met suiker verrijkt met calcium en vitamines	Drink kokos- m suiker verrijkt m calcium en vitamines Kokosdrink m suiker verrijkt m calcium en vitamines	25	0.2	2.4	1.6
+n5475	Kipschnitzel krokant rauw	Kipschnitzel krokant rauw Kipkrokantschnitzel	265	13.6	19.2	14.6
+n5478	Boterhamworst vegetarisch	Worst boterham- vegetarisch	173	8.7	3.5	12.9
+n5479	Pate/smeerworst vegetarisch op basis van soja/erwt	Pate/smeerworst vegetarisch obv soja/erwt	235	6.8	5.5	19.9
+n5482	Wrap/tortilla op basis van tarwe volkoren	Wrap/tortilla obv tarwe volkoren	277	8.8	44.1	5.3
+n5485	Reepjes/stukjes vegetarisch op basis van soja/tarwe onbereid	Reepjes/stukjes vegetarisch obv soja/tarwe onbereid	171	20.3	4.4	6.6
+n5489	Margarineproduct Becel Romig 60% vet	Margarineproduct Becel Romig 60% vet	544	0.5	0.5	60
+n5490	Halvarineproduct 20% vet <10g verz vetz gezouten	Halvarineproduct 20% vet <10g verz vetz gezouten	180	0	0	20
+n5491	Muesli krokante met fruit verrijkt met vezel	Muesli krokante m fruit verrijkt m vezel Cruesli e.d./granola m fruit verrijkt m vezel	430	8.2	59.2	15.1
+n5493	Asperge groene gekookt	Asperge groene gekookt	27	2.7	1.7	0.3
+n5494	Noten gemengd met cranberry ongezouten	Noten gemengd m cranberry ongezouten	555	15	29.5	40.4
+n5495	Muesli krokante met noten verrijkt met vezel	Muesli krokante m noten verrijkt m vezel Cruesli e.d./granola m noten verrijkt m vezel	456	9.8	53.6	19.8
+n5496	Muesli krokante met chocolade verrijkt met vezel	Muesli krokante m chocolade verrijkt m vezel Cruesli e.d./granola m chocolade verrijkt m vezel	448	9.4	55.8	18.1
+n5497	Kokos geraspt gedroogd	Kokos geraspt gedroogd	674	7.1	8.6	64.8
+n5498	Seroendeng	Seroendeng	609	12.9	19.6	50.9
+n5499	Bouillon geconcentreerd met groente of vlees pot	Bouillon geconcentreerd m groente of vlees pot	53	5.7	3.3	1.7
+n5505	Peulvruchten gemiddeld gedroogd	Peulvruchten gem gedroogd	335	23.1	43.6	3.9
+n5507	Eiwitreep met pinda	Eiwitreep m pinda	506	22.2	30.3	30.7
+n5508	Eiwitreep met chocola met zoetstof	Eiwitreep m chocola m zoetstof	369	36.7	26.7	14.8
+n5509	Woksaus zoetzure	Saus wok- zoetzure Woksaus zoetzure	169	1.1	38	1.2
+n5510	Ontbijtkoek verrijkt met vezel	Koek ontbijt- verrijkt m vezel Ontbijtkoek verrijkt m vezel	285	2.8	62.4	0.9
+n5511	Graanreep Sultana Good Morning	Graanreep Sultana Good Morning	451	7.7	66.4	16.3
+n5512	Mueslireep verrijkt met vezel	Mueslireep verrijkt m vezel Granenreep/havermoutreep verrijkt m vezel	444	9.4	59.3	16
+n5513	Fruitbiscuit verrijkt met vezel	Biscuit fruit- verrijkt m vezel Fruitbiscuit verrijkt m vezel	388	6.9	72.5	7.1
+n5514	Meergranenbiscuit diverse smaken verrijkt met vezel, vitamine en min	Biscuit meergranen- diverse smaken verrijkt m vezel, vit en min	389	8	65.6	8.5
+n5515	Groenteballetjes/-burgers vegetarisch op basis van soja onbereid verrijkt met ijzer en vitamine B12	Groenteballetjes/-burgers vegetarisch obv soja onbereid verrijkt m ijzer en vit B12 Groenteschijf/-burger	146	14.9	7.4	5
+n5516	Komijnekaas 48+ gemiddeld	Kaas komijne- 48+ gem Komijnekaas	370	22.9	0.4	30.5
+n5517	Johannesbroodpitmeel	Meel Johannesbroodpit- Carobmeel/E410	187	3.2	3.3	1.3
+n5518	Couscous volkoren rauw	Couscous volkoren rauw Couscous volkoren onbereid	342	12.1	65	1.9
+n5519	Tofu onbereid	Tofu onbereid Tahoe onbereid/sojakaas vegetarisch onbereid	119	12.4	1.5	6.6
+n5522	Knolraap rauw	Knolraap rauw Meiknolletje rauw/Meiraap rauw	31	0.9	4.8	0.3
+n5523	Knolraap gekookt	Knolraap gekookt Meiknolletje gekookt/Meiraap gekookt	17	0.6	2	0.2
+n5524	Varkensvlees gemiddeld rauw	Varkensvlees gem rauw	201	19	1.2	13.3
+n5527	Vis mager <5 g vet gemiddeld bereid in magnetron zonder toevoegingen	Vis mager <5 g vet gem bereid in magnetron z toevoegingen	112	23.4	0	2
+n5530	Bolognesesaus huishoudelijk bereid	Saus bolognese- huishoudelijk bereid	126	7.4	4.1	8.6
+n5531	Spaghetti bolognese met kaas huishoudelijk bereid	Spaghetti bolognese m kaas huishoudelijk bereid Pasta bolognese m kaas huishoudelijk bereid	149	7.7	15.1	6.1
+n5532	Maaltijdsalade met kip, pasta en dressing	Salade maaltijd- m kip, pasta en dressing Maaltijdsalade kip m pasta en dressing	127	5.1	10.6	6.8
+n5533	Aardappelsalade	Salade aardappel- Aardappelsalade	180	1.4	15	12.5
+n5534	Tosti ham-kaas van bruin/volkoren brood	Tosti ham-kaas v bruin/volkoren brood	246	13.5	23.8	9.9
+n5537	Pepers in zuur in blik/glas	Pepers in zuur in blik/glas Jalapeno pepers in zuur	14	0.8	1.9	0.1
+n5538	Kwark magere lactosevrij	Kwark magere lactosevrij	57	9.8	3.8	0.2
+n5539	Couscous volkoren gekookt	Couscous volkoren gekookt	114	4	21.7	0.6
+n5540	Strooigoed	Strooigoed	411	5.2	78.9	8
+n5542	Sojadrink vruchten/vanille met suiker verrijkt met calcium en vitamines	Drink soja- vruchten/vanille m suiker verrijkt m calcium en vitamines Sojadrink vanille/vrucnten gezoet verrijkt	55	2.8	7.6	1.4
+n5543	Kokosdrink zonder suiker	Drink kokos- z suiker	26	0.3	1.3	1.9
+n5544	Jackfruit in water blik	Jackfruit in water blik	18	1	0.8	0.2
+n5545	Plantaardig alternatief voor yoghurt op basis van kokos zonder suiker	Plantaardig alternatief voor yoghurt obv kokos z suiker	150	1.5	3.2	14.4
+n5546	Tofureepjes/-blokjes gekruid onbereid	Tofureepjes/-blokjes gekruid onbereid Tahoereepjes/-blokjes gekruid vegetarisch onbereid	213	15.7	1.4	15.6
+n5547	Falafel onbereid	Falafel onbereid Falafel vegetarisch onbereid	231	9.1	24	9
+n5548	Kaasschnitzel vegetarisch onbereid	Kaasschnitzel vegetarisch onbereid	291	11.4	26	15.2
+n5549	Balletjes/burgers vegetarisch op basis van soja/tarwe onbereid	Balletjes/burgers vegetarisch obv soja/tarwe onbereid	177	19.6	4.7	7.5
+n5550	Vissticks vegetarisch op basis van rijst/tarwe onbereid	Vissticks vegetarisch obv rijst/tarwe onbereid	223	4.9	28.7	9.3
+n5551	Balletjes/burgers vegetarisch op basis van soja/tarwe onbereid verrijkt met ijzer en vitamine B12	Balletjes/burgers vegetarisch obv soja/tarwe onbereid verrijkt m ijzer en vit B12	190	16.9	8.5	8.7
+n5552	Balletjes/burgers vegetarisch op basis van erwt onbereid	Balletjes/burgers vegetarisch obv erwt onbereid	209	15.6	3.2	14.3
+n5553	Groenteballetjes/-burgers vegetarisch op basis van soja onbereid	Groenteballetjes/-burgers vegetarisch obv soja onbereid	194	10.4	12.6	10.2
+n5554	Reepjes/stukjes vegetarisch op basis van soja/tarwe onbereid verrijkt met ijzer en vitamine B12	Reepjes/stukjes vegetarisch obv soja/tarwe onbereid verrijkt m ijzer en vit B12	178	20.4	3	8.4
+n5555	Nuggets vegetarisch op basis van tarwe/erwt diepvries onbereid	Nuggets vegetarisch obv tarwe/erwt diepvries onbereid	288	8.4	26.5	15.7
+n5556	Filet americain vegetarisch op basis van melk verrijkt met ijzer	Filet americain vegetarisch obv melk verrijkt m ijzer	275	7.8	6.3	23.6
+n5557	Ovenkroket vegetarisch diepvries onbereid	Kroket oven- vegetarisch diepvries onbereid Ovenkroket vegetarisch diepvries onbereid	261	5.2	24	15.4
+n5558	Dextrose tabletten niet verrijkt	Dextrose tabletten niet verrijkt	369	0	91	0.5
+n5559	Rempejek pindakoekje	Rempejek pindakoekje Koek pinda- rempejek	579	14.4	25.3	45.7
+n5560	Bitterbal bereid met vloeibaar frituurvet	Bitterbal bereid m vloeibaar frituurvet Bitterbal snackbar/Bitterbal gefrituurd	362	9.9	20.7	26.2
+n5561	Gehakt rul vegetarisch op basis van soja onbereid verrijkt met ijzer en vitamine B12	Gehakt rul vegetarisch obv soja onbereid verrijkt m ijzer en vit B12	110	21.8	1.2	0.2
+n5562	Margarine 80% vet >24 g verz vetz gezouten in NEVO recepten	Margarine 80% vet >24 g verz vetz gezouten in NEVO recepten	719	0.1	0.3	79.7
+n5563	Braadworst vegetarisch op basis van erwt onbereid	Worst braad- vegetarisch obv erwt onbereid	237	16	1.6	17.6
+n5564	Braadworst vegetarisch op basis van soja/tarwe onbereid verrijkt met ijzer en vitamine B12	Worst braad- vegetarisch obv soja/tarwe onbereid verrijkt m ijzer en vit B12	178	14.1	5.1	11
+n5565	Schnitzel/burger vegetarisch op basis van melk onbereid verrijkt met ijzer	Schnitzel/burger vegetarisch obv melk onbereid verrijkt m ijzer Schnitzel/burger Valess	172	11.4	12.1	7.9
+n5566	Burger vegetarisch gevuld met groente en kaas onbereid	Burger vegetarisch gevuld m groente en kaas onbereid	216	9	19.1	10.8
+n5567	Cracker luchtige volkoren	Cracker luchtige volkoren	355	10	64.3	3.6
+n5569	Plantaardig alternatief voor room op basis van haver	Plantaardig alternatief voor room obv haver Haverroomalternatief	136	0.8	8.1	11
+n5571	Sojadrink chocolade met suiker verrijkt met calcium en vitamines	Drink soja- chocolade m suiker verrijkt m calcium en vitamines Sojadrink chocolade gezoet verrijkt	60	3	7.6	1.7
+n5572	Spekjes vegetarisch onbereid	Spekjes vegetarisch onbereid	185	15	6.1	10.5
+n5573	Tempeh onbereid	Tempeh onbereid Tempeh vegetarisch product onbereid	128	17.6	0.4	4.7
+n5574	Bakmix voor oliebollen	Bakmix voor oliebollen Oliebollenmix	369	11	77	1
+n5575	Kaas 35+	Kaas 35+	302	27.3	0	20.4
+n5576	Speltbloem	Bloem spelt- Speltbloem/Speltmeel wit	348	13.2	67.4	1.7
+n5577	Speltmeel volkoren	Meel spelt- volkoren Speltmeel volkoren	332	14.4	56	2.3
+n5579	Amandelmeel	Meel amandel- Amandelmeel	638	25.3	3.6	55.8
+n5580	Tarwegriesmeel	Meel tarwegries- Meel gries- tarwe/Griesmeel tarwe-	338	10.8	66.4	0.9
+n5581	Havermeel volkoren	Meel haver- volkoren Volkoren havermeel	364	13.4	58	6.4
+n5582	Speltvlokken	Vlokken spelt- Speltvlokken	340	12.9	61.4	2.2
+n5583	Gerstvlokken	Vlokken gerst- Gerstvlokken/Gerstevlokken	332	7.9	63	2.1
+n5584	Rijstmeel volkoren	Meel rijst- volkoren Volkoren rijstmeel	355	8.1	71.7	2.6
+n5585	Bakmix voor pannenkoeken glutenvrij	Bakmix voor pannenkoeken glutenvrij Pannenkoekenmix glutenvrij	344	4.9	78.4	1
+n5586	Kokosmeel	Meel kokos- Kokosmeel	343	20.1	18	12.8
+n5587	Pannenkoek kant-en-klaar naturel	Pannenkoek kant-en-klaar naturel	226	5.3	27.7	9.8
+n5589	Poffertjes kant-en-klaar naturel	Poffertjes kant-en-klaar naturel	291	5.5	31.2	15.2
+n5591	Wrap/tortilla op basis van tarwe en wortel	Wrap/tortilla obv tarwe en wortel Wortelwrap/Worteltortilla	288	9.8	47.8	5
+n5592	Muesli met fruit en noten	Muesli m fruit en noten	365	9.1	57.2	9
+n5593	Muesli krokante naturel	Muesli krokante naturel Cruesli/Granola naturel	422	10.8	66.1	10.8
+n5594	Muesli krokante met fruit	Muesli krokante m fruit Cruesli e.d. m fruit/Granola m fruit	419	8.9	65.8	11.3
+n5595	Muesli met fruit zaden en pitten	Muesli m fruit zaden en pitten	359	11.4	52.9	8.5
+n5596	Pannenkoek glutenvrij huishoudelijk bereid	Pannenkoek glutenvrij huishoudelijk bereid	171	5.1	22.9	6.5
+n5597	Poffertjes huishoudelijk bereid	Poffertjes huishoudelijk bereid	154	5.7	22.9	4
+n5598	Bakmix voor brood wit glutenvrij	Bakmix voor brood wit glutenvrij Broodmix wit glutenvrij	354	5.4	77.5	1.6
+n5599	Bakmix voor brood bruin/meergranen glutenvrij	Bakmix voor brood bruin/meergranen glutenvrij Broodmix bruin/meergranen glutenvrij	369	6	76.4	3.4
+n5602	Garnalen gemarineerde	Garnalen gemarineerde Garnalen knoflook-/Garnalen wok-/Knoflookgarnaal	184	12.7	0.9	11.2
+n5604	Ontbijtproduct Special flakes naturel	Ontbijtproduct Special flakes naturel Ontbijtgranen Special flakes naturel	377	9.9	77.5	1.5
+n5605	Ontbijtproduct 7 granen ontbijt	Ontbijtproduct 7 granen ontbijt Ontbijtgranen 7 granen ontbijt	342	12.1	64.1	2.1
+n5609	Champignon gebakken zonder vet	Champignon gebakken z vet	26	4.4	0.2	0.6
+n5610	Lupinebonen gedroogd	Bonen lupine- gedroogd	324	33.1	2.8	9.5
